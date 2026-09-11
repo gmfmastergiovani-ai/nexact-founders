@@ -1,0 +1,64 @@
+# NEXACT Founders
+
+## Referência vigente — NF-00 homologado
+
+**21/21 HOMOLOGATED — zero OPEN DECISIONS PENDING**, em 2026-09-10. Os blocos de marcos anteriores abaixo são históricos; suas contagens e regras de parada não substituem o estado atual.
+
+- [Consolidated Specification — referência principal](docs/founders/NF-00-consolidated-specification.md)
+- [Decision Register — 21 escolhas humanas](docs/founders/NF-00-decision-register.md)
+- [NF-00H5 — homologação Tier 5](docs/founders/NF-00H5-tier5-homologation.md)
+- [Auditoria final](docs/founders/NF-00H5-final-audit.md)
+- [Relatório do baseline](docs/founders/NF-00H5-execution-report.md)
+- [NF-01 Entry Brief — preparado, não iniciado](docs/founders/NF-01-entry-brief.md)
+
+Assinatura: **NEXACT Founders — Founding 100**. Estratégia homologada: **Interest List → Controlled Pilot → Public Applications**, sem lançamento autorizado. Legal Gate PENDING FINAL VALIDATION; Margin Gate PENDING. Desconto final, catálogo nominal, prazo HOLD, tamanho piloto e data TBD; até 35% MODELING INPUT ONLY. Badge/certificado/feedback ainda não implementados.
+
+NF-00H5 autoriza primeiro commit e tag local nf-00-homologated após auditoria PASS; nenhum push. A homologação documental não libera gates de execução. Próximo marco aguarda autorização humana: **NF-01 — Founder Benefits & Commercial Model**.
+
+Fundação estratégica e operacional do programa NEXACT Founders e de sua primeira geração, Founding 100.
+
+O marco NF-00 é exclusivamente documental. Nenhuma página, pagamento, autenticação, admissão ou atribuição de número foi implementada.
+
+- [Documento principal NF-00](docs/founders/NF-00-product-foundation.md)
+- [Framework de benefícios](docs/founders/NF-00-benefit-framework.md)
+- [Ciclo de vida e numeração](docs/founders/NF-00-membership-lifecycle.md)
+- [Modelo conceitual de dados](docs/founders/NF-00-data-model.md)
+- [Decisões abertas e recomendações](docs/founders/NF-00-open-decisions.md)
+- [ADR estrutural](docs/adr/NF-00-001-founders-structural-principles.md)
+- [Relatório de execução](docs/founders/NF-00-execution-report.md)
+
+Status: **PASS_WITH_OPEN_DECISIONS**, sujeito à homologação humana. O NF-01 não foi iniciado.
+
+Revisão NF-00R — pacote para decisão humana, sem homologação automática:
+
+- [NF-00R Decision Package](docs/founders/NF-00R-decision-package.md)
+- [NF-00R Dependency Map](docs/founders/NF-00R-dependency-map.md)
+- [NF-00R Execution Report](docs/founders/NF-00R-execution-report.md)
+
+Estado atual NF-00H1: **TIER_1_HOMOLOGATED_READY_FOR_TIER_2_DECISION**. Sete decisões humanas registradas, 14 PENDING; Legal Gate pendente. Os relatórios NF-00/NF-00R acima preservam o histórico de suas entregas.
+
+- [NF-00H1 Tier 1 Homologation](docs/founders/NF-00H1-tier1-homologation.md)
+- [NF-00H1 Tier 2 Decision Brief](docs/founders/NF-00H1-tier2-decision-brief.md)
+- [NF-00H1 Execution Report](docs/founders/NF-00H1-execution-report.md)
+
+Estado atual NF-00H2: **TIER_2_HOMOLOGATED_READY_FOR_TIER_3_DECISION**. Nove decisões homologadas, 12 PENDING; Legal Gate preservado. Os estados NF-00H1 e anteriores acima são históricos. Nenhum catálogo nominal, preço ou prazo comercial definido.
+
+- [NF-00H2 Tier 2 Homologation](docs/founders/NF-00H2-tier2-homologation.md)
+- [NF-00H2 Tier 3 Decision Brief](docs/founders/NF-00H2-tier3-decision-brief.md)
+- [NF-00H2 Execution Report](docs/founders/NF-00H2-execution-report.md)
+
+Estado atual NF-00H3: **TIER_3_HOMOLOGATED_READY_FOR_TIER_4_DECISION**. Quatorze decisões homologadas e sete PENDING. Membership gratuito, Founder Discount percentual sobre tabela vigente, intenção de longa duração da condição percentual sem price lock nominal e NON-CUMULATIVE por padrão. Até 35% é somente MODELING INPUT, não oferta ou percentual final. Estados acima são históricos; Legal Gate preservado e NF-01 não iniciado.
+
+- [NF-00H3 Tier 3 Homologation](docs/founders/NF-00H3-tier3-homologation.md)
+- [NF-00H3 Tier 4 Decision Brief](docs/founders/NF-00H3-tier4-decision-brief.md)
+- [NF-00H3 Execution Report](docs/founders/NF-00H3-execution-report.md)
+
+## NF-00H4 — Tier 4 homologado
+
+Estado atual: **TIER_4_HOMOLOGATED_READY_FOR_TIER_5_DECISION**. 18 decisões homologadas; OD-15, OD-16 e OD-17 PENDING. Registros anteriores preservados como histórico.
+
+- [Homologação humana Tier 4](docs/founders/NF-00H4-tier4-homologation.md)
+- [Tier 5 — Positioning & Launch Strategy](docs/founders/NF-00H4-tier5-decision-brief.md)
+- [Execution Report NF-00H4](docs/founders/NF-00H4-execution-report.md)
+
+HOLD de capacidade com duração TBD, número apenas no Admission Commit, feedback individual estruturado, badge e certificado verificável para cada Founder, sem perfil público inicial. Comunidade e perfil público opt-in permanecem candidatos futuros. Legal Gate e Margin Gate pendentes; até 35% somente MODELING INPUT. Primeiro baseline Git apenas recomendado após homologação final e autorização humana. Nenhum commit, implementação, NF-01 ou lançamento neste marco.
