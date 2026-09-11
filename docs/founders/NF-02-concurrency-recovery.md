@@ -1,5 +1,7 @@
 # NF-02 — Concurrency & Recovery
 
+Continuação NF-02: [matrizes normativas C1–C6, CAP, NUM, MEM e Implementation Readiness](NF-02-acceptance-readiness.md). Casos C01–C16 abaixo permanecem preservados como cenários adicionais, sem implementação.
+
 **TECHNICAL DESIGN PROPOSAL**, sem escolher banco/framework. Preferir coordenação pessimista por geração para escritas que afetam A/H/ordinal, devido a limite100 e volume controlado. Controle otimista de versão serve para review/edição; alternativa totalmente otimista requer serialização equivalente, retries limitados e constraints, não leitura MAX()+insert desprotegida.
 
 Ordem global de coordenação: geração → pessoa/application → hold → membership/link/operation, consistente em create/expire/renew/commit/review/close. Reservation de chave idempotente única pode anteceder lock de geração, mas não manter locks em ordem inversa; implementação futura deve validar ausência de deadlock. Cliente não escolhe ordinal nem decide capacidade. Exclusão mútua mantida até commit durável.

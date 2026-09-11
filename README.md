@@ -11,9 +11,10 @@
 - [Concurrency & Recovery](docs/founders/NF-02-concurrency-recovery.md)
 - [Audit & Security](docs/founders/NF-02-audit-security.md)
 - [Open Human Decisions](docs/founders/NF-02-open-decisions.md)
+- [Acceptance & Implementation Readiness](docs/founders/NF-02-acceptance-readiness.md)
 - [Execution Report](docs/founders/NF-02-execution-report.md)
 
-Nenhuma implementação, escolha de tecnologia, oferta ou emissão de Founder Number. Anexo recebido até seção56/Status; continuação solicitada. Blocos abaixo preservam os marcos anteriores.
+Escopo NF-02 completo, seções1–74. Sete NF02-ODs PENDING; Implementation Readiness **READY_AFTER_HUMAN_DECISIONS**. Próximo candidato NF-03 somente após homologação operacional e autorização humana. Nenhuma implementação, escolha de tecnologia, oferta ou emissão de Founder Number. Blocos abaixo preservam os marcos anteriores.
 
 ## NF-01F — modelo comercial consolidado
 

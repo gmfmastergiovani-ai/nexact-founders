@@ -22,9 +22,9 @@ Nenhuma mensagem é publicada aqui. READY_FOR_ADMISSION é projeção de applica
 
 Elegibilidade de pessoa separada de prioridade de seleção; capacidade é gate de reserva, não reprovação de aptidão. Sem vaga, candidato pode permanecer ELIGIBLE/aguardando seleção.
 
-Framework candidato D07: fit profissional/produto relevante (sem profissão obrigatória/compra), interesse/disponibilidade de feedback útil (sem trabalho obrigatório ou promessa futura penalizante), compatibilidade técnica somente quando necessária ao escopo do piloto, integridade/aceite verificável. Critérios objetivos, reason codes, evidências mínimas e mesma régua por origem. Não inventar quotas, score ou lista final. Critérios e verificação de pessoa requerem decisão humana/Legal Gate.
+Framework candidato NF02-OD-07: fit profissional/produto relevante (sem profissão obrigatória/compra), interesse/disponibilidade de feedback útil (sem trabalho obrigatório ou promessa futura penalizante), compatibilidade técnica somente quando necessária ao escopo do piloto, integridade/aceite verificável. Critérios objetivos, reason codes, evidências mínimas e mesma régua por origem. Não inventar quotas, score ou lista final. Critérios e verificação de pessoa requerem decisão humana/Legal Gate.
 
-D01 recomenda FIFO após elegibilidade (eligible_at backend+desempate estável application_id), como prioridade de oferta de capacidade, não Founder Number. Elegibilidade deve ser datada ao final de avaliação equivalente, com mudanças registradas; convite não fura fila. Seleção usa política homologada/versão; sem política aprovada, não rodar fila em produção.
+NF02-OD-01 recomenda FIFO após elegibilidade (eligible_at backend+desempate estável application_id), como prioridade de oferta de capacidade, não Founder Number. Elegibilidade deve ser datada ao final de avaliação equivalente, com mudanças registradas; convite não fura fila. Seleção usa política homologada/versão; sem política aprovada, não rodar fila em produção.
 
 ## createCapacityHold(candidate)
 
@@ -38,7 +38,7 @@ Entrada: application_id, generation_id, actor, idempotency_key, expected_version
 6. Se free≤0 → NO_CAPACITY, sem mutação de posição. Caso contrário criar hold ACTIVE sem ordinal, created_at/expires_at/policy_version e eventos/resultados na mesma transação.
 7. Commit e resposta com hold_id/prazo/estado; nenhuma identidade Founder ou número.
 
-D02 recomenda48h, mas duração final **TBD / PENDING HUMAN DECISION**. Não utilizar48h como default ativo antes de homologação. D03 recomenda uma extensão administrativa excepcional de até24h enquanto ainda ativo, limite absoluto72h desde criação original; valores propostos, não aprovados. Expirado não ressuscita: nova seleção/novo hold/novo operation_id conforme capacidade/política.
+NF02-OD-02 recomenda48h, mas duração final **TBD / PENDING HUMAN DECISION**. Não utilizar48h como default ativo antes de homologação. NF02-OD-03 recomenda uma extensão administrativa excepcional de até24h enquanto ainda ativo, limite absoluto72h desde criação original; valores propostos, não aprovados. Expirado não ressuscita: nova seleção/novo hold/novo operation_id conforme capacidade/política.
 
 Expiração: active quando state=ACTIVE e expires_at>decision_time; igualdade é expirado. Job é otimização: operações devem detectar expiração mesmo se job atrasar. EXPIRATION transição libera somente capacidade ainda contabilizada, não identidade/número/RETIRED. RELEASED (abandono voluntário), CANCELLED (ação administrativa autorizada) e EXPIRED terminalizam hold. Renovação não revive terminais nem renova por replay.
 
@@ -64,8 +64,8 @@ Conta/provedor externo: verificar vínculo antes e persistir evidência local; n
 
 ## Controlled Pilot
 
-Participante admitido é Founder real e consome número. D05 recomenda limite por capacidade operacional, não tamanho inventado: orçamento explícito por janela, limitado por capacidade restante, suporte disponível e observabilidade comprovada. Definir admission_budget e holds dentro da mesma janela, sem sobre-reservar orçamento. Piloto encerrado/pausado não renumera nem libera histórico.
+Participante admitido é Founder real e consome número. NF02-OD-05 recomenda limite por capacidade operacional, não tamanho inventado: orçamento explícito por janela, limitado por capacidade restante, suporte disponível e observabilidade comprovada. Definir admission_budget e holds dentro da mesma janela, sem sobre-reservar orçamento. Piloto encerrado/pausado não renumera nem libera histórico.
 
 Registrar janela, A_pilot acumulado, holds válidos piloto, fila, tempo de review, taxa de abandono, falhas/retries e suporte; não presumir SLA ou meta sem decisão. Sem produção/teste compartilhando geração real: testes futuros usarão dados sintéticos isolados, nunca números “temporários” reais.
 
-Página pública: D04 recomenda apenas disponibilidade, com timestamp/ressalva de confirmação no backend; contador exato/faixa/nenhum comparados no pacote humano. Nenhum display reserva vaga.
+Página pública: NF02-OD-04 recomenda apenas disponibilidade, com timestamp/ressalva de confirmação no backend; contador exato/faixa/nenhum comparados no pacote humano. Nenhum display reserva vaga.

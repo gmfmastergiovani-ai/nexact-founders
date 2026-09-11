@@ -2,76 +2,126 @@
 
 ## Status
 
-**MEMBERSHIP_SYSTEM_READY_FOR_HUMAN_DECISIONS**. Escopo documental recebido nas seções1–55 elaborado;7 decisões operacionais PENDING. O anexo termina na seção56 em “Status”; continuação do formato final solicitada, sem inferir instruções adicionais. Não há bloqueio para a especificação já autorizada.
+**MEMBERSHIP_SYSTEM_READY_FOR_HUMAN_DECISIONS**. Seções 1–74 recebidas e incorporadas; 7 NF02-ODs PENDING, nenhuma homologada automaticamente. **NF-02 IMPLEMENTATION READINESS: READY_AFTER_HUMAN_DECISIONS**.
 
-## Baseline / Branch Strategy
+## Baseline
 
-Leituras obrigatórias realizadas: NF-00 consolidated specification/decision register; NF-01 commercial model consolidated/decision register; NF-02 entry brief; ADR NF-00-001. Baseline real **be8dc75dbf82c20af12d9f094ad7bb406405dd93**, árvore limpa, um checkout. Criada **codex/nf-02-membership-admission** a partir de HEAD; não houve necessidade de worktree separado para documentação sequencial. Branch NF-01 preservada no mesmo commit; tag NF-00 intacta.
+Origem: **codex/nf-01-commercial-model**, commit **be8dc75dbf82c20af12d9f094ad7bb406405dd93**. Repositório inicialmente limpo, um checkout; branch NF-02 criada desse HEAD sem alterar branch NF-01. Esta continuação parte do commit documental NF-02 **46dc10a50bd0c612b51b3313a00887404f307060**, com árvore limpa, preservando seções 1–55.
 
-## Membership Domain
+Lidos integralmente: NF-00 consolidated specification/decision register; NF-01 commercial model consolidated/decision register; NF-02 entry brief; ADR NF-00-001. Tag nf-00-homologated preservada. Estado comercial condicional não acopla admissão a compra/pagamento.
 
-PF, organização/pagador/conta/assento separados; Interest List não é application nem membership. Modelo de10 entidades requeridas +6 auxiliares, com chaves/relações/fontes autoritativas e privacidade. Pessoa canônica precisa verificação: constraint não descobre automaticamente múltiplas contas da mesma PF.
+## Domain Model
 
-## Admission / Eligibility / Pilot
+FounderProgram organiza generations; Founding100 limita 100 posições históricas; FounderApplication registra origem/review/eligibilidade; FounderInvitation inicia fluxo sem privilégio; FounderCapacity coordena contabilização; FounderCapacityHold reserva capacidade sem ordinal; FounderMembership mantém lifecycle; FounderNumber mantém ordinal/titular histórico; FounderIdentityLink liga a mesma PF à conta; FounderAuditEvent registra transições. Seis auxiliares cobrem pessoa/revisão/requisitos/idempotência/outbox/janela piloto. Modelo conceitual, sem schema escolhido.
 
-Candidatura+convite sob mesma régua; seleção não define ordinal. Checklist candidato sem quotas/score final. Piloto admite Founders reais e consome a mesma geração. Budget/janela/base operacional TBD, sem número de teste ou promessa de vaga.
+## Admission Flow
 
-## Capacity Hold
+Interest → Application/Invitation → Review → Eligibility → Capacity Hold → Ready for Admission → Admission Commit → Founder.
 
-Reserva capacidade, nunca ordinal. ACTIVE/EXPIRED/CONSUMED/RELEASED/CANCELLED; criação idempotente/atômica; expiração libera capacidade sem Founder/número/RETIRED. Duração recomendada48h; extensão administrativa única até24h, teto72h, ambas PENDING. Nada desses valores é configuração ativa.
+Candidatura, convite, elegibilidade e HOLD não criam número. READY é projeção de requisitos/hold, revalidada no commit. Interest List não garante prioridade; piloto cria Founder real.
 
-## Admission Commit / Number Integrity
+## Capacity Model
 
-Operação atômica valida gates/hold, consome posição e grava número+membership+identity link+Founder Since+hold+application+audit+resultado.20 invariantes; ordinais1–100, não transferíveis/reutilizáveis, CLOSED→RETIRED, histórico nunca decrementa.
+Total 100; A=committed historical positions, incluindo ASSIGNED+RETIRED; H=holds ACTIVE válidos; available=100−A−H. A nunca diminui. HOLD expirado/liberado deixa de reduzir capacidade, sem número/identidade/RETIRED. Materialização/retry não libera duas vezes. A = 100 fecha novas admissões.
 
-A=count de atribuições históricas incluindo RETIRED; H=holds válidos; free=100−A−H. Consumo de reserva não exige free>0 de novo. Ordinal por commits serializados, não pedido/formulário/compra. MAX()+1 somente sob transação/coordenação; rollback anterior não consome número.
+## HOLD
 
-## Concurrency / Recovery
+ACTIVE/EXPIRED/CONSUMED/RELEASED/CANCELLED. Criação idempotente/concorrência-segura com elegibilidade, seleção e capacidade. Expiração no tempo autoritativo; replay mantém prazo original. Terminais não ressuscitam.
 
-Última posição: duas reservas concorrentes não podem ambas existir; uma vence. Dois commits com mesmo hold/person convergem ao mesmo resultado. Falha anterior ao commit difere de commit confirmado com resposta perdida: replay recupera mesma admissão; nunca compensa apagando número. Outbox não exige transação distribuída com e-mail/NEXACT ID.
+Recomendação de 48h; renovação administrativa única até 24h, teto de 72h desde criação, apenas ainda ACTIVE. **NF02-OD-02/03 PENDING**, nenhum prazo ativo.
 
-## Lifecycle
+## Admission Commit
 
-ACTIVE↔SUSPENDED; ACTIVE/SUSPENDED→CLOSED terminal; RETIRED continua consumindo A. Cancelamento de produto não fecha Founder Identity automaticamente. Exclusão/óbito/fraude/chargeback com minimização, revisão e Legal Gate, sem política jurídica inventada.
+Pré-condições: pessoa verificada, critérios/requisitos/aceites aplicáveis, fluxo autorizado e HOLD válido. Transação coordena geração, verifica capacidade, determina próximo ordinal confirmado e grava membership ACTIVE, number ASSIGNED, identity link, Founder Since, application ADMITTED, hold CONSUMED, audit/result/outbox. Confirmação externa após commit. Reserva própria pode ser consumida quando available=0. Replay recupera mesma admissão.
 
-## State Machines / Sequences
+## Founder Number Integrity
 
-4 máquinas Mermaid: application, capacity hold, membership, number.3 sequências Mermaid: sucesso, última posição concorrente, retry após perda de resposta. Transições/guards tabulados;16 cenários de aceitação futura, sem afirmar teste de backend.
+001/100–100/100; backend authoritative; não escolhível, vendável, transferível ou reutilizável; nunca reservado no HOLD; apenas Admission Commit. 20 invariantes documentados. MAX()+1 só é seguro sob coordenação/transação/histórico íntegro. Unique por pessoa canônica não substitui verificação de aliases humanos.
 
-## Audit / Security / Privacy
+## Membership Lifecycle
 
-Eventos e modelo mínimo, RBAC por papéis, least privilege, idempotência, constraints, checks e controles de rate limit sem quotas escolhidas. Override proposto limitado/second reviewer, nunca viola invariantes. LEGAL GATE — PENDING FINAL VALIDATION; nenhuma coleta/Termos finais/perfil público.
+ACTIVE↔SUSPENDED; ACTIVE→CLOSED; SUSPENDED→CLOSED. CLOSED terminal, sem CLOSED→ACTIVE. Suspensão reversível sob revisão; encerramento aposenta número. Cancelamento de produto não fecha membership automaticamente.
 
-## Human Decisions
+## Founder Number Lifecycle
 
-D01 seleção; D02 duração HOLD; D03 renovação; D04 display de capacidade; D05 tamanho/janela piloto; D06 override/second reviewer; D07 critérios/verificação de pessoa. Todas PENDING. Ordem D07→D01→D02+D03→D05→D06→D04. Não reabre NF-00/NF-01.
+AVAILABLE conceitual (ainda não atribuído) → ASSIGNED → RETIRED terminal. HELD number de documentos históricos reconciliado com OD-20: reserva é de capacidade, sem mudar histórico NF-00. RETIRED não volta ao pool.
 
-## Conflicts / Reconciliation
+## Concurrency
 
-HELD number do modelo antigo reconciliado com OD-20: HOLD é capacidade. Disputa por última posição não autoriza dois holds válidos. Percentual comercial NF-01F condicional prevalece sobre estado histórico TBD, sem efeito na gratuidade da admissão. Nenhum conflito novo exige desfazer baseline.
+Última posição: no fluxo concorrente somente uma nova admissão pode ser COMMITTED; concorrente perde disputa com NO_CAPACITY/CONFLICT. Não existem dois HOLDs válidos para A = 99. Chamadas diretas sem hold válido conservam INVALID_HOLD e geração encerrada conserva GENERATION_CLOSED conforme taxonomia. Mesma pessoa/hold com retries retorna mesmo sucesso, não outra admissão. Dois holds válidos com A = 98 podem consumir as posições 99 e 100 serialmente.
+
+## Recovery
+
+Retry usa mesma chave/intenção; response failure after successful commit retorna registros duráveis. Expired HOLD rejeita commit sem número; novo hold depende de capacidade/seleção. Duplicate request não renova nem duplica. Partial failure antes do commit faz rollback integral; confirmação perdida depois não apaga posição. Identity-link recovery preserva titular/número/Founder Since.
+
+## Idempotency
+
+Chave por operação/geração/sujeito autorizado, fingerprint canônico e resultado durável. Payload divergente→IDEMPOTENCY_CONFLICT; chave diferente não burla unicidades. Autorizar novamente antes de revelar resultado; operação incerta não equivale a rollback. Constraints históricas continuam impedindo segundo Founder.
+
+## Audit
+
+APPLICATION_CREATED/SUBMITTED, INVITATION_CREATED/ACCEPTED, ELIGIBILITY_APPROVED/REJECTED, HOLD_CREATED/EXPIRED/RELEASED/CONSUMED, ADMISSION_COMMITTED, MEMBERSHIP_SUSPENDED/RESTORED/CLOSED e FOUNDER_NUMBER_RETIRED, além de recuperação/exceções. Event_id, actor, subject, timestamp, correlation_id, reason e metadata mínima. Sucesso auditado na mesma transação; replay não duplica evento de admissão.
+
+## Security
+
+Backend authority, least privilege/RBAC conceitual, constraints, transações, versões/coordenação, idempotência, integridade e rate limiting pertinente sem quotas arbitrárias. Override restrito proposto, auditoria/reason e segunda revisão sensível; nunca permite violar invariantes. Sem auth/banco/framework/cloud/provedor escolhido.
+
+## State Machines
+
+Application; Capacity Hold; Membership; Founder Number. Quatro diagramas Mermaid e guards documentados.
+
+## Sequence Diagrams
+
+Successful Admission; Concurrent Last Position; Retry After Response Failure. Três diagramas Mermaid.
+
+## Privacy / Legal
+
+**LEGAL GATE — PENDING FINAL VALIDATION**. Sem decisão jurídica final de base legal, retenção, Termos, prova de identidade, recursos, exclusão/desvinculação ou sucessão. Metadata minimizada; perfil público não obrigatório; número interno não publica nome. Chargeback não equivale automaticamente a fraude.
+
+## Human Decisions Required
+
+Impactos P/O/S correspondem a Product/Operational/Security; ficha completa no [pacote](NF-02-open-decisions.md).
+
+| ID | Questão / opções | Recomendação | P/O/S | Reversibilidade | Dependências |
+|---|---|---|---|---|---|
+| NF02-OD-01 | Seleção: FIFO/review/cohort/hybrid | FIFO pós-elegibilidade | MEDIUM/HIGH/MEDIUM | MODERATE | NF02-OD-07 |
+| NF02-OD-02 | Prazo HOLD: 24h/48h/72h | 48h | MEDIUM/HIGH/MEDIUM | MODERATE | NF02-OD-01 / NF02-OD-05 |
+| NF02-OD-03 | Renovação: nenhuma/limitada/admin aberta | Uma extensão admin até 24h, teto de 72h | MEDIUM/HIGH/HIGH | MODERATE | NF02-OD-02 / NF02-OD-06 |
+| NF02-OD-04 | Display: exato/faixa/disponível/oculto | Apenas disponibilidade | MEDIUM/MEDIUM/LOW | EASY | NF02-OD-05 |
+| NF02-OD-05 | Piloto: fixo/percentual/capacidade operacional | Capacidade operacional; tamanho TBD | HIGH/HIGH/MEDIUM | MODERATE | NF02-OD-01 / NF02-OD-02 / NF02-OD-07; gates |
+| NF02-OD-06 | Override: nenhum/restrito/amplo | Restrito e segundo revisor sensível | MEDIUM/HIGH/HIGH | DIFFICULT | Legal Gate; NF02-OD-03 |
+| NF02-OD-07 | Critérios: checklist/score/discricionário | Checklist versionado e verificação mínima | HIGH/HIGH/HIGH | DIFFICULT | Legal Gate |
+
+Todas **PENDING**. IDs substituem rótulos iniciais D01–D07, sem novas escolhas. Recomendações técnicas decorrentes de invariantes não viram ODs.
 
 ## Files Created
 
-- [Membership Domain](NF-02-membership-domain.md)
-- [Admission Flow](NF-02-admission-flow.md)
-- [Numbering Integrity](NF-02-numbering-integrity.md)
-- [State Machines](NF-02-state-machines.md)
-- [Concurrency & Recovery](NF-02-concurrency-recovery.md)
-- [Audit & Security](NF-02-audit-security.md)
-- [Open Decisions](NF-02-open-decisions.md)
-- Este relatório
-- [ADR NF-02-001](../adr/NF-02-001-capacity-hold-atomic-admission.md)
+No NF-02 inicial: membership-domain, admission-flow, numbering-integrity, state-machines, concurrency-recovery, audit-security, open-decisions e execution-report em docs/founders; ADR NF-02-001 em docs/adr.
 
-README atualizado. Nenhum NF-00/NF-01/entry brief alterado.
+Nesta continuação: [Acceptance & Readiness](NF-02-acceptance-readiness.md), contendo C1–C6, CAP-01–06, NUM-01–06, MEM-01–06 e princípios de privacidade.
+
+## Files Updated
+
+Nesta continuação: [Open Decisions](NF-02-open-decisions.md), [Membership Domain](NF-02-membership-domain.md), [Admission Flow](NF-02-admission-flow.md), [State Machines](NF-02-state-machines.md), [Concurrency & Recovery](NF-02-concurrency-recovery.md), [Audit & Security](NF-02-audit-security.md), este relatório e [README](../../README.md). Atualizações de IDs não mudam decisões anteriores.
+
+## ADR
+
+[ADR NF-02-001 — Capacity Hold without Number Reservation + Atomic Admission Commit](../adr/NF-02-001-capacity-hold-atomic-admission.md) criado no commit 46dc10a, preservado. Realização técnica proposta das regras homologadas, sem escolha de tecnologia.
 
 ## Validation
 
-Verificação documental das transições, invariantes, diagramas/fences e links; análise aritmética dos estados válidos A/H e efeitos de create/consume/expire/close. Não é teste de implementação, simulação de pessoas reais ou emissão de números. Migração/identidade jurídica exigem evidências futuras.
+Links locais/IDs/referências verificados; quatro máquinas e três sequências conferidas estruturalmente e contra transições/invariantes, sem afirmar renderização em engine Mermaid ou execução de backend. Pacote humano com 7 fichas padronizadas PENDING; 24 casos de aceite explícitos e 20 invariantes. Reconciliação C1 impede configuração inválida de dois holds para última capacidade. Análise aritmética anterior de 5.151 estados A/H permanece válida; nenhum número real gerado.
+
+NF-00/NF-01/entry brief e tag intactos; nenhuma tecnologia, banco/backend/Interest List/pagamento implementado. Nenhuma oferta publicada, pessoa admitida, posição consumida ou push.
 
 ## Git
 
-Branch **codex/nf-02-membership-admission**, commit documental solicitado ao concluir escopo conhecido. Mensagem: **docs(founders): specify NF-02 membership admission and numbering**. Hash real na resposta/log, sem autorreferência. NF-01 preservado em be8dc75; tag nf-00-homologated não movida; sem push.
+Branch **codex/nf-02-membership-admission**. Commit inicial NF-02 **46dc10a50bd0c612b51b3313a00887404f307060**; continuação documental sem amend para preservar rastreabilidade. Mensagem: **docs(founders): finalize NF-02 decisions and acceptance readiness**. Hash real da continuação informado na resposta/log. Working tree verificada após commit; sem push.
 
 ## Next Human Action
 
-Revisar e homologar D01–D07, mantendo invariantes. Completar instruções truncadas da seção56 caso existam exigências adicionais. Nenhuma recomendação operacional foi homologada automaticamente. Não implementar, selecionar tecnologia, lançar Interest List, admitir pessoa ou atribuir número.
+**Review and homologate NF-02 operational decisions.** Nenhuma OD homologada automaticamente.
+
+## Recommended Next Milestone
+
+**NF-03 — Founder System Technical Architecture**, somente após decisões operacionais incorporadas e autorização humana. Objetivo futuro: inspecionar ecossistema e definir integração backend/persistência/transações/auth/NEXACT ID/APIs/autorização/deployment/observabilidade. **READY_AFTER_HUMAN_DECISIONS**, não READY_FOR_ARCHITECTURE ainda. NF-03 não iniciado.

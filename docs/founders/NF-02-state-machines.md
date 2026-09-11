@@ -47,7 +47,7 @@ stateDiagram-v2
     CONSUMED --> [*]
 ```
 
-Renewal loop somente se D03 homologado; não refresh por replay. Nenhum terminal retorna ACTIVE. Eventual novo hold é outro registro e depende de capacidade/seleção. CONSUMED só existe com admission/membership/number duráveis.
+Renewal loop somente se NF02-OD-03 homologado; não refresh por replay. Nenhum terminal retorna ACTIVE. Eventual novo hold é outro registro e depende de capacidade/seleção. CONSUMED só existe com admission/membership/number duráveis.
 
 ## Membership State Machine
 

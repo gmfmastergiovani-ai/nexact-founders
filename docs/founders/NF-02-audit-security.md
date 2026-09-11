@@ -39,11 +39,11 @@ Reason é obrigatório em decisões/rejeições/override/suspensão/encerramento
 | System | Executar comandos autorizados/expiração/commit e outbox sob escopo restrito | Atribuir privilégio humano ou criar bypass |
 | Candidato autenticado no próprio escopo | Submeter/desistir/completar requisitos/solicitar commit autorizado | Ler outros candidatos ou definir person_ref/ordinal arbitrário |
 
-Pessoa pode acumular papéis conforme NF-00, mas D06 propõe separar solicitante e aprovador para atos sensíveis; se indisponível, aguardar revisão, não bypass silencioso. Mapeamento de identidades reais/RBAC será posterior.
+Pessoa pode acumular papéis conforme NF-00, mas NF02-OD-06 propõe separar solicitante e aprovador para atos sensíveis; se indisponível, aguardar revisão, não bypass silencioso. Mapeamento de identidades reais/RBAC será posterior.
 
 ## Manual Override
 
-D06 recomenda comandos restritos de revisão/recuperação, sempre reason+correlation+audit+versão. Encerramento, recuperação de vínculo e exceção de processo podem exigir second reviewer; política humana PENDING. Renovação respeita limites homologados. Nunca existe override para I01–I20: sem duplicar ordinal, reutilizar RETIRED, aumentar100, escolher número ou admitir PF não verificada. Exceção de seleção também precisa motivo visível e mesma elegibilidade, não privilégio oculto de convite.
+NF02-OD-06 recomenda comandos restritos de revisão/recuperação, sempre reason+correlation+audit+versão. Encerramento, recuperação de vínculo e exceção de processo podem exigir second reviewer; política humana PENDING. Renovação respeita limites homologados. Nunca existe override para I01–I20: sem duplicar ordinal, reutilizar RETIRED, aumentar100, escolher número ou admitir PF não verificada. Exceção de seleção também precisa motivo visível e mesma elegibilidade, não privilégio oculto de convite.
 
 ## Controles técnicos e operacionais futuros
 

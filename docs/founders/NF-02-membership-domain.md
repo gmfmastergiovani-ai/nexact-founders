@@ -35,7 +35,7 @@ AVAILABLE é condição conceitual de ordinal ainda não atribuído; não requer
 
 ## Identidade e duplicidade real
 
-Constraints garantem unicidade por person_ref canônico, não descobrem automaticamente que duas contas são a mesma PF. Antes de HOLD/admissão, verificar sujeito e resolver suspeita de duplicidade por processo minimizado/auditável (D07). Em ambiguidade, IDENTITY_VERIFICATION_REQUIRED ou IDENTITY_CONFLICT: não admitir preventivamente e depois “fundir números”.
+Constraints garantem unicidade por person_ref canônico, não descobrem automaticamente que duas contas são a mesma PF. Antes de HOLD/admissão, verificar sujeito e resolver suspeita de duplicidade por processo minimizado/auditável (NF02-OD-07). Em ambiguidade, IDENTITY_VERIFICATION_REQUIRED ou IDENTITY_CONFLICT: não admitir preventivamente e depois “fundir números”.
 
 Se duplicidade humana for descoberta depois, revisão sensível com trilha histórica, sem reatribuir/apagar ordinal para liberar capacidade. Não fingir garantia biométrica/documental inexistente; método e evidências dependem de Legal Gate. Migração de conta da mesma pessoa altera vínculo, não Founder Since ou titular.
 

@@ -1,62 +1,399 @@
 # NF-02 — Open Human Decisions
 
-**7 decisões operacionais PENDING**. Não reabrem as21 ODs NF-00 nem políticas NF-01. Recomendação não é homologação. Infra transacional/constraints são requisitos técnicos propostos, não escolha de tecnologia.
+**7 NF02-ODs PENDING**. Mesmas sete decisões já identificadas; padronização de IDs solicitada nas seções57–60. Mapeamento histórico D01→NF02-OD-01 até D07→NF02-OD-07, sem criar/fundir/remover escolhas. Não são ODs NF-00. Recomendações preservadas, não homologadas.
 
-## D01 — Selection Priority
+## NF02-OD-01 — Selection Priority
 
-Question: como oferecer capacidade quando elegíveis excedem vagas?
-- FIFO após elegibilidade: transparente e auditável; revisão mais lenta pode afetar posição.
-- Review priority: agiliza casos úteis, mas exige critérios explícitos e risco de opacidade.
-- Cohort selection: compara conjunto na mesma janela, com espera e maior carga.
-- Hybrid: janela/coorte com desempate FIFO, flexível mas mais complexo.
+### Question
 
-**Recommendation: FIFO após elegibilidade**, eligible_at backend e desempate estável application_id, com fila comum convite/público. Review deve usar mesma régua e prazo operacional posteriormente definido; registrar revisões. Define prioridade de HOLD, nunca ordinal; número segue commit. Dependência D07. **Human Decision: PENDING**.
+Como oferecer capacidade quando elegíveis excedem posições disponíveis?
 
-## D02 — HOLD Duration
+### Context
 
-| Opção | Experiência / urgência | Abandono / recuperação / capacidade / suporte |
-|---|---|---|
-| 24h | Rápido, urgência alta | Libera cedo mas aumenta expiração/recontato, limita fusos/rotina |
-| 48h | Equilíbrio proposto para concluir requisitos | Capacidade retida moderadamente, suporta recuperação sem longa espera |
-| 72h | Mais flexível | Menos pressão, porém bloqueia fila por mais tempo e pode postergar abandono |
+Convite e candidatura pública compartilham elegibilidade; prioridade de seleção não define ordinal.
 
-**Recommendation:48h**, contado da criação, horário exibido com timezone; motivação qualitativa, sem dados empíricos de abandono. Valor final **TBD** até homologação. Não contar da abertura do e-mail porque poderia virar hold infinito. Dependências D01/D05. **Human Decision: PENDING**.
+### Option A
 
-## D03 — HOLD Renewal
+FIFO após elegibilidade: transparente/auditável; tempo de revisão pode afetar ordem.
 
-Alternativas: sem renovação (simples, menos tolerante a incidentes); uma extensão limitada (recupera casos justificados); intervenção administrativa aberta (flexível, risco de privilégio/hold infinito).
+### Option B
 
-**Recommendation: uma extensão administrativa excepcional de até24h, somente ACTIVE antes da expiração, teto absoluto72h desde criação**, reason e versão, sem reset por replay. Assume D02=48h; se duração aprovada diferir, reavaliar teto em conjunto. Sem ressurreição de EXPIRED; novo hold depende de fila/capacidade. Dependências D02/D06. **Human Decision: PENDING**.
+Review priority: flexível, mas depende de critérios explícitos para evitar privilégio opaco.
 
-## D04 — Capacity Display
+### Option C
 
-Exato: transparência, mas snapshots/races e H volátil podem confundir reserva com número.
-Faixa: menos volatilidade, mas menos precisão.
-Apenas disponibilidade: informa possibilidade de candidatura sem falsa precisão.
-Nenhum contador: mínimo risco de desatualização, menos transparência.
+Cohort selection: comparação conjunta por janela, com maior espera/carga.
 
-**Recommendation: apenas disponibilidade operacional**, com atualização/timestamp e aviso de confirmação final no backend. Não prometer número/vaga nem criar falsa escassez. Não mostrar ordinal futuro. Disponibilidade deve considerar geração/janela, não apenas free>0; candidatura pode existir sem capacidade imediata conforme política. **Human Decision: PENDING**.
+### Option D
 
-## D05 — Pilot Sizing / Window
+Hybrid: coorte/janela com desempate FIFO; maior complexidade.
 
-Fixed small cohort: simples, número sem base pode exceder suporte.
-Percentage of100: fácil calcular, fraca ligação com operação.
-Operational capacity based: liga orçamento a suporte/revisão/observabilidade, exige evidência.
+### Recommendation
 
-**Recommendation: operational capacity based**, admission_budget por janela e orçamento de holds, limitado pela capacidade global. Quantidade e janela **TBD**; justificar com capacidade de atendimento e prontidão, não inventar “primeiros10”. Admitidos são reais, ordem contínua, sem posições descartáveis. Dependências D01/D02/D07 e gates de operação. **Human Decision: PENDING**.
+FIFO após elegibilidade, eligible_at backend e desempate estável application_id; fila comum.
 
-## D06 — Administrative Exceptions / Second Review
+### Why
 
-Alternativas: nenhum override; comandos limitados com auditoria; override amplo.
-**Recommendation: comandos limitados de recuperação/revisão, reason obrigatório e segunda pessoa para atos sensíveis** (encerramento, vínculo/identidade, exceção de seleção/processo). Sem permissão de violar invariantes, escolher número, transferir/reutilizar ou ampliar geração. Equipe pequena pode aguardar revisor, não pular controle. Definir quais papéis reais aprovam antes de operar. Dependência Legal Gate; não substitui regras estruturais. **Human Decision: PENDING**.
+Preserva transparência sem confundir fila com número; review usa mesma régua e mudanças registradas.
 
-## D07 — Eligibility Criteria / Person Verification
+### Product Impact
 
-Framework candidato: fit profissional/produto, interesse de feedback, compatibilidade quando relevante ao piloto e integridade/aceites. Alternativas: checklist objetivo versionado com evidência mínima; score ponderado; avaliação discricionária ampla.
-**Recommendation: checklist versionado, sem score/quotas**, reviewer e reason codes; comprovação proporcional sob Legal Gate. Aprovar critérios concretos e método mínimo de resolver PF canônica/aliases antes da operação. Convites usam mesma régua; capacidade separada de aptidão. Não inventar profissão obrigatória, dado pessoal exigido ou penalidade por recusar teste. Dependência Legal Gate. **Human Decision: PENDING**.
+MEDIUM
 
-## Ordem e gates
+### Operational Impact
 
-Homologar D07→D01→D02+D03→D05→D06→D04; D06 deve estar operacional antes de aplicar qualquer extensão/exceção. Ordem é revisão, não execução. Critérios D07 e duração D02 bloqueiam operações reais respectivas; não bloqueiam documentar o domínio.
+HIGH
 
-Legal Gate, responsáveis nomeados, política de evidência/recurso e prontidão operacional continuam requisitos de implantação. Datas, quotas de rate limit e tecnologia são detalhamento posterior, não decisões humanas inventadas neste pacote. Nenhum valor recomendado está ativo.
+### Security / Integrity Impact
+
+MEDIUM
+
+### Reversibility
+
+MODERATE
+
+### Dependencies
+
+NF02-OD-07. Congelar regra antes de selecionar a primeira coorte; mudança futura prospectiva com impacto na fila documentado.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-02 — HOLD Duration
+
+### Question
+
+Qual prazo de reserva finita deve ser adotado?
+
+### Context
+
+Prazo NF-00 permanece TBD; expiração libera apenas capacidade.
+
+### Option A
+
+24h: liberação rápida e urgência alta; maior risco de abandono/recontato.
+
+### Option B
+
+48h: equilíbrio entre rotina, recuperação e retenção de capacidade.
+
+### Option C
+
+72h: flexibilidade maior, mas bloqueia fila por mais tempo.
+
+### Recommendation
+
+48h desde a criação; horário exibido com timezone. Valor final TBD.
+
+### Why
+
+Equilíbrio qualitativo, não estimativa empírica; contar da abertura de mensagem permitiria prazo indefinido.
+
+### Product Impact
+
+MEDIUM
+
+### Operational Impact
+
+HIGH
+
+### Security / Integrity Impact
+
+MEDIUM
+
+### Reversibility
+
+MODERATE
+
+### Dependencies
+
+NF02-OD-01 e NF02-OD-05. Revisar junto ao orçamento piloto; recomendações acopladas não significam aprovação circular.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-03 — HOLD Renewal
+
+### Question
+
+Permitir renovação e sob quais limites?
+
+### Context
+
+Replay não renova prazo; terminais não podem ressuscitar.
+
+### Option A
+
+Nenhuma renovação: simples, menos tolerante a incidentes.
+
+### Option B
+
+Uma extensão limitada: permite recuperação com teto controlado.
+
+### Option C
+
+Intervenção administrativa aberta: flexível, mas risco de privilégios e HOLD indefinido.
+
+### Recommendation
+
+Uma extensão administrativa excepcional de até24h, somente ACTIVE antes da expiração, teto absoluto72h desde criação.
+
+### Why
+
+Mantém capacidade finita e permite recuperação auditada; reason e versão obrigatórios. Assume duração48h; se ela mudar, revisar o teto. EXPIRED exige novo hold/seleção/capacidade.
+
+### Product Impact
+
+MEDIUM
+
+### Operational Impact
+
+HIGH
+
+### Security / Integrity Impact
+
+HIGH
+
+### Reversibility
+
+MODERATE
+
+### Dependencies
+
+NF02-OD-02 e NF02-OD-06. Nenhuma extensão ativa antes de homologação.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-04 — Capacity Display
+
+### Question
+
+Qual informação de capacidade mostrar futuramente ao público?
+
+### Context
+
+Snapshot não reserva vaga; H muda por expiração e consumo.
+
+### Option A
+
+Contador exato: transparência, mas races/volatilidade e confusão entre reserva e número.
+
+### Option B
+
+Faixa: reduz oscilação, perde precisão.
+
+### Option C
+
+Apenas disponibilidade: informa estado operacional sem falsa precisão.
+
+### Option D
+
+Oculto: reduz desatualização aparente, mas informa menos.
+
+### Recommendation
+
+Apenas disponibilidade operacional, com atualização/timestamp e confirmação final no backend.
+
+### Why
+
+Evita prometer ordinal ou criar falsa escassez; considerar geração e janela, não apenas free>0. Nenhuma página implementada.
+
+### Product Impact
+
+MEDIUM
+
+### Operational Impact
+
+MEDIUM
+
+### Security / Integrity Impact
+
+LOW
+
+### Reversibility
+
+EASY
+
+### Dependencies
+
+NF02-OD-05 para refletir janelas. Não bloqueia invariantes; definir antes de publicar.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-05 — Pilot Sizing / Window
+
+### Question
+
+Como definir orçamento e janela do Controlled Pilot?
+
+### Context
+
+Cada admitido é Founder real; piloto não tem posições descartáveis.
+
+### Option A
+
+Coorte pequena fixa: simples, mas número sem evidência pode superar suporte.
+
+### Option B
+
+Percentual de100: fácil calcular, pouco relacionado à capacidade operacional.
+
+### Option C
+
+Capacidade operacional: liga orçamento a revisão/suporte/observabilidade e exige evidência.
+
+### Recommendation
+
+Capacidade operacional, com admission_budget e orçamento de holds por janela; quantidade/janela TBD.
+
+### Why
+
+Limitar pela capacidade global e evidência de suporte; não inventar primeiros10, quotas profissionais ou janela definitiva.
+
+### Product Impact
+
+HIGH
+
+### Operational Impact
+
+HIGH
+
+### Security / Integrity Impact
+
+MEDIUM
+
+### Reversibility
+
+MODERATE
+
+### Dependencies
+
+NF02-OD-01, NF02-OD-02, NF02-OD-07 e gates de operação. Método/orçamento futuro é ajustável; admissões já feitas são irreversíveis e não se desfazem ao reduzir piloto.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-06 — Administrative Exceptions / Second Review
+
+### Question
+
+Quais comandos administrativos e revisão independente permitir?
+
+### Context
+
+Exceção de processo não pode violar número/capacidade/identidade homologados.
+
+### Option A
+
+Inexistente: reduz risco de abuso, limita recuperação.
+
+### Option B
+
+Restrito: comandos de recuperação/revisão, reason/audit e segundo revisor para atos sensíveis.
+
+### Option C
+
+Override amplo: flexibilidade com risco alto; nunca pode burlar invariantes.
+
+### Recommendation
+
+Restrito, com reason obrigatório e segunda pessoa para encerramento, identidade/vínculo e exceções sensíveis de seleção/processo.
+
+### Why
+
+Reduz abuso e permite recuperação; equipe pode aguardar revisão, não dispensar controle. Nenhuma escolha de ordinal, transferência, reuso ou ampliação de100.
+
+### Product Impact
+
+MEDIUM
+
+### Operational Impact
+
+HIGH
+
+### Security / Integrity Impact
+
+HIGH
+
+### Reversibility
+
+DIFFICULT
+
+### Dependencies
+
+Legal Gate; NF02-OD-03 para extensão. Regras de controle podem mudar, mas fechamento/decisões já executadas têm efeitos duráveis; avaliar antes de operar.
+
+### Human Decision
+
+**PENDING**
+
+## NF02-OD-07 — Eligibility Criteria / Person Verification
+
+### Question
+
+Quais critérios objetivos e evidências mínimas validar antes de admissão?
+
+### Context
+
+Framework proposto inclui fit/feedback/compatibilidade quando relevante/integridade; canonical person não é resolvida apenas por constraint.
+
+### Option A
+
+Checklist objetivo versionado, evidência mínima e reason codes.
+
+### Option B
+
+Score ponderado: padroniza ranking, mas exige pesos e justificativa não existentes.
+
+### Option C
+
+Avaliação discricionária ampla: flexível, maior risco de opacidade/desigualdade.
+
+### Recommendation
+
+Checklist versionado sem score/quotas, mesma régua por origem e comprovação proporcional sob Legal Gate.
+
+### Why
+
+Aprovar critérios concretos/método de PF canônica antes da operação, sem inventar documentos obrigatórios ou penalidade por recusar Beta. Capacidade separada de aptidão.
+
+### Product Impact
+
+HIGH
+
+### Operational Impact
+
+HIGH
+
+### Security / Integrity Impact
+
+HIGH
+
+### Reversibility
+
+DIFFICULT
+
+### Dependencies
+
+Legal Gate. NF02-OD-01 usa seu resultado; mudança prospectiva exige revisão de impacto, sem apagar histórico ou renumerar admitidos.
+
+### Human Decision
+
+**PENDING**
+
+## Ordem e Implementation Readiness
+
+**NF-02 IMPLEMENTATION READINESS: READY_AFTER_HUMAN_DECISIONS**. Homologar NF02-OD-07→NF02-OD-01→NF02-OD-02+NF02-OD-03→NF02-OD-05→NF02-OD-06→NF02-OD-04. Duração/piloto têm acoplamento: avaliar conjuntamente, não usar dependência como autorização tácita. Controles NF02-OD-06 precisam existir antes de exceções/renovação operacional.
+
+Após homologação e atualização dos parâmetros na especificação, reavaliar **READY_FOR_ARCHITECTURE** e autorizar separadamente **NF-03 — Founder System Technical Architecture**. Não iniciar NF-03 ou backend aqui.
+
+## Technical Recommendations — não Human Decisions adicionais
+
+Backend authority, unique constraints, idempotency_key, correlation_id, transaction boundary, coordenação e auditoria decorrem dos invariantes. São requisitos/recomendações técnicos documentados; não criar ODs para que o proprietário escolha nomes de coluna, banco, framework ou provedor neste marco. Estratégia concreta virá no NF-03 autorizado. Legal Gate, responsáveis nomeados, retenção/Termos e prontidão continuam gates, não novas ODs inventadas.
