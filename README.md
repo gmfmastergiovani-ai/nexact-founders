@@ -1,5 +1,19 @@
 # NEXACT Founders
 
+## NF-01C — políticas humanas definidas
+
+**COMMERCIAL_POLICY_DEFINED_COST_DATA_REQUIRED**. Margem sobre receita líquida: TARGET60/PASS50/CONDITIONAL40/FAIL abaixo de40. Best Eligible Price aprovado; direção do assento principal aprovada; adicionais pendentes. FD35 prioritário, sem homologação. Os blocos anteriores são históricos.
+
+- [Human Commercial Parameters e próximos dados](docs/founders/NF-01C-human-commercial-parameters.md)
+- [Margin Policy, proteção e revisão](docs/founders/NF-01C-margin-policy.md)
+- [Seat Policy](docs/founders/NF-01C-seat-policy.md)
+- [Vectorizer Low-Ticket Review](docs/founders/NF-01C-vectorizer-low-ticket-review.md)
+- [64 reavaliações de desconto](docs/founders/NF-01C-discount-evaluation.md)
+- [Custos controlados, infraestrutura e suporte](docs/founders/NF-01C-controlled-cost-parameters.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Próxima ação: custos críticos de uma configuração mensal candidata. Sem oferta, alteração de produtos/proteção, automação de alertas ou push.
+
 ## NF-01B — custos e margem
 
 **MARGIN_MODEL_READY_FOR_HUMAN_INPUT**. 64 linhas e 192 tetos calculados; custos reais e margem mínima pendentes. FD35 permanece em validação, sem homologação. Blocos anteriores preservam o histórico.

@@ -1,5 +1,9 @@
 # NF-01B — Can We Sustain 35%?
 
+## Atualização NF-01C
+
+Todas as 16 configurações FD35: **FD35 — COST VALIDATION REQUIRED**. [Reavaliação](NF-01C-discount-evaluation.md) aplica política humana TARGET60/PASS50/CONDITIONAL40 sobre receita líquida. Critérios PROMISING/TIGHT/UNLIKELY abaixo são interpretação histórica complementar, não substituem o gate vigente. Nenhuma troca automática para FD30.
+
 **FD35: INSUFFICIENT_DATA**. Maior benefício razoavelmente sustentável é o objetivo; dados ausentes não autorizam FD20 por conservadorismo nem FD35 por entusiasmo.
 
 Na tabela, receita disponível antes de deduções = F; receita efetivamente disponível = F−D_i (UNKNOWN). Tetos de custo antes de deduções em BRL/mês, truncados em centavos.

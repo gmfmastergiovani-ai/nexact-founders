@@ -1,5 +1,9 @@
 # NF-01B — Cost Ceiling Matrix
 
+## Leitura vigente NF-01C
+
+Valores NF-01B preservados. A [política humana NF-01C](NF-01C-human-commercial-policy.md) agora adota margem sobre NetRevenue: Gate60=TARGET, Gate50=mínimo PASS, Gate40=limite CONDITIONAL. [Reavaliação completa](NF-01C-discount-evaluation.md). As declarações abaixo de thresholds não aprovados são históricas; custos/deduções permanecem desconhecidos.
+
 **DERIVED — MARGIN GATE MODELING SCENARIOS**, BRL/mês. 16 configurações pagas × quatro FDs = 64 linhas, 192 tetos. Fonte: [inputs](NF-01-pricing-modeling-inputs.md) e [bundles](NF-01-bundle-analysis.md). Nenhum custo real ou threshold corporativo aprovado.
 
 ## Definições e precisão

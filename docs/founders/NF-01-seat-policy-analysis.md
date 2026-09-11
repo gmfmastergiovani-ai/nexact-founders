@@ -1,4 +1,18 @@
-# NF-01B — Seat Policy Analysis
+# NF-01C — Seat Policy Analysis
+
+**HUMAN COMMERCIAL DIRECTION — APPROVED FOR MODELING**: desconto integral prioritariamente no assento principal. Adicionais: **SEPARATE COMMERCIAL RULE REQUIRED**; não herdam integral automaticamente.
+
+| Modelo adicional | Receita candidata antes de deduções | Consequência |
+|---|---|---|
+| A — No Founder Discount | F_principal + kP_adicional | Simples; sem desconto herdado; preço comercial definitivo ainda não aprovado |
+| B — Reduced Team Discount | F_principal + k×ROUND_HALF_UP(P_adicional(1−d_team),2) | Condição inferior à principal; d_team UNKNOWN, sem percentual homologado |
+| C — Organization Offer | F_principal + oferta organizacional para escopo adicional distinto | Precificação própria UNKNOWN; evitar sobreposição/licença duplicada do principal |
+
+Recomendar arquitetura de elegibilidade separada para principal, adicionais e organização: A como referência de comparação; B/C mediante custo e regra própria. Nenhuma escolha final A/B/C ou preço organizacional feita. Quantidade k, módulos, compartilhamento, limites e uso dependem de evidência. Identidade Founder não multiplica 100 posições nem autoriza extensão ilimitada/revenda.
+
+## Histórico NF-01B
+
+A direção principal/adicionais antes candidata foi aprovada para modelagem acima. Extensão integral em todos, abaixo, é alternativa histórica de comparação, não regra vigente.
 
 **PROPOSED FOR HUMAN REVIEW**. Identidade PF histórica e organização associada não mudam. Licença, quantidade máxima e permissões técnicas não são homologadas aqui.
 

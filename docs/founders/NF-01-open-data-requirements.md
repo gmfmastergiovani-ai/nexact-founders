@@ -1,5 +1,13 @@
 # NF-01 — Open Data Requirements
 
+## Estado vigente NF-01C — parâmetros humanos recebidos
+
+Lista final de coleta: [10 itens Critical e Commercial/Operational, com WHY NEEDED / WHAT IT UNLOCKS / CURRENT STATUS](NF-01C-human-commercial-parameters.md). Essa lista consolida os DR históricos abaixo. Primeiro obter tributação, cobrança, infraestrutura incremental, externos e suporte para uma configuração; não pedir novamente decisões humanas já registradas.
+
+RESOLVED: margem sobre NetRevenue; TARGET60/PASS50/CONDITIONAL40/FAIL abaixo de40; Best Eligible Price aprovado; principal integral e adicionais sem herança automática aprovados para modelagem. [Registro humano](NF-01C-human-commercial-policy.md). Não solicitar novamente homologação desses pontos como se estivessem abertos.
+
+OPEN: EffectiveTaxRate/base fiscal, taxas de cobrança, infraestrutura/terceiros/uso, suporte, limites e regra dos adicionais, stress/horizonte/cobertura fixa e prontidão. [Parâmetros controlados](NF-01C-controlled-cost-parameters.md). Deduções e custos reais ainda necessários para classificar os descontos. Os itens históricos abaixo que pedem escolher denominador/threshold ou aprovar Best Eligible Price estão superados neste escopo.
+
 ## Coleta prioritária vigente NF-01B
 
 **MARGIN_MODEL_READY_FOR_HUMAN_INPUT**. Limites condicionais calculados; UNKNOWNs não bloqueiam modelagem. Esta lista curta agrupa os DR existentes, sem criar novas decisões NF-00:

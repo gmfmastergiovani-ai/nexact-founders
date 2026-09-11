@@ -1,5 +1,9 @@
 # NF-01B — Cost Baseline
 
+## Atualização NF-01C
+
+[Política humana vigente](NF-01C-human-commercial-policy.md): margem principal sobre NetRevenue, TARGET60/PASS50/CONDITIONAL40. [Parâmetros controlados](NF-01C-controlled-cost-parameters.md) estabelecem nomes vigentes e sensibilidades. Custos reais continuam UNKNOWN; inventário e Fully Loaded abaixo preservados. Referências a denominador/threshold ilustrativo ou pendente abaixo são históricas.
+
 Data: 2026-09-11. **MARGIN_MODEL_READY_FOR_HUMAN_INPUT**. Inputs do NF-01A e continuação humana das seções 18–31 preservados. Valores mensais BRL são modelagem, nunca oferta. Não foram fornecidos extratos, contratos de cobrança, faturas de infraestrutura ou medições de suporte; nenhum custo real foi estimado como fato.
 
 ## Proveniência e unidades

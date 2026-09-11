@@ -1,3 +1,106 @@
+# NF-01C — Human Commercial Parameters Execution Report
+
+## Status
+
+**COMMERCIAL_POLICY_DEFINED_COST_DATA_REQUIRED** — 2026-09-11. Seções 1–37 recebidas em três partes e integralmente tratadas. Processamento parcial preservado; nenhuma decisão humana reaberta. Custos reais continuam desconhecidos.
+
+## Margin Policy
+
+**APPROVED FOR NF-01 MODELING**: Contribution/NetRevenue. TARGET≥60%; PASS≥50% e <60%; CONDITIONAL≥40% e <50%; FAIL<40%. Mínimo ordinário 50%; classificação sem arredondar percentuais. Fully Loaded complementar. CONDITIONAL exige justificativa; FAIL só admite exceção humana expressa.
+
+## Founder Discount
+
+FD20, FD25, FD30 e FD35 permanecem cenários não homologados. 64 linhas pagas reavaliadas, 192 tetos pré-deduções preservados; todas **INSUFFICIENT_DATA — COST CEILING KNOWN**. Free tem margem NOT_APPLICABLE.
+
+## FD35
+
+**PRIORITY SCENARIO — NOT YET APPROVED**; **COST VALIDATION REQUIRED** para 16 configurações. Não substituir por FD30/FD20 automaticamente. PASS ceilings antes de deduções: PRO2D29,22; PRO3D38,97; Vectorizer6,47; B11 74,62.
+
+## Primary Seat
+
+**APPROVED COMMERCIAL DIRECTION**: desconto integral prioritariamente no principal.
+
+## Additional Seats
+
+**SEPARATE RULE — PENDING**. A preço normal, B desconto reduzido e C oferta organizacional comparados; arquitetura separada recomendada, sem percentual/preço/limite final.
+
+## Best Eligible Price
+
+**APPROVED**. Menor preço final legitimamente elegível, sem stacking. Promoção melhor não extingue proteção; ao terminar, condição Founder volta a determinar preço, considerando demais ofertas ainda elegíveis. Exemplo humano: 100/65/60 → 60, não 39.
+
+## Vectorizer
+
+**LOW-TICKET ECONOMICS REVIEW — REQUIRED**: análise V1 mensal, V2 anual TBD, V3 bundles selecionados e V4 standalone TBD preparada. Input19,90 preservado; FD35=12,94; R$1≈7,73% da receita. Não rejeitar ticket baixo nem presumir custo zero; analisar arquitetura antes de concluir aumento de preço. Sem créditos/pay-per-use.
+
+## PRO 3D
+
+**PRO 3D COMMERCIAL READINESS GATE — PENDING**, independente do Margin Gate, inclusive bundles associados.
+
+## Tax
+
+**TAX MODEL — TBD / HUMAN INPUT REQUIRED**. EffectiveTaxRate parametrizada; cenários numéricos estritamente ILLUSTRATIVE TAX SCENARIO. Nenhum regime ou alíquota real escolhido.
+
+## Payment
+
+**PAYMENT PROVIDER — TBD**. PaymentPercentageFee/PaymentFixedFee/SettlementCost/RefundCost/ChargebackCost preparados. Mensal/anual futuro e baixo ticket analisados sem gateway ou preço anual definidos.
+
+## Infrastructure
+
+**DATA REQUIRED**. Inventário de 11 componentes: hosting, storage, database, authentication, CDN, telemetry, APIs, AI, processing, update distribution e licensing. Shared/Fixed separado de Incremental; drivers/unidade/fonte, degraus e dupla contagem documentados.
+
+## Support
+
+**DATA REQUIRED**. SupportMinutesPerUser × SupportCostPerMinute por categoria/produto/período. Onboarding, técnico, comercial, conta, Founder, feedback, incidentes e produto separados; LOW/TYPICAL/HIGH sem valores inventados.
+
+## Long-Term Protection
+
+Percentual protegido sobre tabela vigente, sem nominal price lock. Política aplicada ao stress parametrizado existente; resultados reais ainda UNKNOWN. Produtos futuros exigem inclusão específica. Sustentabilidade não autoriza redução arbitrária/retroativa.
+
+## Margin Erosion
+
+**Founder Margin Erosion Alert** documentado: evento, estados, causa, impacto, ação, responsável futuro e data. Revisar quedas TARGET→PASS→CONDITIONAL→FAIL e saltos de faixa. Sem software/automação. Percentual protegido é LAST RESORT, exigindo evidência, decisão humana, impacto, Termos/Legal Gate e tratamento não arbitrário; alteração não autorizada.
+
+## Market × Margin
+
+Matriz cobre 16 configurações nos quatro FDs. Sinal nominal **ATTRACTIVE BUT UNPROVEN** em PRO2D/PRO3D/B3/B4; demais sem comparador suficiente. Nenhuma linha ATTRACTIVE AND SUSTAINABLE ou SUSTAINABLE BUT NOT COMPETITIVELY ATTRACTIVE comprovada. Benchmarks históricos, não nova pesquisa.
+
+## Remaining Human Inputs
+
+Critical: tributação, cobrança, infra incremental, externos e suporte. Commercial/Operational: adicionais, dependências add-ons, anual, standalone Vectorizer e prontidão PRO3D. WHY NEEDED / WHAT IT UNLOCKS / CURRENT STATUS nos [parâmetros humanos](NF-01C-human-commercial-parameters.md). Não pedir novamente políticas já definidas.
+
+## Files
+
+Criados durante NF-01C, incluindo processamento parcial:
+- [Human Commercial Parameters](NF-01C-human-commercial-parameters.md)
+- [Margin Policy](NF-01C-margin-policy.md)
+- [Seat Policy](NF-01C-seat-policy.md)
+- [Vectorizer Low-Ticket Review](NF-01C-vectorizer-low-ticket-review.md)
+- [Registro humano preservado](NF-01C-human-commercial-policy.md)
+- [Discount Evaluation](NF-01C-discount-evaluation.md)
+- [Controlled Cost Parameters](NF-01C-controlled-cost-parameters.md)
+
+Atualizados: [Margin Gate](NF-01-margin-gate.md), [Cost Ceiling Matrix](NF-01-cost-ceiling-matrix.md), [Seat Analysis](NF-01-seat-policy-analysis.md), [Best Eligible Price](NF-01-best-eligible-price.md), [Open Data](NF-01-open-data-requirements.md), [Cost Baseline](NF-01-cost-baseline.md), [FD35 Test](NF-01-fd35-stress-test.md), este relatório e [README](../../README.md).
+
+Documentos com nomes adicionais do processamento parcial foram preservados e vinculados aos artefatos finais por função, sem criar segunda análise concorrente. Histórico NF-01B e anterior permanece abaixo e no Git.
+
+## Validation
+
+192 tetos conferidos em decimal e sete fronteiras de margem verificadas no processamento NF-01C; preços/tetos Vectorizer conferidos. Validação final inclui preservação dos 192 valores NF-01B, contagem de 64 linhas, links locais, cobertura dos 10 inputs e escopo documental. NF-00/ADR/entry brief sem diff contra tag; sem produto alterado.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**; baseline **e289f8b369e240f2c6b60851ee3091ae97a85bad**. Alterações parciais NF-01C preservadas e integradas no commit documental final solicitado: **docs(founders): finalize NF-01C human commercial policy**. Hash real informado na resposta e recuperável no log, sem autorreferência dentro do commit. Tag nf-00-homologated preservada; nenhum push.
+
+## Next Action
+
+Fornecer Critical1–5 para uma configuração mensal candidata prioritária, com fonte/período/unidade/driver e faixa de uso. Reexecutar FD35 e os outros cenários, aplicando a margem já definida; então submeter percentual/condição à decisão humana. Não lançar, publicar preços, escolher gateway/regime, definir anual/standalone/adicionais, implementar alerta ou alterar proteção/produtos.
+
+---
+
+# Histórico NF-01B e anteriores
+
+Os estados abaixo são fotografias históricas; políticas resolvidas no NF-01C não permanecem pendentes por referência a esses relatórios.
+
 # NF-01B — Cost & Margin Execution Report
 
 ## Status

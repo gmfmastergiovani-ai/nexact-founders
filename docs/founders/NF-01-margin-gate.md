@@ -1,5 +1,15 @@
 # NEXACT Founder Margin Gate
 
+## Estado vigente NF-01C
+
+Conclusão documental: **APPROVED FOR NF-01 MODELING**. [Proteção, revisão e Founder Margin Erosion Alert](NF-01C-margin-policy.md) completam o gate; alerta é conceito documental, não automação. [Parâmetros finais](NF-01C-human-commercial-parameters.md) registram pendências reais.
+
+**HUMAN COMMERCIAL POLICY INPUT**: ContributionMargin=Contribution/NetRevenue; TARGET ≥60%, PASS ≥50% e <60%, CONDITIONAL ≥40% e <50%, FAIL <40%. Mínimo ordinário 50%; TARGET também o satisfaz. [Política e precedência completas](NF-01C-human-commercial-policy.md).
+
+Denominador e thresholds deixaram de ser UNKNOWN. Custos reais não: [64 linhas reavaliadas](NF-01C-discount-evaluation.md) permanecem INSUFFICIENT_DATA — COST CEILING KNOWN. CONDITIONAL requer justificativa; não é aprovação automática. TARGET/PASS financeiro tampouco homologa desconto ou lançamento.
+
+**Os blocos NF-01B/NF-01A abaixo são históricos.** Suas afirmações sobre threshold/denominador abertos e regra antiga de CONDITIONAL foram substituídas pela política NF-01C. A métrica sobre FounderPrice é apenas comparação histórica; Fully Loaded é complementar.
+
 ## Atualização vigente NF-01B — 2026-09-11
 
 **MARGIN GATE RECOMMENDATION: INSUFFICIENT_DATA**. 40%, 50%, 60% são **MARGIN GATE MODELING SCENARIOS**, não thresholds homologados. Não há evidência de custos/risco/volume/cobertura fixa para recomendar 40/50/60 ou outro valor corporativo.
