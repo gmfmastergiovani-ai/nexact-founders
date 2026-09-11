@@ -2,6 +2,12 @@
 
 Status: **MODEL_COMPLETE_DATA_REQUIRED**. Data: **2026-09-10**. Recomendação comercial não homologada.
 
+## Atualização vigente NF-01A
+
+**HUMAN-PROVIDED PRICING MODELING INPUT**, 2026-09-10: Free 0,00; PRO 2D 89,90; PRO 3D 119,90; Architecture +39,90; Topography +49,90; Vectorizer +19,90, em BRL/mês. Não são tabela aprovada ou oferta. [Inputs e arquitetura](NF-01-pricing-modeling-inputs.md), [preços calculados](NF-01-pricing-scenarios.md), [bundles](NF-01-bundle-analysis.md), [mercado](NF-01-competitive-positioning.md), [funcionalidades](NF-01-feature-price-matrix.md).
+
+Free → PRO 2D → PRO 3D com add-ons é arquitetura candidata adotada para modelagem. Matrix continua mecanismo provisório de avaliação de desconto por escopo; arquitetura de níveis e arquitetura de descontos são decisões diferentes. **PRO 3D COMMERCIAL READINESS GATE — PENDING**. Custos/margem mínima não resolvidos.
+
 ## Baseline e autoridade
 
 Commit 62fb438225f44b45bee77288cb00c4f5b75cb09c; tag nf-00-homologated. Leitura integral da [especificação](NF-00-consolidated-specification.md), [registro de 21 decisões](NF-00-decision-register.md) e [entry brief](NF-01-entry-brief.md) realizada antes da modelagem. Branch codex/nf-01-commercial-model. NF-00 preservado; nenhum NF-00 DECISION CONFLICT identificado.
@@ -14,7 +20,7 @@ HUMAN DECISION: membership gratuito; Founder PF; percentual sobre tabela vigente
 |---|---|
 | FACT | Conteúdo verificável de fonte identificada, com limites de data/escopo; evidência técnica não prova prontidão comercial |
 | HUMAN DECISION | Direção expressamente homologada no NF-00, não alterada aqui |
-| INPUT | FD20/FD25/FD30/FD35 e dimensões solicitadas; não preços ou oferta aprovada |
+| INPUT | FD20/FD25/FD30/FD35, dimensões e preços-modelo humanos NF-01A; nenhum é oferta aprovada |
 | ASSUMPTION | Hipótese explicitada com domínio de validade; somente ILLUSTRATIVE ASSUMPTION em testes sintéticos |
 | UNKNOWN | Dado não comprovado: UNKNOWN / DATA REQUIRED, nunca zero implícito |
 
@@ -24,7 +30,7 @@ As [fontes e lacunas](NF-01-open-data-requirements.md) distinguem documentação
 
 Uma linha representa **produto + plano/versão + plataforma + moeda + jurisdição + período de cobrança + unidade/escopo + cenário de desconto/uso/suporte/custos**. Comparações exigem bases iguais. Não misturar assinatura mensal com anual, licença perpétua com recorrente ou preço por assento com pacote.
 
-P = StandardPrice vigente da unidade comercial definida; d = desconto como fração. P deve ser positivo para margem percentual. Custos e receitas referem-se ao mesmo período/unidade, com tratamento de impostos documentado pelo responsável financeiro. O modelo adota FounderPrice como valor bruto de referência para a razão solicitada; não muda automaticamente denominador para receita líquida. Quando tributos forem cobrados por fora, conciliar preço, recebimento e pass-through separadamente antes de aplicar o modelo.
+P = preço de referência da unidade comercial definida; neste NF-01A, usar o Modeling Price humano, sem chamá-lo de tabela vigente aprovada; d = desconto como fração. P deve ser positivo para margem percentual. Custos e receitas referem-se ao mesmo período/unidade, com tratamento de impostos documentado pelo responsável financeiro. O modelo adota FounderPrice como valor bruto de referência para a razão solicitada; não muda automaticamente denominador para receita líquida. Quando tributos forem cobrados por fora, conciliar preço, recebimento e pass-through separadamente antes de aplicar o modelo.
 
 ### Fórmulas canônicas
 
@@ -56,7 +62,7 @@ OperationalContribution = TotalContribution − IncrementalProgramFixedCosts, no
 - Tributos/taxas/custos variáveis de receita entram antes de NetRevenue; não repeti-los em OtherIncrementalCosts.
 - Reembolsos/cancelamentos e taxas não devolvidas devem ter convenção explícita: conciliar receita revertida e custos irrecuperáveis uma vez. Não presumir estorno integral de impostos/taxas.
 - Custos de terceiros rateados em produto não entram de novo como infraestrutura compartilhada. Custos fixos não são zero por falta de medição.
-- Não arredondar cálculos intermediários como política definitiva. Registrar arredondamento e precisão no momento de fechar oferta.
+- NF-01A: preços modelados em BRL usam ROUND_HALF_UP a duas casas; em bundles, somar bruto e arredondar uma vez após desconto. Não somar componentes já arredondados. Política definitiva de faturamento ainda depende de homologação.
 - Qualquer campo crítico UNKNOWN propaga UNKNOWN ao resultado dependente. Zero e não aplicável exigem evidência; divisão por zero retorna NOT_APPLICABLE e impede PASS.
 - Não aplicar d novamente a preços promocionais/bundles já líquidos; comparar ofertas elegíveis separadas.
 
@@ -69,9 +75,9 @@ OperationalContribution = TotalContribution − IncrementalProgramFixedCosts, no
 | FD30 | 30% | 0,70P | 0,30P | 0,70P − T30 − F30 − V30 | Receita líquida − K30 |
 | FD35 | 35% | 0,65P | 0,35P | 0,65P − T35 − F35 − V35 | Receita líquida − K35 |
 
-T = Taxes; F = PaymentFees; V = OtherVariableRevenueCosts; K = IncrementalCost, todos específicos à linha/cenário. Os coeficientes de P são identidades matemáticas, não preço NEXACT. Suporte e infraestrutura entram explicitamente em K e em seus indicadores separados. Resultado monetário de todas as linhas reais: **UNKNOWN / DATA REQUIRED**.
+T = Taxes; F = PaymentFees; V = OtherVariableRevenueCosts; K = IncrementalCost, todos específicos à linha/cenário. Os coeficientes de P são identidades matemáticas, não preço NEXACT. Suporte e infraestrutura entram explicitamente em K e em seus indicadores separados. NF-01A resolve preço/desconto de modelagem das linhas informadas; NetRevenue, Contribution e custos/impactos permanecem **UNKNOWN / DATA REQUIRED**. Não usar coeficientes não arredondados no lugar dos valores monetários finais.
 
-FD35 concede 15 pontos percentuais a mais que FD20; mantendo P, reduz o preço pago em 18,75% relativamente a FD20. Isso mede desconto/preço, não aumento de conversão ou lucro. Perdas de contribuição dependem também dos custos proporcionais e de uso.
+FD35 concede 15 pontos percentuais a mais que FD20; mantendo P, reduz o preço teórico antes do arredondamento em 18,75% relativamente a FD20. A razão monetária final deve usar os centavos calculados no NF-01A. Isso mede desconto/preço, não aumento de conversão ou lucro. Perdas de contribuição dependem também dos custos proporcionais e de uso.
 
 ## Arquiteturas comparadas — recomendação para homologação humana
 

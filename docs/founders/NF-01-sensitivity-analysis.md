@@ -2,6 +2,14 @@
 
 Status: **MODEL_COMPLETE_DATA_REQUIRED**. Todos os quatro cenários analisados algebricamente; sensibilidade financeira de produtos reais **INSUFFICIENT_DATA**. Não simular valores ausentes.
 
+## Atualização NF-01A
+
+Os preços-modelo humanos substituem qualquer hipótese ilustrativa de preço para produtos. A fixture no fim deste arquivo permanece somente teste aritmético histórico, sem aplicação econômica. Valores em [Pricing Scenarios](NF-01-pricing-scenarios.md) e [Bundles](NF-01-bundle-analysis.md).
+
+Agora Δcusto / FounderPrice pode ser expresso por linha com denominador monetário conhecido: em FD35, cada **R$ 1 adicional hipotético** de custo reduz a margem em aproximadamente 1,71 p.p. no PRO 2D (1/58,44), 1,28 p.p. no PRO 3D (1/77,94), 7,73 p.p. no Vectorizer (1/12,94) e 0,67 p.p. em B11 (1/149,24). O choque de R$1 é **ILLUSTRATIVE ASSUMPTION** de sensibilidade, não custo real medido. O denominador menor torna importante medir suporte por add-on.
+
+Cenários de custo/uso continuam UNKNOWN; não usar preço conhecido como resultado de stress. Para cada configuração nova, mesma grade potencial de 324 combinações, sem declarar execução financeira fictícia. Free tem denominador zero: analisar custo de servir/subsídio separadamente, não margem percentual.
+
 ## Dimensões parametrizadas
 
 | Eixo | Níveis obrigatórios | Parâmetro / evidência necessária |
@@ -68,7 +76,7 @@ Resultado atual de cada stress: **INSUFFICIENT_DATA**. A proteção percentual n
 
 Comparar maior d que passe cenários/horizonte homologados, escopo e custo global. Se todos passarem no presente, usar stress futuro e folga, sem baixar benefício por hábito. Se 35 falhar e 30 passar, registrar bucket, valor, threshold e condição responsável. Fórmula de fronteira já demonstrada no Margin Gate; nenhum produto real recebeu essa conclusão.
 
-## Verificação aritmética — ILLUSTRATIVE ASSUMPTION, não dado econômico
+## Verificação aritmética histórica — substituída como input de preço, mantida apenas como teste
 
 Fixture em **unidades abstratas de teste**, sem moeda/produto: P=100; deduções fixas T=5, Fees=3, RevenueCosts=2; ProductCost=30 (Infrastructure=10 + OtherProduct=20); Support=5; Other=1. Esses números existem somente para testar consistência e ausência de dupla contagem; não são estimativa NEXACT, taxa real ou cenário comercial.
 

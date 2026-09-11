@@ -2,6 +2,12 @@
 
 Status: **PROPOSALS FOR HUMAN REVIEW — sem concessão comercial**. [Baseline](NF-00-consolidated-specification.md) preservado: PF, organização/licença separadas, NON-CUMULATIVE e proteção de longa duração.
 
+## Atualização NF-01A — planos/modularidade
+
+[Free → PRO 2D → PRO 3D + add-ons](NF-01-pricing-modeling-inputs.md) é arquitetura candidata, não definição de assentos. Os preços humanos mensais não tornam a unidade automaticamente organizacional nem aprovam quantidades.
+
+Bundles B1–B11: soma bruta elegível, desconto uma vez, arredondamento no total. Nada concede módulo a toda empresa nem resolve pré-requisito de base. PRO 3D inclui 2D e não soma os dois planos. Vectorizer é +19,90 para modelagem, sem standalone definido. Best Eligible Price permanece proposta e não autoriza Founder Discount sobre oferta anual/promocional já reduzida. Política anual e comparação entre modalidades continuam OPEN.
+
 ## Personal × organizational
 
 | Opção candidata | Valor percebido | Custo / risco / abuso | Complexidade e condição |

@@ -1,3 +1,83 @@
+# NF-01A — Pricing Modeling Inputs Execution Report
+
+## Status
+
+**MODEL_COMPLETE_DATA_REQUIRED**. Revisão NF-01A em **2026-09-10**. Preços calculados; custos críticos e m ainda ausentes. Nenhuma oferta final aprovada.
+
+## Pricing Architecture
+
+**Free → PRO 2D → PRO 3D + add-ons**: candidata coerente para modelagem; Matrix segue arquitetura provisória de desconto por escopo. PRO 3D já inclui 2D. Não alterar arquitetura técnica ou N3D.
+
+## Modeling Prices
+
+**HUMAN-PROVIDED PRICING MODELING INPUT**, BRL/MONTHLY: Free 0,00; PRO 2D 89,90; PRO 3D 119,90; Architecture +39,90; Topography +49,90; Vectorizer +19,90. Não FINAL COMMERCIAL PRICE/PUBLIC OFFER/APPROVED PRICE LIST/LAUNCH PRICE/CONTRACTUAL COMMITMENT.
+
+## Founder Scenarios
+
+**20 / 25 / 30 / 35%**, com ROUND_HALF_UP a duas casas. Os 20 resultados pagos individuais conferem com a tabela humana. Em FD35: PRO 2D 58,44; PRO 3D 77,94; Architecture 25,94; Topography 32,44; Vectorizer 12,94. Free continua 0,00 e margem percentual NOT_APPLICABLE.
+
+## Bundle Results
+
+B1–B11 calculados por soma bruta + um desconto + arredondamento no total. FD35 entre 71,37 (B5) e 149,24 (B11). B11 público modelado 229,60, economia modelada 80,36. Não há bundle discount adicional, volume discount, SKU final ou plano anual criado.
+
+## Competitive Positioning
+
+Benchmarks humanos anuais corroborados em páginas oficiais/fonte comercial: Autodesk LT 1.950 e AutoCAD 7.480; totalCAD ZWCAD Standard 1.661 e Pro 2.117; Métrica TOPO 1.788 em 12 parcelas de 149. Pesquisa 2026-09-10, fontes no [Competitive Positioning](NF-01-competitive-positioning.md). Parcela/equivalente anual não é modalidade mensal.
+
+PRO 2D/3D nominalmente COMPETITIVE nos comparadores selecionados, confiança LOW; não equivalência funcional. Base 2D + Topography é nominalmente inferior ao equivalente Métrica; base 3D + Topography supera-o, mas faltam funções/escopo para concluir TOO HIGH. Sustentabilidade de todos: INSUFFICIENT_DATA.
+
+## Feature Positioning
+
+Matriz com 16 dimensões, estados AVAILABLE/PARTIAL/PLANNED/NOT AVAILABLE/UNKNOWN e fontes. N3D tem integração parcial, Topography/Terrain ausentes no inventário consultado, DWG assistido não é nativo. Roadmap e capabilities não equivalem a oferta pronta. Comparação não executou testes de produtos.
+
+## Vectorizer Reassessment
+
+**19,90/mês como add-on** substitui a hipótese humana rejeitada de 119,90 para Vectorizer. A matriz anterior do NF-01 tinha UNKNOWN; não se atribui falsamente preço antigo ao repositório. Standalone, bundle e inclusão em plano superior só para estudo; preço standalone não definido.
+
+## PRO 2D / PRO 3D
+
+Níveis separados em 89,90 e 119,90 para modelagem. **PRO 3D COMMERCIAL READINESS GATE — PENDING**; viewport isolado não satisfaz maturidade profissional. Nenhum escopo N3D alterado.
+
+## Margin Gate
+
+**INSUFFICIENT_DATA**. 68 configurações/cenários com preço calculado: 64 pagos + quatro Free. NetRevenue, Contribution, Margin, suporte/infra e contribuição operacional não resolvidos por preço conhecido. **MINIMUM ACCEPTABLE CONTRIBUTION MARGIN — OPEN PARAMETER**. Legal Gate PENDING FINAL VALIDATION.
+
+## Missing Data
+
+Custos por produto/bundle, infraestrutura/terceiros, tributos/taxas, suporte, consumo, assentos/licença, m, horizonte e volumes; política anual; standalone Vectorizer; dependências definitivas base/add-on; readiness PRO 3D e Topography.
+
+## Files Created / Updated
+
+Criados:
+
+- [NF-01-pricing-modeling-inputs.md](NF-01-pricing-modeling-inputs.md)
+- [NF-01-pricing-scenarios.md](NF-01-pricing-scenarios.md)
+- [NF-01-bundle-analysis.md](NF-01-bundle-analysis.md)
+- [NF-01-competitive-positioning.md](NF-01-competitive-positioning.md)
+- [NF-01-feature-price-matrix.md](NF-01-feature-price-matrix.md)
+
+Atualizados: [Commercial Model](NF-01-commercial-model.md), [Discount Matrix](NF-01-founder-discount-matrix.md), [Margin Gate](NF-01-margin-gate.md), [Sensitivity](NF-01-sensitivity-analysis.md), [Benefit Scope](NF-01-benefit-scope.md), [Data Requirements](NF-01-open-data-requirements.md), este relatório e [README](../../README.md).
+
+## Validation
+
+Verificação independente em centavos inteiros: 20 células humanas pagas; 44 células bundles; quatro Free. Verificados composições B1–B11, ausência de soma dos planos 2D/3D, arredondamento de meio centavo e divergência entre arredondar total/componentes. Comparações anuais normalizadas sem criar modalidade anual NEXACT. Consistência da matriz, referências locais e diff conferidos antes do commit. Sem alteração de documentos NF-00, entry brief ou produtos externos.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**, continuando commit NF-01 c3c3eff98341c28996530d669d7a58969639a27e. Baseline NF-00 62fb438225f44b45bee77288cb00c4f5b75cb09c e tag nf-00-homologated preservados. Mensagem de commit desta revisão: **docs(founders): incorporate NF-01A pricing inputs and modular scenarios**.
+
+Hash real é informado na resposta final e recuperável por `git log -1 --format=%H -- docs/founders/NF-01-execution-report.md`, sem hash autorreferente no próprio documento. Nenhum push, preço publicado, produto alterado ou lançamento.
+
+## Recommended Next Action
+
+Fornecer custos mensais e curvas de uso por base/add-on, tributos/taxas e suporte; definir margem mínima e escopo/licença/assentos; validar dependências comerciais e readiness PRO 3D. Depois executar stress real e homologar percentuais/condições, com atenção a 35% se sustentável. Política anual e Vectorizer standalone precisam decisão separada, sem preços inventados.
+
+Parar e aguardar homologação humana. Não publicar preços, homologar 35%, definir anual/standalone, alterar produtos ou fazer push.
+
+# Histórico — relatório NF-01 anterior ao input NF-01A
+
+O texto abaixo é fotografia do commit c3c3eff. Suas lacunas de preço e contagens de 56 linhas não representam o estado vigente; foram atualizadas acima. Mantido para rastreabilidade.
+
 # NF-01 — Execution Report
 
 ## Status

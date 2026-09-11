@@ -2,7 +2,11 @@
 
 Status: **MODEL_COMPLETE_DATA_REQUIRED**. Candidatos não são catálogo homologado. **Nenhum COMMERCIAL READY comprovado** no conjunto de evidências consultado. EARLY ACCESS é classificação de evidência Beta/teste, não autorização de convite nem direito de acesso.
 
-## Candidatos e qualidade de evidência
+## Atualização NF-01A
+
+Os inputs agora distinguem PRO 2D/PRO 3D e add-ons, sem transformar referência mensal em licença/assento homologado. Topography foi explicitamente NOT_PRESENT no inventário N3D consultado; PRO 3D tem readiness comercial PENDING. [Feature Matrix](NF-01-feature-price-matrix.md). Candidatos fora do NF-01A conservam preço UNKNOWN.
+
+## Inventário anterior de candidatos — contexto histórico
 
 Fontes E01–E08 e limitações registradas em [Data Requirements](NF-01-open-data-requirements.md). Classificação conservadora de análise, não auditoria completa de cada produto. Não confundir disponibilidade editorial, capability ou documentação técnica com contrato/preço oficial.
 
@@ -25,71 +29,83 @@ Fontes E01–E08 e limitações registradas em [Data Requirements](NF-01-open-da
 
 NexactCAD base, Architecture, Topography e Vectorizer são linhas separadas; mesma marca não implica licença, custo, margem ou desconto iguais. Vectorizer local não recebe custo zero: suporte, distribuição, manutenção e serviços associados exigem dados. Família Fácil é desagregada sem presumir que FÁCIL Apps e apps nominados são SKUs vendáveis distintos; resolver sobreposição antes de somar receitas.
 
-## Matriz real de análise — sem preenchimento fictício
+## Matriz vigente de modelagem NF-01A
 
-U = **UNKNOWN / DATA REQUIRED**. Planos, preços, contribuições e margens não foram encontrados como dados oficiais suficientes. Cada linha abaixo é um candidato × cenário, sem licença/plano inventado. Quantidade total: 56 linhas de análise; zero ofertas aprovadas.
+BRL/mês; P e FounderPrice derivados de HUMAN-PROVIDED PRICING MODELING INPUT, não oferta. U = UNKNOWN / DATA REQUIRED. Unidade de licença/assentos, custos e m permanecem U.
 
-| Product | Plan | Standard Price | Founder Discount | Founder Price | Contribution | Margin | Gate |
-|---|---|---:|---:|---:|---:|---:|---|
-| NexactCAD base Desktop | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD base Desktop | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD base Desktop | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD base Desktop | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Architecture | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Architecture | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Architecture | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Architecture | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Topography | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Topography | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Topography | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Topography | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Vectorizer | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Vectorizer | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Vectorizer | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Vectorizer | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Mobile | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Mobile | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Mobile | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NexactCAD Mobile | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| FÁCIL Apps | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| FÁCIL Apps | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| FÁCIL Apps | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| FÁCIL Apps | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Agenda Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Agenda Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Agenda Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Agenda Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Rotina Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Rotina Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Rotina Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Rotina Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Checklist Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Checklist Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Checklist Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Checklist Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Inventário Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Inventário Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Inventário Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Inventário Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Obras Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Obras Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Obras Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Obras Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Financeiro Fácil | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Financeiro Fácil | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Financeiro Fácil | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Financeiro Fácil | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NEXACT FacadeScan | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NEXACT FacadeScan | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NEXACT FacadeScan | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| NEXACT FacadeScan | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Beyond Discovery | U | U | FD20: 20% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Beyond Discovery | U | U | FD25: 25% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Beyond Discovery | U | U | FD30: 30% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
-| Beyond Discovery | U | U | FD35: 35% — INPUT | U | U | U | **INSUFFICIENT_DATA** |
+| Product / configuration | Plan / scope | Standard Modeling Price | Founder Discount | Founder Modeling Price | Contribution | Margin | Gate |
+|---|---|---:|---:|---:|---|---|---|
+| NexactCAD Free | FREE — escopo de licença U | 0,00 | FD20: 20% INPUT | 0,00 | U | NOT_APPLICABLE | **INSUFFICIENT_DATA** |
+| NexactCAD Free | FREE — escopo de licença U | 0,00 | FD25: 25% INPUT | 0,00 | U | NOT_APPLICABLE | **INSUFFICIENT_DATA** |
+| NexactCAD Free | FREE — escopo de licença U | 0,00 | FD30: 30% INPUT | 0,00 | U | NOT_APPLICABLE | **INSUFFICIENT_DATA** |
+| NexactCAD Free | FREE — escopo de licença U | 0,00 | FD35: 35% INPUT | 0,00 | U | NOT_APPLICABLE | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D | P2 — escopo de licença U | 89,90 | FD20: 20% INPUT | 71,92 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D | P2 — escopo de licença U | 89,90 | FD25: 25% INPUT | 67,43 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D | P2 — escopo de licença U | 89,90 | FD30: 30% INPUT | 62,93 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D | P2 — escopo de licença U | 89,90 | FD35: 35% INPUT | 58,44 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D | P3 — escopo de licença U | 119,90 | FD20: 20% INPUT | 95,92 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D | P3 — escopo de licença U | 119,90 | FD25: 25% INPUT | 89,93 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D | P3 — escopo de licença U | 119,90 | FD30: 30% INPUT | 83,93 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D | P3 — escopo de licença U | 119,90 | FD35: 35% INPUT | 77,94 | U | U | **INSUFFICIENT_DATA** |
+| Architecture | A — escopo de licença U | 39,90 | FD20: 20% INPUT | 31,92 | U | U | **INSUFFICIENT_DATA** |
+| Architecture | A — escopo de licença U | 39,90 | FD25: 25% INPUT | 29,93 | U | U | **INSUFFICIENT_DATA** |
+| Architecture | A — escopo de licença U | 39,90 | FD30: 30% INPUT | 27,93 | U | U | **INSUFFICIENT_DATA** |
+| Architecture | A — escopo de licença U | 39,90 | FD35: 35% INPUT | 25,94 | U | U | **INSUFFICIENT_DATA** |
+| Topography | T — escopo de licença U | 49,90 | FD20: 20% INPUT | 39,92 | U | U | **INSUFFICIENT_DATA** |
+| Topography | T — escopo de licença U | 49,90 | FD25: 25% INPUT | 37,43 | U | U | **INSUFFICIENT_DATA** |
+| Topography | T — escopo de licença U | 49,90 | FD30: 30% INPUT | 34,93 | U | U | **INSUFFICIENT_DATA** |
+| Topography | T — escopo de licença U | 49,90 | FD35: 35% INPUT | 32,44 | U | U | **INSUFFICIENT_DATA** |
+| Vectorizer | V — escopo de licença U | 19,90 | FD20: 20% INPUT | 15,92 | U | U | **INSUFFICIENT_DATA** |
+| Vectorizer | V — escopo de licença U | 19,90 | FD25: 25% INPUT | 14,93 | U | U | **INSUFFICIENT_DATA** |
+| Vectorizer | V — escopo de licença U | 19,90 | FD30: 30% INPUT | 13,93 | U | U | **INSUFFICIENT_DATA** |
+| Vectorizer | V — escopo de licença U | 19,90 | FD35: 35% INPUT | 12,94 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture | B1 — escopo de licença U | 129,80 | FD20: 20% INPUT | 103,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture | B1 — escopo de licença U | 129,80 | FD25: 25% INPUT | 97,35 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture | B1 — escopo de licença U | 129,80 | FD30: 30% INPUT | 90,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture | B1 — escopo de licença U | 129,80 | FD35: 35% INPUT | 84,37 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture | B2 — escopo de licença U | 159,80 | FD20: 20% INPUT | 127,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture | B2 — escopo de licença U | 159,80 | FD25: 25% INPUT | 119,85 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture | B2 — escopo de licença U | 159,80 | FD30: 30% INPUT | 111,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture | B2 — escopo de licença U | 159,80 | FD35: 35% INPUT | 103,87 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography | B3 — escopo de licença U | 139,80 | FD20: 20% INPUT | 111,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography | B3 — escopo de licença U | 139,80 | FD25: 25% INPUT | 104,85 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography | B3 — escopo de licença U | 139,80 | FD30: 30% INPUT | 97,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography | B3 — escopo de licença U | 139,80 | FD35: 35% INPUT | 90,87 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography | B4 — escopo de licença U | 169,80 | FD20: 20% INPUT | 135,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography | B4 — escopo de licença U | 169,80 | FD25: 25% INPUT | 127,35 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography | B4 — escopo de licença U | 169,80 | FD30: 30% INPUT | 118,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography | B4 — escopo de licença U | 169,80 | FD35: 35% INPUT | 110,37 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Vectorizer | B5 — escopo de licença U | 109,80 | FD20: 20% INPUT | 87,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Vectorizer | B5 — escopo de licença U | 109,80 | FD25: 25% INPUT | 82,35 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Vectorizer | B5 — escopo de licença U | 109,80 | FD30: 30% INPUT | 76,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Vectorizer | B5 — escopo de licença U | 109,80 | FD35: 35% INPUT | 71,37 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Vectorizer | B6 — escopo de licença U | 139,80 | FD20: 20% INPUT | 111,84 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Vectorizer | B6 — escopo de licença U | 139,80 | FD25: 25% INPUT | 104,85 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Vectorizer | B6 — escopo de licença U | 139,80 | FD30: 30% INPUT | 97,86 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Vectorizer | B6 — escopo de licença U | 139,80 | FD35: 35% INPUT | 90,87 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture + Vectorizer | B7 — escopo de licença U | 149,70 | FD20: 20% INPUT | 119,76 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture + Vectorizer | B7 — escopo de licença U | 149,70 | FD25: 25% INPUT | 112,28 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture + Vectorizer | B7 — escopo de licença U | 149,70 | FD30: 30% INPUT | 104,79 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Architecture + Vectorizer | B7 — escopo de licença U | 149,70 | FD35: 35% INPUT | 97,31 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Vectorizer | B8 — escopo de licença U | 179,70 | FD20: 20% INPUT | 143,76 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Vectorizer | B8 — escopo de licença U | 179,70 | FD25: 25% INPUT | 134,78 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Vectorizer | B8 — escopo de licença U | 179,70 | FD30: 30% INPUT | 125,79 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Vectorizer | B8 — escopo de licença U | 179,70 | FD35: 35% INPUT | 116,81 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography + Vectorizer | B9 — escopo de licença U | 159,70 | FD20: 20% INPUT | 127,76 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography + Vectorizer | B9 — escopo de licença U | 159,70 | FD25: 25% INPUT | 119,78 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography + Vectorizer | B9 — escopo de licença U | 159,70 | FD30: 30% INPUT | 111,79 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 2D + Topography + Vectorizer | B9 — escopo de licença U | 159,70 | FD35: 35% INPUT | 103,81 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography + Vectorizer | B10 — escopo de licença U | 189,70 | FD20: 20% INPUT | 151,76 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography + Vectorizer | B10 — escopo de licença U | 189,70 | FD25: 25% INPUT | 142,28 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography + Vectorizer | B10 — escopo de licença U | 189,70 | FD30: 30% INPUT | 132,79 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Topography + Vectorizer | B10 — escopo de licença U | 189,70 | FD35: 35% INPUT | 123,31 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Topography + Vectorizer | B11 — escopo de licença U | 229,60 | FD20: 20% INPUT | 183,68 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Topography + Vectorizer | B11 — escopo de licença U | 229,60 | FD25: 25% INPUT | 172,20 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Topography + Vectorizer | B11 — escopo de licença U | 229,60 | FD30: 30% INPUT | 160,72 | U | U | **INSUFFICIENT_DATA** |
+| NexactCAD PRO 3D + Architecture + Topography + Vectorizer | B11 — escopo de licença U | 229,60 | FD35: 35% INPUT | 149,24 | U | U | **INSUFFICIENT_DATA** |
 
-A matriz não mistura a fixture de teste com dados reais. Para preencher uma linha: identificar SKU/plano, unidade, moeda, período, preço vigente, tributos/taxas, custos incrementais, suporte/infra, threshold humano e stress. Registrar evidência/versão de cada valor. Campos agregados de receita, desconto e impactos seguem o [modelo](NF-01-commercial-model.md); sem preço sequer receita unitária pode ser calculada.
+68 cálculos: 64 pagos e quatro Free. Custos/receitas líquidas e margem não calculáveis; Free não passa gate por ter preço zero. Os 11 bundles não são catálogo comercial; composições em [Bundle Analysis](NF-01-bundle-analysis.md).
 
-## Resultado comparativo atual
+A antiga matriz de 56 linhas UNKNOWN está preservada no commit NF-01 c3c3eff98341c28996530d669d7a58969639a27e. Esta revisão substitui a ausência de preço nas configurações informadas, sem inventar preços para Família Fácil, Mobile ou outros candidatos.
 
-FD20, FD25, FD30 e FD35: **INSUFFICIENT_DATA** em todos os candidatos. Não inferir que o menor desconto passa; não descartar 35% sem dados. Model B — Matrix é recomendação provisória para análise, não percentuais aprovados. Próxima revisão deve escolher produtos para medir e fornecer dados mínimos; nenhum candidato está incluído automaticamente.
+**Recommended Discount: não definido.** Estudar FD35 com a mesma exigência de dados/stress dos outros cenários; Matrix continua arquitetura provisória de desconto. Nenhuma inclusão comercial ou desconto final.

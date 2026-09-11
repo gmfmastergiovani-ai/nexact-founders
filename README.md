@@ -1,5 +1,18 @@
 # NEXACT Founders
 
+## NF-01A — inputs humanos de preço e módulos
+
+**MODEL_COMPLETE_DATA_REQUIRED**. Preços-modelo BRL/mês calculados em FD20/25/30/35 para Free, PRO 2D, PRO 3D, três add-ons e 11 bundles. Custos e margem mínima continuam pendentes; nenhum valor é oferta final. Os blocos NF-01/NF-00 abaixo preservam contexto anterior.
+
+- [Pricing Modeling Inputs](docs/founders/NF-01-pricing-modeling-inputs.md)
+- [Pricing Scenarios](docs/founders/NF-01-pricing-scenarios.md)
+- [Bundle Analysis](docs/founders/NF-01-bundle-analysis.md)
+- [Competitive Positioning](docs/founders/NF-01-competitive-positioning.md)
+- [Feature / Price Matrix](docs/founders/NF-01-feature-price-matrix.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Vectorizer +19,90 como input de add-on; PRO 3D COMMERCIAL READINESS GATE PENDING. Sem preço anual/standalone, publicação ou push.
+
 ## NF-01 — modelo comercial
 
 **MODEL_COMPLETE_DATA_REQUIRED**. FD20/FD25/FD30/FD35 modelados; nenhum percentual final ou oferta aprovada. Matrix é recomendação provisória; Margin Gate INSUFFICIENT_DATA e margem mínima OPEN PARAMETER. NF-00 e sua tag permanecem intactos.

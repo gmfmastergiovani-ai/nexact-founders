@@ -2,6 +2,14 @@
 
 NF-01. Status do framework: **PROPOSED FOR HUMAN REVIEW**. Resultado atual de todas as linhas candidatas: **INSUFFICIENT_DATA**. Não equivale a aprovação corporativa de threshold.
 
+## Atualização NF-01A — preço resolvido, gate não liberado
+
+Os [inputs humanos](NF-01-pricing-modeling-inputs.md) resolvem preço-modelo BRL mensal, não preço comercial final. **64 combinações pagas** (cinco linhas individuais + 11 bundles, quatro descontos) continuam INSUFFICIENT_DATA por custos, tributos, taxas, suporte, consumo, assentos e m ausentes. Quatro cálculos Free são zero; margem percentual NOT_APPLICABLE e viabilidade de servir o Free não demonstrada.
+
+Para valores monetários usar F = ROUND_HALF_UP(P(1−d),2). Então Kmax = F(1−r−m) e Headroom = F(1−r−m)−K, se linearidade válida. dmax contínuo abaixo é fronteira analítica aproximada para preços monetários: revalidar cada cenário discreto após arredondamento, nunca arredondar dmax para aprovar desconto. Em PRO 2D FD35, Kmax = **58,44(1−r−m)**; PRO 3D **77,94(1−r−m)**; B11 **149,24(1−r−m)**. Não são limites numéricos conhecidos sem r e m.
+
+PRO 3D e bundles associados mantêm **PRO 3D COMMERCIAL READINESS GATE — PENDING**, independente de eventual PASS financeiro futuro.
+
 ## Objeto e inputs
 
 Avaliar produto/plano/versão/escopo, cada FD20/FD25/FD30/FD35 e condições de uso/suporte/custo. Usar [fórmulas canônicas](NF-01-commercial-model.md). Resultado deve carregar evidências, data, versão, parâmetros, responsável e motivo.
@@ -62,7 +70,7 @@ Se K ≤ 0,65P(1−r−m), os quatro passam apenas esse teste estático; stress 
 
 Campos obrigatórios: product/plan/version, evidence_refs, scope, currency, period, P, d, deductions, incremental costs, m, Contribution, M, Headroom, stress_required, stress_results, operational controls, status, reason, unresolved_data, reviewer, reviewed_at.
 
-Aplicação atual: preços/custos e m ausentes → todas as linhas da [Matrix](NF-01-founder-discount-matrix.md) **INSUFFICIENT_DATA** nos quatro cenários. Nenhum threshold foi aprovado.
+Aplicação atual: preços-modelo NF-01A disponíveis para escopos informados, mas custos e m ausentes → todas as linhas da [Matrix](NF-01-founder-discount-matrix.md) **INSUFFICIENT_DATA** nos quatro cenários. Nenhum threshold foi aprovado.
 
 ## Gate por produto versus programa
 

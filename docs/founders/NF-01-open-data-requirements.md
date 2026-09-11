@@ -2,7 +2,19 @@
 
 Status: **UNKNOWN / DATA REQUIRED** para dados econômicos críticos. Data da inspeção: **2026-09-10**. Documento de coleta interna de evidências, não formulário público nem novas OPEN DECISIONS NF-00.
 
-## Fontes efetivamente consultadas e limites
+## Estado vigente NF-01A — RESOLVED versus OPEN
+
+**RESOLVED como INPUT, não oferta:** seis preços-modelo humanos; BRL; MONTHLY; arquitetura candidata Free/PRO 2D/PRO 3D + add-ons; quatro cenários; ROUND_HALF_UP em duas casas e soma bruta dos bundles. [Registro humano](NF-01-pricing-modeling-inputs.md). Preço-modelo não resolve tabela comercial final, unidade de licença, assentos ou impostos inclusos.
+
+**OPEN:** custo por produto e bundle; infraestrutura/terceiros; impostos; taxas; suporte; consumo; assentos; margem mínima; custos fixos/volumes; política anual; Vectorizer standalone; dependências definitivas base/add-on. PRO 3D COMMERCIAL READINESS GATE — PENDING; maturidade Topography não demonstrada. Inputs de preço de Família Fácil/outros produtos continuam UNKNOWN.
+
+DR-02 está parcialmente atendido somente em preço de modelagem, moeda e periodicidade das linhas NF-01A. DR-01 ganha arquitetura candidata, não SKU/prontidão homologados. DR-03–12 continuam necessários. Os achados anteriores abaixo são históricos quanto à ausência de inputs de preço e não anulam a instrução humana mais recente.
+
+Fontes adicionais: [pesquisa comercial datada e URLs](NF-01-competitive-positioning.md); [N3D e capacidades por fonte](NF-01-feature-price-matrix.md). Benchmarks de mercado não informam custos NEXACT.
+
+**Próxima coleta mínima:** para PRO 2D, PRO 3D e cada add-on, fornecer custo mensal por unidade e curva de uso, tributação/taxas aplicáveis, suporte e capacidade; definir m, escopo/licença/assentos e requisitos definitivos de base; fechar readiness 3D antes de oferta. Política anual e standalone podem permanecer fora do lançamento até decisão específica, sem bloquear cálculos mensais.
+
+## Fontes efetivamente consultadas e limites — fotografia anterior ao NF-01A
 
 Baseline local: [especificação](NF-00-consolidated-specification.md), [registro humano](NF-00-decision-register.md), [entry brief](NF-01-entry-brief.md), [contexto de produtos NF-00](NF-00-product-foundation.md). Baseline 62fb438225f44b45bee77288cb00c4f5b75cb09c confirmado, árvore inicialmente limpa. Nenhum arquivo de produto externo editado.
 
