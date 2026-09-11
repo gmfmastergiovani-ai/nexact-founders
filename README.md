@@ -1,5 +1,20 @@
 # NEXACT Founders
 
+## NF-02 — domínio, admissão e integridade de numeração
+
+**MEMBERSHIP_SYSTEM_READY_FOR_HUMAN_DECISIONS**. Especificação documental;7 decisões operacionais pendentes. HOLD reserva capacidade sem ordinal; Admission Commit atômico cria identidade/membership/número auditáveis. NF-01 comercial e NF-00 preservados.
+
+- [Membership Domain](docs/founders/NF-02-membership-domain.md)
+- [Admission Flow](docs/founders/NF-02-admission-flow.md)
+- [Numbering Integrity](docs/founders/NF-02-numbering-integrity.md)
+- [State Machines](docs/founders/NF-02-state-machines.md)
+- [Concurrency & Recovery](docs/founders/NF-02-concurrency-recovery.md)
+- [Audit & Security](docs/founders/NF-02-audit-security.md)
+- [Open Human Decisions](docs/founders/NF-02-open-decisions.md)
+- [Execution Report](docs/founders/NF-02-execution-report.md)
+
+Nenhuma implementação, escolha de tecnologia, oferta ou emissão de Founder Number. Anexo recebido até seção56/Status; continuação solicitada. Blocos abaixo preservam os marcos anteriores.
+
 ## NF-01F — modelo comercial consolidado
 
 **COMMERCIAL_MODEL_CONDITIONALLY_HOMOLOGATED**. Universal FD35 é a direção preferencial condicionalmente aprovada para produtos expressamente elegíveis. FD30/25/20 são contingências; Matrix é fallback; Vectorizer está em MARGIN WATCH. Oferta real exige REAL COST MARGIN VALIDATION e demais gates, sem autorização de lançamento.
