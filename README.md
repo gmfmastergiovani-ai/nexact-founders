@@ -1,5 +1,19 @@
 # NEXACT Founders
 
+## NF-01 — modelo comercial
+
+**MODEL_COMPLETE_DATA_REQUIRED**. FD20/FD25/FD30/FD35 modelados; nenhum percentual final ou oferta aprovada. Matrix é recomendação provisória; Margin Gate INSUFFICIENT_DATA e margem mínima OPEN PARAMETER. NF-00 e sua tag permanecem intactos.
+
+- [Commercial Model](docs/founders/NF-01-commercial-model.md)
+- [Founder Discount Matrix](docs/founders/NF-01-founder-discount-matrix.md)
+- [Margin Gate](docs/founders/NF-01-margin-gate.md)
+- [Sensitivity Analysis](docs/founders/NF-01-sensitivity-analysis.md)
+- [Benefit Scope](docs/founders/NF-01-benefit-scope.md)
+- [Open Data Requirements](docs/founders/NF-01-open-data-requirements.md)
+- [Execution Report](docs/founders/NF-01-execution-report.md)
+
+Próxima ação: fornecer evidências por produto/plano e revisar threshold, escopo e políticas propostas. Nenhum lançamento, alteração de preço ou push. O entry brief e os registros NF-00 abaixo retratam a preparação anterior ao início autorizado deste NF-01.
+
 ## Referência vigente — NF-00 homologado
 
 **21/21 HOMOLOGATED — zero OPEN DECISIONS PENDING**, em 2026-09-10. Os blocos de marcos anteriores abaixo são históricos; suas contagens e regras de parada não substituem o estado atual.

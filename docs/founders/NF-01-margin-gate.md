@@ -1,0 +1,71 @@
+# NEXACT Founder Margin Gate
+
+NF-01. Status do framework: **PROPOSED FOR HUMAN REVIEW**. Resultado atual de todas as linhas candidatas: **INSUFFICIENT_DATA**. Não equivale a aprovação corporativa de threshold.
+
+## Objeto e inputs
+
+Avaliar produto/plano/versão/escopo, cada FD20/FD25/FD30/FD35 e condições de uso/suporte/custo. Usar [fórmulas canônicas](NF-01-commercial-model.md). Resultado deve carregar evidências, data, versão, parâmetros, responsável e motivo.
+
+**MINIMUM ACCEPTABLE CONTRIBUTION MARGIN — OPEN PARAMETER**: m. NEXACT ainda deve homologar métrica/denominador (aqui Contribution / FounderPrice), limiar e eventual diferenciação por escopo. Outros parâmetros abertos: horizonte, cenários obrigatórios de stress, reserva de segurança, materialidade e cobertura dos custos fixos do programa. Não são novas ODs NF-00.
+
+## Classificação proposta e precedência
+
+| Estado | Critério objetivo proposto | O que permite |
+|---|---|---|
+| FAIL | Dados válidos demonstram contribuição negativa, ou violação de mínimo/critério de stress já homologado | Rejeitar a configuração analisada; não rejeitar automaticamente o produto inteiro |
+| INSUFFICIENT_DATA | Sem falha comprovada, falta preço/custo/unidade, threshold, evidência ou stress exigido para concluir | Solicitar dados; não tratar como CONDITIONAL/PASS |
+| CONDITIONAL | Dados e critérios aprovados permitem demonstrar viabilidade somente em limites mensuráveis/documentados; controle ainda precisa ser comprovado/implantado | Revisar condição específica; não lançar até fechamento das condições |
+| PASS | Dados completos/validados, m homologado, contribuição não negativa e margem ≥ m em todos os cenários exigidos para escopo; controles/condições necessários demonstrados | Submeter recomendação comercial à homologação; não libera Legal Gate ou lançamento |
+
+Precedência: falha demonstrada pode coexistir com lacunas (registrar ambas); ausência de parâmetro crítico jamais produz PASS. Contribuição negativa é perda incremental demonstrada, não threshold positivo inventado; eventual subsídio estratégico seria decisão separada e não PASS silencioso. Se nada puder ser calculado, **INSUFFICIENT_DATA**, não FAIL.
+
+CONDITIONAL não é rótulo para “faltam todos os dados”. Exemplo sem valores: cenário ilimitado falha, limite de uso validado passa m mas medição/enforcement ainda não estão comprovados. Documentar configuração limitada e risco residual, sem homologar o limite por inferência.
+
+## Sensibilidade ao threshold — sem escolher m
+
+Para margem observada M, com demais critérios satisfeitos:
+
+| Relação | Resultado financeiro isolado |
+|---|---|
+| m < M | Passa teste de margem; folga M − m |
+| m = M | Passa no limite, sem folga para custo adicional |
+| m > M | Falha |
+| m UNKNOWN | INSUFFICIENT_DATA, mesmo com M calculável |
+
+Com custos fixos por unidade K e deduções proporcionais r, **somente quando sua linearidade for comprovada**:
+FounderPrice = P(1−d); Contribution = P(1−d)(1−r)−K; M = 1−r−K/[P(1−d)].
+
+r contém apenas custos comprovadamente proporcionais ao FounderPrice; K reúne deduções fixas por unidade e custos incrementais restantes, sem dupla contagem. Não aplicar essa simplificação a tarifas progressivas, impostos não lineares ou consumo dependente de preço sem remodelar.
+
+```text
+Kmax(d,m) = P × (1−d) × (1−r−m)
+Headroom = Contribution − m × FounderPrice
+dmax = 1 − K / [P × (1−r−m)]
+```
+
+dmax vale apenas com P>0, K≥0 e 1−r−m>0. Se 1−r−m<0, não há viabilidade com K≥0 e receita positiva; se igual a zero, somente K=0 atinge o limite, sem folga. dmax<0 indica que nem desconto zero passa; dmax≥1 não autoriza receita zero (margem indefinida), oferta gratuita ou desconto acima dos cenários por inferência.
+
+| Cenário | Custo K máximo compatível com m |
+|---|---|
+| FD20 | 0,80P(1−r−m) |
+| FD25 | 0,75P(1−r−m) |
+| FD30 | 0,70P(1−r−m) |
+| FD35 | 0,65P(1−r−m) |
+
+Isto mostra como qualquer threshold altera o resultado sem atribuir valor corporativo a m. Cada aumento Δm reduz Kmax em FounderPrice × Δm.
+
+Sob os mesmos P,r,K e m, com 1−r−m>0, FD35 falha e FD30 passa exatamente quando:
+**0,65P(1−r−m) < K ≤ 0,70P(1−r−m)**.
+Se K ≤ 0,65P(1−r−m), os quatro passam apenas esse teste estático; stress e gate completo ainda necessários. Se K > 0,80P(1−r−m), nenhum dos quatro passa esse teste. Estes são resultados algébricos, não diagnóstico de produto real.
+
+## Registro de aplicação por linha
+
+Campos obrigatórios: product/plan/version, evidence_refs, scope, currency, period, P, d, deductions, incremental costs, m, Contribution, M, Headroom, stress_required, stress_results, operational controls, status, reason, unresolved_data, reviewer, reviewed_at.
+
+Aplicação atual: preços/custos e m ausentes → todas as linhas da [Matrix](NF-01-founder-discount-matrix.md) **INSUFFICIENT_DATA** nos quatro cenários. Nenhum threshold foi aprovado.
+
+## Gate por produto versus programa
+
+Contribuição unitária positiva não basta para sustentabilidade global. Calcular OperationalContribution e cobertura dos custos fixos incrementais do programa, considerando volume real/cenários sustentados, sem presumir 100 assinantes. Não usar CAC/churn/LTV fictícios como compensação para prejuízo. Horizonte, adoção, recorrência e investimento seguem DATA REQUIRED.
+
+Legal Gate continua independente. Produtos com IA, armazenamento, processamento, terceiros ou uso variável exigem curvas/cotas e stress próprios; produto local ainda pode ter suporte, distribuição e custos de identidade/licenciamento.
