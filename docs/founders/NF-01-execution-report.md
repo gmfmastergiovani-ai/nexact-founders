@@ -1,3 +1,94 @@
+# NF-01B — Cost & Margin Execution Report
+
+## Status
+
+**MARGIN_MODEL_READY_FOR_HUMAN_INPUT** — 2026-09-11. Escopo completo recebido: anexo até título 18 e continuação humana 18–31. Modelo concluído; sustentabilidade e thresholds continuam sem evidência suficiente.
+
+## Pricing Inputs
+
+HUMAN-PROVIDED, BRL/mês: Free 0; PRO 2D 89,90; PRO 3D 119,90; Architecture +39,90; Topography +49,90; Vectorizer +19,90. FD20/25/30/35 preservados; sem preço anual ou oferta homologada.
+
+## Cost Model
+
+Fixed, variable e semi-variable separados por driver/unidade. Contribution=N−C; Fully Loaded desconta alocação fundamentada, hoje **FIXED COST ALLOCATION = NOT YET DETERMINED**. ACTUAL/HUMAN-PROVIDED/DERIVED/ILLUSTRATIVE/UNKNOWN identificados. Custos reais UNKNOWN, não zero. Impostos, taxas percentuais/fixas, uso e suporte LOW/TYPICAL/HIGH parametrizados; break-even de suporte=N−outros custos de servir.
+
+## Cost Ceiling
+
+64 configurações pagas, 192 limites para gates40/50/60. ZeroContribution ceiling=N, antes de deduções limite superior F. Tetos monetários truncados para baixo; preços HALF_UP. FD35/gate50 antes de deduções: PRO 2D 29,22; PRO 3D 38,97; Vectorizer 6,47; B11 74,62. Tetos efetivos dependem de D.
+
+## FD35
+
+**INSUFFICIENT_DATA**, todas as 16 configurações: **INSUFFICIENT_DATA — COST CEILING KNOWN**. Sinal nominal nas comparações selecionadas: **FD35_COMMERCIALLY_ATTRACTIVE_COST_VALIDATION_REQUIRED**; sem paridade comprovada. Nenhum FD_SUPPORTED.
+
+## Margin Gate 40/50/60
+
+Cenários humanos, não margem corporativa. Histórico bruto Contribution/F preservado e métrica líquida Contribution/N explicitada separadamente. Recomendação de threshold: **INSUFFICIENT_DATA**. Custos, denominador, risco e cobertura fixa devem embasar decisão.
+
+## Bundles
+
+B1–B11, com foco B1/B3/B5/B11. Soma bruta, um desconto, arredondamento no total; compartilhados/cobrança contados uma vez. Sem desconto adicional ou economia de custo presumida.
+
+## Vectorizer
+
+12,94 em FD35; taxa fixa ou suporte adicional de R$1 corresponde a 7,73% dessa receita. Sensível a processamento/raster, armazenamento, terceiros, eventual IA e suporte. Não inventados custos, cotas ou standalone.
+
+## Long-Term Protection
+
+Grade algébrica de preço +0/10/25/50% × custo +0/25/50/100%, por 64 linhas. Proteção percentual sobre tabela vigente adapta receita, não garante margem. +50% preço / +100% custo reduz tolerância ao custo original a 75% no caso proporcional idealizado. AnnualAtMonthlyRate para as 16 configurações × cinco preços; não combina desconto anual.
+
+## Seat Policy
+
+Candidata: desconto integral no principal, adicionais **separate commercial rule**. Comparadas extensão integral, parcial e separada; sem regra final, quantidade ou licença homologada. Organization é oferta separada.
+
+## Best Eligible Price
+
+Recomendado para revisão: menor preço válido realmente elegível e comparável, sem stacking. Recalcular gate pelo preço vencedor; condições, vigência e renovação explícitas. Nenhuma implementação.
+
+## Market Position
+
+30 comparações derivadas dos benchmarks históricos NF-01A, com diferenças nominais/percentuais e anual equivalente. Não houve nova cotação; nenhuma equivalência funcional integral comprovada. Market Competitiveness separado de Financial Sustainability.
+
+## Missing Human Inputs
+
+1. Impacto tributário e bases aplicáveis.
+2. Taxas percentuais/fixas e frequência de cobrança.
+3. Infraestrutura incremental/base e degraus.
+4. Custos externos/uso por produto.
+5. Suporte LOW/TYPICAL/HIGH.
+6. Política de assentos e limites.
+7. Métrica/margem mínima e stress/horizonte, com cobertura fixa/volume.
+
+## Files
+
+Criados:
+- [Cost Baseline](NF-01-cost-baseline.md)
+- [Cost Ceiling Matrix](NF-01-cost-ceiling-matrix.md)
+- [FD35 Stress Test](NF-01-fd35-stress-test.md)
+- [Long-Term Stress](NF-01-long-term-stress.md)
+- [Seat Policy Analysis](NF-01-seat-policy-analysis.md)
+- [Best Eligible Price](NF-01-best-eligible-price.md)
+- [Market Gap](NF-01B-market-gap.md)
+
+Atualizados: [Margin Gate](NF-01-margin-gate.md), [Open Data Requirements](NF-01-open-data-requirements.md), este relatório e [README](../../README.md). Relatórios anteriores preservados abaixo.
+
+## Validation
+
+192 tetos verificados independentemente com aritmética decimal, contagem/cobertura das 64 linhas e precisão de centavos. Links Markdown locais conferidos; fórmulas e denominadores reconciliados. Verificações adicionais de preços, anual, stress e market gap realizadas antes do commit. NF-00/ADR/entry brief sem diff contra tag homologada; nenhum código de produto alterado.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**, baseline NF-01A **a9414d273e59f25b721a35a45dc6e9259182e4e7**; árvore inicialmente limpa. Commit local solicitado: **docs(founders): model NF-01B cost ceilings and margin sensitivity**. Hash final é informado na resposta e recuperável no log; evitar autorreferência de hash. NF-00/tag preservados; nenhum push.
+
+## Next Human Decision
+
+Fornecer os sete grupos de inputs e revisar denominador/threshold, escopo de assentos e Best Eligible Price; então reexecutar custos/stress e homologar desconto por escopo. PRO 3D COMMERCIAL READINESS GATE — PENDING e Legal Gate independentes. Não homologar margem/FD35, publicar preços, alterar produtos, selecionar provedor ou lançar.
+
+---
+
+# Histórico NF-01A e NF-01
+
+Relatórios abaixo são fotografias anteriores; o estado vigente é NF-01B acima.
+
 # NF-01A — Pricing Modeling Inputs Execution Report
 
 ## Status

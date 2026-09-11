@@ -1,5 +1,21 @@
 # NEXACT Founder Margin Gate
 
+## Atualização vigente NF-01B — 2026-09-11
+
+**MARGIN GATE RECOMMENDATION: INSUFFICIENT_DATA**. 40%, 50%, 60% são **MARGIN GATE MODELING SCENARIOS**, não thresholds homologados. Não há evidência de custos/risco/volume/cobertura fixa para recomendar 40/50/60 ou outro valor corporativo.
+
+[Cost Baseline](NF-01-cost-baseline.md) separa D (deduções de receita) de C (servir incremental). F=preço Founder; N=F−D; Contribution=N−C.
+- Métrica histórica bruta: Contribution/F; Cmax=N−mF.
+- Métrica líquida adicional proposta: Contribution/N, N>0; Cmax=N(1−m).
+- Diferença entre tetos = mD. O denominador deve constar da homologação.
+- N≤0 impede margem líquida válida para este gate; contribuição negativa é falha demonstrada. Free tem percentual indefinido.
+- Tetos antes de deduções em [64 linhas / 192 limites](NF-01-cost-ceiling-matrix.md); suporte e impostos parametrizados no baseline.
+- O K histórico abaixo inclui fixos de cobrança e servir; na decomposição nova K=f+o+C se a função linear for válida. Não subtrair f duas vezes.
+
+**FOUNDER DISCOUNT RECOMMENDATION: INSUFFICIENT_DATA**. [FD35](NF-01-fd35-stress-test.md) não foi reprovado por falta de dados nem homologado por preço atrativo. Buscar maior desconto sustentável por escopo após custos reais e [stress](NF-01-long-term-stress.md). Mesma precedência FAIL/INSUFFICIENT_DATA/CONDITIONAL/PASS abaixo preservada; comparar custos com cenários 40/50/60 não libera PASS corporativo.
+
+Estado atual: 64 combinações pagas continuam INSUFFICIENT_DATA. Readiness PRO 3D e Legal Gate independentes. Trecho NF-01A abaixo é histórico quanto à ausência de tetos numéricos: agora há limites superiores pré-deduções, mas nenhum teto efetivo validado sem D e métrica escolhida.
+
 NF-01. Status do framework: **PROPOSED FOR HUMAN REVIEW**. Resultado atual de todas as linhas candidatas: **INSUFFICIENT_DATA**. Não equivale a aprovação corporativa de threshold.
 
 ## Atualização NF-01A — preço resolvido, gate não liberado

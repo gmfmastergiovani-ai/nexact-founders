@@ -1,5 +1,20 @@
 # NEXACT Founders
 
+## NF-01B — custos e margem
+
+**MARGIN_MODEL_READY_FOR_HUMAN_INPUT**. 64 linhas e 192 tetos calculados; custos reais e margem mínima pendentes. FD35 permanece em validação, sem homologação. Blocos anteriores preservam o histórico.
+
+- [Cost Baseline](docs/founders/NF-01-cost-baseline.md)
+- [Cost Ceiling Matrix](docs/founders/NF-01-cost-ceiling-matrix.md)
+- [FD35 Stress Test](docs/founders/NF-01-fd35-stress-test.md)
+- [Long-Term Stress e anual equivalente](docs/founders/NF-01-long-term-stress.md)
+- [Seat Policy](docs/founders/NF-01-seat-policy-analysis.md)
+- [Best Eligible Price](docs/founders/NF-01-best-eligible-price.md)
+- [Market Gap](docs/founders/NF-01B-market-gap.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Próxima ação: fornecer custos e revisar critérios humanos. Sem lançamento, alteração de produtos, preços publicados ou push.
+
 ## NF-01A — inputs humanos de preço e módulos
 
 **MODEL_COMPLETE_DATA_REQUIRED**. Preços-modelo BRL/mês calculados em FD20/25/30/35 para Free, PRO 2D, PRO 3D, três add-ons e 11 bundles. Custos e margem mínima continuam pendentes; nenhum valor é oferta final. Os blocos NF-01/NF-00 abaixo preservam contexto anterior.

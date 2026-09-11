@@ -1,5 +1,21 @@
 # NF-01 — Open Data Requirements
 
+## Coleta prioritária vigente NF-01B
+
+**MARGIN_MODEL_READY_FOR_HUMAN_INPUT**. Limites condicionais calculados; UNKNOWNs não bloqueiam modelagem. Esta lista curta agrupa os DR existentes, sem criar novas decisões NF-00:
+
+1. Impacto tributário aplicável: base/função, incidência, fonte e período; não escolher regime por hipótese (DR-03).
+2. Cobrança: percentual, valor fixo, frequência, reembolso e bases esperadas, sem necessidade de escolher provedor agora (DR-03).
+3. Infraestrutura: base fixa, incremental por usuário/uso e degraus/capacidade (DR-04/07/10).
+4. Externos por produto: licenças, APIs, processamento/armazenamento e eventual IA; evidência de custo zero quando aplicável (DR-04/07).
+5. Suporte: LOW/TYPICAL/HIGH por frequência/tempo/custo, onboarding e degraus (DR-05/07).
+6. Assentos: revisar principal integral + regra separada para adicionais; limites, uso e vínculo (DR-08).
+7. Margem: após os dados, escolher denominador, threshold e stress/horizonte; revisar cobertura dos fixos/volume conjuntamente (DR-06/09/10).
+
+Priorizar PRO 2D e add-ons para B1/B3/B5, depois B11, sem antecipar prontidão. Cada input exige valor/unidade/período/fonte/classe/owner; custos podem ser intervalos sustentados. [Baseline e taxonomia NF-01B](NF-01-cost-baseline.md) é a referência vigente para ACTUAL/HUMAN-PROVIDED/DERIVED/ILLUSTRATIVE/UNKNOWN.
+
+Anual, catálogo, prontidão e Termos continuam nos DR abaixo; não são necessários para calcular limites mensais, mas permanecem gates antes de oferta. Nenhum dado foi marcado resolvido só porque fórmula existe.
+
 Status: **UNKNOWN / DATA REQUIRED** para dados econômicos críticos. Data da inspeção: **2026-09-10**. Documento de coleta interna de evidências, não formulário público nem novas OPEN DECISIONS NF-00.
 
 ## Estado vigente NF-01A — RESOLVED versus OPEN
