@@ -1,3 +1,98 @@
+# NF-01F — Commercial Model Consolidation Report
+
+## Status
+
+**COMMERCIAL_MODEL_CONDITIONALLY_HOMOLOGATED**. Instrução humana completa1–45 recebida; trabalho parcial e histórico NF-01A–E preservados. Direção comercial consolidada, sem oferta ativa ou lançamento autorizado.
+
+## Universal FD35
+
+**CONDITIONALLY APPROVED COMMERCIAL DIRECTION**, mesmo percentual preferencial entre produtos expressamente elegíveis. FD35 PRIMARY FOUNDER DISCOUNT CANDIDATE; FD30/25/20 CONTINGENCY SCENARIO. Universal não é catálogo irrestrito, assentos/bundles/futuros automáticos ou licença ilimitada.
+
+## Founder Candidate Prices
+
+| Produto | Public Modeling Price | FD35 Candidate |
+|---|---:|---:|
+| Free | 0,00 | 0,00 |
+| PRO2D | 89,90 | 58,44 |
+| PRO3D | 119,90 | 77,94 |
+| Architecture | +39,90 | 25,94 |
+| Topography | +49,90 | 32,44 |
+| Vectorizer | +34,90 | 22,69 |
+
+BRL/mês, PRICING MODELING INPUTS; não tabela pública/final. Free sem significado econômico para FD35.
+
+## Margin Policy
+
+Contribution/NetRevenue: TARGET≥60%; PASS≥50% e <60%; CONDITIONAL≥40% e <50%; FAIL<40%. Política preservada, classificação sem arredondar. TARGET/PASS reais permitem avanço financeiro; CONDITIONAL exige decisão/justificativa específicas; FAIL não deve ser oferecido nesse escopo sem nova decisão.
+
+## Vectorizer Watch
+
+**VECTORIZER FD35 MARGIN WATCH**, estado **FD35 CONDITIONAL DIRECTION + MARGIN WATCH**. Conservative ilustrativo51,38% PASS, folga0,25875/user/month; prioridade de validação real. Não reduzir FD35 automaticamente. PRODUCT-SPECIFIC EXCEPTION humana possível em FAIL, sem redução global.
+
+## Matrix Fallback
+
+**MATRIX — FALLBACK MECHANISM**, não arquitetura preferida. Usar se custos reais/produto/plano/infra/escopo exigirem exceção com decisão humana.
+
+## Founder Benefit Protection
+
+35% sobre tabela vigente, sem nominal lock. Enquanto identidade válida, produto elegível, oferta existente e regras cumpridas, preservando exceções estruturais. Erosão TARGET→PASS→CONDITIONAL→FAIL exige revisão; mudança de FD35 LAST RESORT, sem retirada arbitrária/retroativa.
+
+## Seats
+
+Principal FD35 integral como direção aprovada. Adicionais **SEPARATE COMMERCIAL RULE — PENDING**, sem extensão automática.
+
+## Best Eligible Price
+
+APPROVED: melhor preço final legitimamente elegível, sem stacking. Promoção não extingue proteção. Bundles sem preço próprio usam soma de componentes elegíveis e um FD; preço próprio futuro exige relação definida com Founder Discount.
+
+## Real Cost Gate
+
+Pacote documental com5 fichas ×6 inputs Value/Source/Period/Unit/Confidence. Dados reais ainda não preenchidos. Recálculo de preço/N/C/contribuição/margem/gate documentado, sem software. Estado final por oferta: TARGET/PASS/CONDITIONAL_APPROVED/FAIL; dado ausente não recebe estado fictício. CONDITIONAL_APPROVED exige decisão humana específica, distinta da direção condicional geral.
+
+## Outstanding Gates
+
+Tributação TBD/HUMAN INPUT REQUIRED; pagamento TBD; infraestrutura, externos e suporte REAL DATA REQUIRED. REAL COST MARGIN VALIDATION pendente; LEGAL GATE — PENDING FINAL VALIDATION; PRO3D COMMERCIAL READINESS GATE — PENDING. Catálogo/escopo e prontidão ainda precisam validação. Adicionais, anual, standalone e preço próprio de bundle permanecem extensões pendentes, não ofertas implícitas.
+
+## Commercial Model
+
+[Consolidado](NF-01-commercial-model-consolidated.md) dispensa reconstruir NF-01A–E para entender estado vigente. Direção estrutural suficiente para homologação condicional; pendências delimitadas bloqueiam ofertas/extensões pertinentes, não documentação do modelo. Nenhuma decisão de lançar inferida.
+
+## NF-01 Decision Coverage
+
+13 registros:6 APPROVED,2 CONDITIONALLY APPROVED,3 MODELING INPUT,2 PENDING. Nove tópicos exigidos cobertos: arquitetura, preços, repricing, margem, principal, Best Eligible Price, Universal FD35, Matrix e Watch. Registro comercial não cria novas ODs NF-00.
+
+## Files
+
+Criados neste NF-01F:
+- [Universal FD35 Homologation](NF-01F-universal-fd35-homologation.md)
+- [Commercial Model Consolidated](NF-01-commercial-model-consolidated.md)
+- [Decision Register](NF-01-decision-register.md)
+- [Real Cost Validation Pack](NF-01-real-cost-validation-pack.md)
+- [NF-02 Entry Brief](NF-02-entry-brief.md)
+- [Registro inicial preservado](NF-01F-conditional-homologation.md)
+
+Atualizados: [Margin Gate](NF-01-margin-gate.md), este relatório e [README](../../README.md). NF-00/ADR/entry brief NF-01 e histórico NF-01A–E preservados.
+
+## Validation
+
+Checklist1–45 coberto: direção condicional/contingências/preferência/fallback/watch, preços-modelo e gates intactos. Verificados preços HALF_UP,13 registros e seus estados,30 linhas de input com evidência ausente explícita, links Markdown locais e escopo Git. NF-00 e tag preservados; nenhuma oferta/preço publicado, produto alterado, software implementado ou push.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**, baseline real **38e42f328fa1134b00700b587847ef573654a39c**. Mudanças parciais NF-01F preservadas. Commit documental solicitado: **docs(founders): conditionally homologate Universal FD35 and consolidate NF-01**. Hash real na resposta final e log; sem autorreferência dentro do commit. Working tree a verificar após commit; nenhum push.
+
+## Recommended Next Milestone
+
+**NF-02 — Founder Membership, Admission & Numbering System**: entry brief pronto, pode iniciar após autorização humana. Transformará admissão, convite, HOLD, Admission Commit, número, lifecycle e identidade em especificação implementável. Não foi iniciado. Custos comerciais reais podem ser coletados separadamente; operação/admissão/coleta/oferta continuam sujeitas aos gates aplicáveis.
+
+Parar e aguardar autorização. Não ativar FD35, publicar preços, iniciar NF-02/Interest List, implementar pagamentos/Founder Number ou fazer push.
+
+---
+
+# Histórico NF-01E e anteriores
+
+Os relatórios abaixo preservam estados históricos. A direção comercial FD35 passou a condicionalmente aprovada no NF-01F; isso não altera os resultados ilustrativos ou libera oferta.
+
 # NF-01E — Vectorizer Repricing & FD35 Review
 
 ## Status

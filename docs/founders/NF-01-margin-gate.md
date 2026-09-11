@@ -1,5 +1,9 @@
 # NEXACT Founder Margin Gate
 
+## Decisão humana vigente NF-01F — consolidada
+
+**UNIVERSAL FD35 — CONDITIONALLY APPROVED COMMERCIAL DIRECTION**, para produtos expressamente elegíveis. Oferta real depende de **REAL COST MARGIN VALIDATION**; não há autorização de lançamento. FD35 é PRIMARY FOUNDER DISCOUNT CANDIDATE; FD30/25/20 são CONTINGENCY SCENARIO. [Homologação completa](NF-01F-universal-fd35-homologation.md), [consolidado](NF-01-commercial-model-consolidated.md) e [Real Cost Pack](NF-01-real-cost-validation-pack.md). Política de margem inalterada; afirmações anteriores de ausência de homologação da direção são históricas. TARGET/PASS reais podem avançar financeiramente; CONDITIONAL exige aprovação específica para CONDITIONAL_APPROVED; FAIL não libera oferta sem nova decisão. Vectorizer MARGIN WATCH; Matrix fallback.
+
 ## Atualização vigente NF-01E — 2026-09-11
 
 **R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.

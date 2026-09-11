@@ -1,5 +1,18 @@
 # NEXACT Founders
 
+## NF-01F — modelo comercial consolidado
+
+**COMMERCIAL_MODEL_CONDITIONALLY_HOMOLOGATED**. Universal FD35 é a direção preferencial condicionalmente aprovada para produtos expressamente elegíveis. FD30/25/20 são contingências; Matrix é fallback; Vectorizer está em MARGIN WATCH. Oferta real exige REAL COST MARGIN VALIDATION e demais gates, sem autorização de lançamento.
+
+- [Commercial Model Consolidated — leitura principal](docs/founders/NF-01-commercial-model-consolidated.md)
+- [Universal FD35 Homologation](docs/founders/NF-01F-universal-fd35-homologation.md)
+- [NF-01 Decision Register](docs/founders/NF-01-decision-register.md)
+- [Real Cost Validation Pack](docs/founders/NF-01-real-cost-validation-pack.md)
+- [NF-02 Entry Brief — preparado, não iniciado](docs/founders/NF-02-entry-brief.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Próximo marco NF-02 aguarda autorização humana; custos reais seguem necessários antes de oferta. Blocos anteriores preservam estados históricos.
+
 ## NF-01E — Vectorizer repricing e revisão FD35
 
 **UNIVERSAL_FD35_READY_FOR_CONDITIONAL_HUMAN_REVIEW**. Vectorizer **34,90 CURRENT PRICING MODELING INPUT**, FD35=22,69. S1TARGET85,47%, S2PASS51,38% com folga0,25875, S3FAIL−9,41%. Custos ilustrativos preservados; REAL_COST_VALIDATION_REQUIRED. Sem oferta homologada.
