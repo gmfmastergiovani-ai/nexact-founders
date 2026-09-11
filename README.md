@@ -2,7 +2,12 @@
 
 ## NF-02 — domínio, admissão e integridade de numeração
 
-**MEMBERSHIP_SYSTEM_READY_FOR_HUMAN_DECISIONS**. Especificação documental;7 decisões operacionais pendentes. HOLD reserva capacidade sem ordinal; Admission Commit atômico cria identidade/membership/número auditáveis. NF-01 comercial e NF-00 preservados.
+**NF_02_HOMOLOGATED_READY_FOR_ARCHITECTURE**. NF-02H: **7/7 HOMOLOGATED — 0 PENDING**, NF-02 **MEMBERSHIP_SYSTEM_SPEC_COMPLETE**, Implementation Readiness **READY_FOR_ARCHITECTURE**. FIFO por ready_for_admission_at, HOLD 48h com extensão administrativa única até 72h totais. Admission Commit atômico, sem número no HOLD. NF-00/NF-01 preservados.
+
+- [Consolidated Specification — referência vigente](docs/founders/NF-02-consolidated-specification.md)
+- [NF-02 Decision Register](docs/founders/NF-02-decision-register.md)
+- [NF-02H Operational Homologation](docs/founders/NF-02H-operational-homologation.md)
+- [NF-03 Entry Brief — preparado, não iniciado](docs/founders/NF-03-entry-brief.md)
 
 - [Membership Domain](docs/founders/NF-02-membership-domain.md)
 - [Admission Flow](docs/founders/NF-02-admission-flow.md)
@@ -10,11 +15,11 @@
 - [State Machines](docs/founders/NF-02-state-machines.md)
 - [Concurrency & Recovery](docs/founders/NF-02-concurrency-recovery.md)
 - [Audit & Security](docs/founders/NF-02-audit-security.md)
-- [Open Human Decisions](docs/founders/NF-02-open-decisions.md)
+- [Decision Alternatives & Homologation](docs/founders/NF-02-open-decisions.md)
 - [Acceptance & Implementation Readiness](docs/founders/NF-02-acceptance-readiness.md)
 - [Execution Report](docs/founders/NF-02-execution-report.md)
 
-Escopo NF-02 completo, seções1–74. Sete NF02-ODs PENDING; Implementation Readiness **READY_AFTER_HUMAN_DECISIONS**. Próximo candidato NF-03 somente após homologação operacional e autorização humana. Nenhuma implementação, escolha de tecnologia, oferta ou emissão de Founder Number. Blocos abaixo preservam os marcos anteriores.
+Escopo NF-02 completo e homologado por NF-02H. NF-03 aguarda autorização humana separada. Legal Gate, custos reais e product readiness permanecem gates aplicáveis antes da operação/oferta. Nenhuma implementação, escolha de tecnologia, oferta ou emissão de Founder Number. Blocos abaixo preservam os marcos anteriores.
 
 ## NF-01F — modelo comercial consolidado
 

@@ -1,6 +1,6 @@
 # NF-02 — Acceptance & Implementation Readiness
 
-**CONCEPTUAL ACCEPTANCE CONTRACT — NOT EXECUTED AGAINST SOFTWARE**. Completa seções61–72 sem mudar os invariantes já especificados. [Máquinas](NF-02-state-machines.md), [integridade](NF-02-numbering-integrity.md), [recuperação](NF-02-concurrency-recovery.md).
+**CONCEPTUAL ACCEPTANCE CONTRACT — NOT EXECUTED AGAINST SOFTWARE**. Atualizado por NF-02H: sete decisões HOMOLOGATED, mantendo invariantes. Casos conceituais, sem execução contra backend. [Máquinas](NF-02-state-machines.md), [integridade](NF-02-numbering-integrity.md), [recuperação](NF-02-concurrency-recovery.md).
 
 ## Concurrency Acceptance Tests
 
@@ -50,6 +50,21 @@ Os16 casos C01–C16 do documento anterior são cenários de recuperação mais 
 | MEM-05 | CLOSED→ACTIVE | INVALID; não existe reativação informal |
 | MEM-06 | Cancelamento de produto | Não fecha membership automaticamente |
 
+## NF-02H — Operational Acceptance Tests
+
+| ID | Preparação / ação | Expected |
+|---|---|---|
+| HOLD-48 | Criar reserva em t0 | hold_expires_at=t0+48h; instante igual ao prazo é expirado; retry mantém t0 |
+| HOLD-EXT | Ator autorizado estende ACTIVE antes de expirar, com reason/audit | Uma extensão de até +24h, prazo final ≤t0+72h; prioridade histórica inalterada |
+| HOLD-SECOND-EXT | Tentar segunda extensão, inclusive concorrentemente | INVALID; renewal_count e prazo não ganham segundo incremento |
+| FIFO-READY | A entrou antes na Interest List, mas B completou requisitos antes | B recebe prioridade pela chave ready_for_admission_at/application_id, sem prioridade por origem |
+| OVERRIDE-HARD-INVARIANT | Administrador tenta reutilizar RETIRED | DENIED; número, titular e capacidade histórica intactos |
+| PILOT-PAUSE | Pausar novas admissões entre batches | Bloqueia novas admissões; não fecha geração, não altera membros/números; HOLD não ganha prazo |
+
+Complementos de revisão: checklist tem versão/vigência e resultados sem score; empate FIFO determinístico; ordem HTTP não suplanta fila; extensão após expiração rejeitada; dois pedidos simultâneos de extensão só permitem um incremento; SECOND REVIEW sensível não é autoaprovado; piloto não cria número temporário. Capacidade pública permanece status, sem contador exato implementado.
+
+São **30 casos explícitos** nesta matriz, além de C01–C16 históricos adicionais. Verificação documental não equivale à execução de testes de software.
+
 ## Privacy Acceptance Principles
 
 - Coleta de candidatura limitada ao necessário aprovado.
@@ -61,11 +76,11 @@ Os16 casos C01–C16 do documento anterior são cenários de recuperação mais 
 
 ## NF-02 IMPLEMENTATION READINESS
 
-**READY_AFTER_HUMAN_DECISIONS**. Sete [NF02-ODs](NF-02-open-decisions.md) continuam PENDING; logo status do marco é **MEMBERSHIP_SYSTEM_READY_FOR_HUMAN_DECISIONS**, não SPEC_COMPLETE.
+**READY_FOR_ARCHITECTURE**. Sete [NF02-ODs](NF-02-decision-register.md) HOMOLOGATED; zero PENDING. Status NF-02: **MEMBERSHIP_SYSTEM_SPEC_COMPLETE**. NF-02H: **NF_02_HOMOLOGATED_READY_FOR_ARCHITECTURE**.
 
 Requisitos técnicos derivados (backend authority, transação, unique constraints, idempotência, correlation_id e audit) não exigem novas decisões comerciais. Não foi encontrado ADR homologado que imponha tecnologia concreta; nenhum banco/framework/provedor foi escolhido.
 
-Após homologação operacional e incorporação das escolhas, reavaliar READY_FOR_ARCHITECTURE. Próximo candidato: **NF-03 — Founder System Technical Architecture**, para inspecionar o ecossistema e propor backend integration, persistence, transaction strategy, authentication/NEXACT ID, APIs, authorization, deployment boundaries e observability. Esse escopo é descrição do futuro marco, não sua execução.
+Decisões propagadas sem conflito material. [NF-03 — Founder System Technical Architecture](NF-03-entry-brief.md) preparado, não iniciado. Legal/commercial/product gates não impedem arquitetura, mas continuam obrigatórios para execução aplicável.
 
 ## Consistência NF-00 / NF-01
 

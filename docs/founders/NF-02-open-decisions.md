@@ -1,6 +1,6 @@
 # NF-02 — Open Human Decisions
 
-**7 NF02-ODs PENDING**. Mesmas sete decisões já identificadas; padronização de IDs solicitada nas seções57–60. Mapeamento histórico D01→NF02-OD-01 até D07→NF02-OD-07, sem criar/fundir/remover escolhas. Não são ODs NF-00. Recomendações preservadas, não homologadas.
+**7/7 HOMOLOGATED — 0 PENDING**, por instrução humana NF-02H em 2026-09-11. IDs preservados; D01–D07 são apenas rótulos históricos. Alternativas, contextos e recomendações abaixo representam o pacote anterior à homologação; trechos TBD/PENDING nessas análises não são o estado vigente. A seção Human Decision de cada ficha e o [registro vigente](NF-02-decision-register.md) prevalecem. O refinamento A+ de NF02-OD-01 substitui eligible_at por ready_for_admission_at.
 
 ## NF02-OD-01 — Selection Priority
 
@@ -58,7 +58,7 @@ NF02-OD-07. Congelar regra antes de selecionar a primeira coorte; mudança futur
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION A+**, 2026-09-11. Ready-for-Admission FIFO. ready_for_admission_at após elegibilidade e requisitos prévios; desempate application_id estável. Não eligible_at/Interest List.
 
 ## NF02-OD-02 — HOLD Duration
 
@@ -112,7 +112,7 @@ NF02-OD-01 e NF02-OD-05. Revisar junto ao orçamento piloto; recomendações aco
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION B**, 2026-09-11. 48h HOLD. Prazo desde hold_created_at; retry não reinicia.
 
 ## NF02-OD-03 — HOLD Renewal
 
@@ -166,7 +166,7 @@ NF02-OD-02 e NF02-OD-06. Nenhuma extensão ativa antes de homologação.
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION B+**, 2026-09-11. Uma extensão administrativa. Até +24h, máximo 72h da criação original; somente antes de expirar, uma vez, com ator/reason/audit.
 
 ## NF02-OD-04 — Capacity Display
 
@@ -224,7 +224,7 @@ NF02-OD-05 para refletir janelas. Não bloqueia invariantes; definir antes de pu
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION C**, 2026-09-11. Availability status. Sem contador ordinal exato inicial; exemplos não são copy final.
 
 ## NF02-OD-05 — Pilot Sizing / Window
 
@@ -278,7 +278,7 @@ NF02-OD-01, NF02-OD-02, NF02-OD-07 e gates de operação. Método/orçamento fut
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION C+**, 2026-09-11. Operational capacity pilot. Dimensionar antes da execução; pequenos batches e pausas; admitidos são Founders definitivos.
 
 ## NF02-OD-06 — Administrative Exceptions / Second Review
 
@@ -332,7 +332,7 @@ Legal Gate; NF02-OD-03 para extensão. Regras de controle podem mudar, mas fecha
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION B+**, 2026-09-11. Restricted override with hard invariant boundary. Reason/ator/instante/correlação/audit; SECOND REVIEW sensível; nunca violar invariantes.
 
 ## NF02-OD-07 — Eligibility Criteria / Person Verification
 
@@ -386,13 +386,11 @@ Legal Gate. NF02-OD-01 usa seu resultado; mudança prospectiva exige revisão de
 
 ### Human Decision
 
-**PENDING**
+**HOMOLOGATED — OPTION A+**, 2026-09-11. Versioned eligibility checklist. eligibility_policy_version e vigência; ELIGIBLE / NOT_ELIGIBLE / REVIEW_REQUIRED; mesma régua por origem.
 
 ## Ordem e Implementation Readiness
 
-**NF-02 IMPLEMENTATION READINESS: READY_AFTER_HUMAN_DECISIONS**. Homologar NF02-OD-07→NF02-OD-01→NF02-OD-02+NF02-OD-03→NF02-OD-05→NF02-OD-06→NF02-OD-04. Duração/piloto têm acoplamento: avaliar conjuntamente, não usar dependência como autorização tácita. Controles NF02-OD-06 precisam existir antes de exceções/renovação operacional.
-
-Após homologação e atualização dos parâmetros na especificação, reavaliar **READY_FOR_ARCHITECTURE** e autorizar separadamente **NF-03 — Founder System Technical Architecture**. Não iniciar NF-03 ou backend aqui.
+**READY_FOR_ARCHITECTURE**. Sete decisões homologadas e propagadas, zero pendentes. NF02-OD-07 foi tratada como predecessora lógica de NF02-OD-01. Dependências expressam acoplamento, não homologações pendentes. Parâmetros de execução (conteúdo vigente da checklist, janela/orçamento piloto, responsáveis) e gates não reabrem essas escolhas. NF-03 exige autorização separada e não foi iniciado.
 
 ## Technical Recommendations — não Human Decisions adicionais
 

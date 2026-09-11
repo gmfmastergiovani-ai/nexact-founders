@@ -4,7 +4,7 @@ Estados propostos de domínio, não schema final. Guards em [Admission Flow](NF-
 
 ## Application State Machine
 
-INTERESTED é registro separado; INVITED é origem/Invitation, não privilégio. HOLD e READY_FOR_ADMISSION são estados derivados da aplicação elegível, não enum que se mistura ao membership.
+INTERESTED é registro separado; INVITED é origem/Invitation, não privilégio. HOLD e READY_FOR_ADMISSION são projeções separadas, não enums de membership. READY_FOR_ADMISSION antecede HOLD; commit-ready acrescenta reserva válida.
 
 ```mermaid
 stateDiagram-v2
@@ -29,14 +29,14 @@ stateDiagram-v2
 
 Rejeição não fecha membership inexistente. Nova candidatura/recurso, se permitido por política humana, cria revisão/caso vinculado em vez de apagar decisão; sem política final de recurso inventada. Reavaliação ELIGIBLE→UNDER_REVIEW cancela hold ativo e bloqueia commit, atomicamente sob coordenação da geração. Desistência libera hold ativo na mesma unidade. Após ADMITTED, membership tem lifecycle separado e application permanece histórica.
 
-READY=ELIGIBLE + requisitos completos + hold válido. Pode deixar de ser READY por expiração/cancelamento/reavaliação; não concede número. Terminais de application não reabrem implicitamente; um titular já admitido não recebe nova admissão.
+READY_FOR_ADMISSION=ELIGIBLE + requisitos prévios completos; registra ready_for_admission_at para FIFO antes do HOLD. Commit-ready exige também hold válido. Expiração do hold invalida commit-ready, sem apagar prioridade histórica. Reavaliação/requisito invalidado suspende prontidão e seleção até revisão auditada; nenhuma projeção concede número. Terminais de application não reabrem implicitamente; um titular já admitido não recebe nova admissão.
 
 ## Capacity Hold State Machine
 
 ```mermaid
 stateDiagram-v2
     [*] --> ACTIVE: createCapacityHold com capacidade
-    ACTIVE --> ACTIVE: renovacao aprovada dentro do limite
+    ACTIVE --> ACTIVE: unica extensao admin ate 24h e teto 72h
     ACTIVE --> EXPIRED: expires_at menor ou igual ao tempo de decisao
     ACTIVE --> RELEASED: abandono voluntario
     ACTIVE --> CANCELLED: cancelamento autorizado
@@ -47,7 +47,7 @@ stateDiagram-v2
     CONSUMED --> [*]
 ```
 
-Renewal loop somente se NF02-OD-03 homologado; não refresh por replay. Nenhum terminal retorna ACTIVE. Eventual novo hold é outro registro e depende de capacidade/seleção. CONSUMED só existe com admission/membership/number duráveis.
+NF02-OD-02/03 HOMOLOGATED: prazo inicial 48h, loop de extensão uma única vez, até +24h e teto 72h desde criação, antes de expirar, com ator/reason/audit. Guard renewal_count=0 sob transação; segunda extensão INVALID. Não refresh por replay. Nenhum terminal retorna ACTIVE. Eventual novo hold é outro registro e depende de capacidade/seleção. CONSUMED só existe com admission/membership/number duráveis.
 
 ## Membership State Machine
 

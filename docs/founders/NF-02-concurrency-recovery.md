@@ -28,7 +28,7 @@ Outbox não cria segunda admissão. Falha no audit obrigatório impede commit; p
 
 ## Concurrent Last Position
 
-Caso coerente: A=99,H=0,free=1; dois candidatos tentam obter reserva. Só um hold válido pode existir. Não preparar A99,H2 para “testar dois vencedores”: estado já viola I11.
+Caso coerente: A=99,H=0,free=1; dois candidatos prontos tentam obter reserva. A é o primeiro pela chave (ready_for_admission_at, application_id), não pelo tempo de chegada HTTP. Só um hold válido pode existir. Não preparar A99,H2 para “testar dois vencedores”: estado já viola I11.
 
 ```mermaid
 sequenceDiagram
@@ -37,7 +37,7 @@ sequenceDiagram
     participant S as Backend e coordenacao da geracao
     A->>S: create hold
     B->>S: create hold concorrente
-    S->>S: serializar A99 H0
+    S->>S: serializar A99 H0 e validar FIFO ready
     S-->>A: hold valido A99 H1 free0
     S-->>B: NO_CAPACITY sem reserva
     A->>S: Admission Commit
@@ -86,7 +86,9 @@ PENDING/IN_PROGRESS não significa falha nem capacidade consumida duas vezes. Co
 | Application antes de salvar | Nenhuma candidatura confirmada | Retry idempotente, deduplicar source/person |
 | Convite aceito mas resposta perdida | Invitation/application vinculados | Retornar mesmos registros, sem fila privilegiada |
 | HOLD antes de commit | Nenhuma nova reserva | Retry com revalidação de capacidade |
-| HOLD salvo, resposta perdida | Uma reserva, prazo original | Replay não estende prazo |
+| HOLD salvo, resposta perdida | Uma reserva, prazo original de 48h | Replay não estende prazo |
+| Duas extensões administrativas concorrentes | renewal_count protegido, ACTIVE e não expirado | Apenas uma extensão até +24h, teto 72h; segunda INVALID |
+| Pausa entre batches | Histórico/memberships preservados | Bloquear novas admissões; holds continuam expirando, sem extensão implícita |
 | Admission antes de commit | A/número/membership inalterados, hold não consumido | Rollback; revalidar expiração antes de retry |
 | Admission commit concluído, resposta perdida | Todos os registros duráveis | Resultado por key/subject, sem novo ordinal |
 | Vínculo de identidade obrigatório falha na transação | Nenhuma admissão parcial | Rollback; corrigir evidência prévia |

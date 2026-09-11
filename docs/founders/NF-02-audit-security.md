@@ -9,6 +9,8 @@
 | APPLICATION_CREATED / APPLICATION_SUBMITTED | Criação/submissão duráveis |
 | INVITATION_CREATED / INVITATION_ACCEPTED / INVITATION_REVOKED / INVITATION_EXPIRED | Ciclo de convite, sem número |
 | ELIGIBILITY_APPROVED / ELIGIBILITY_REJECTED / ELIGIBILITY_REOPENED | Decisão/versionamento da revisão |
+| READINESS_CONFIRMED / READINESS_INVALIDATED | ready_for_admission_at, versão e motivo; FIFO sem backdating |
+| PILOT_BATCH_AUTHORIZED / PILOT_PAUSED | Orçamento/janela e pausa sem alterar histórico |
 | APPLICATION_WITHDRAWN | Desistência e eventual liberação de hold |
 | HOLD_CREATED / HOLD_RENEWED | Reserva/renovação válida sem ordinal |
 | HOLD_EXPIRED / HOLD_RELEASED / HOLD_CANCELLED | Terminalização e capacidade correspondente |
@@ -39,11 +41,11 @@ Reason é obrigatório em decisões/rejeições/override/suspensão/encerramento
 | System | Executar comandos autorizados/expiração/commit e outbox sob escopo restrito | Atribuir privilégio humano ou criar bypass |
 | Candidato autenticado no próprio escopo | Submeter/desistir/completar requisitos/solicitar commit autorizado | Ler outros candidatos ou definir person_ref/ordinal arbitrário |
 
-Pessoa pode acumular papéis conforme NF-00, mas NF02-OD-06 propõe separar solicitante e aprovador para atos sensíveis; se indisponível, aguardar revisão, não bypass silencioso. Mapeamento de identidades reais/RBAC será posterior.
+Pessoa pode acumular papéis conforme NF-00, mas NF02-OD-06 B+ homologada exige separar solicitante e aprovador para atos sensíveis; se indisponível, aguardar revisão, não bypass silencioso. Mapeamento de identidades reais/RBAC será posterior.
 
 ## Manual Override
 
-NF02-OD-06 recomenda comandos restritos de revisão/recuperação, sempre reason+correlation+audit+versão. Encerramento, recuperação de vínculo e exceção de processo podem exigir second reviewer; política humana PENDING. Renovação respeita limites homologados. Nunca existe override para I01–I20: sem duplicar ordinal, reutilizar RETIRED, aumentar100, escolher número ou admitir PF não verificada. Exceção de seleção também precisa motivo visível e mesma elegibilidade, não privilégio oculto de convite.
+NF02-OD-06 B+ HOMOLOGATED: comandos restritos de revisão/recuperação, sempre reason, actor, timestamp, correlation ID, audit event e versão. Exceções de elegibilidade, suspensão/closure sensível, recuperação excepcional e alteração administrativa relevante exigem SECOND REVIEW. Detalhamento na arquitetura e Legal Gate. Renovação respeita limites homologados. Nunca existe override para I01–I20: sem duplicar ordinal, reutilizar RETIRED, aumentar100, escolher número ou admitir PF não verificada. Exceção operacional não autoriza furar FIFO nem inventar prioridade; mantém checklist/requisitos homologados. HARD INVARIANTS proíbem duplicar número, reutilizar RETIRED, exceder 100, transferir número/titular, reabrir CLOSED, reservar ordinal em HOLD e criar Founder sem Admission Commit auditável.
 
 ## Controles técnicos e operacionais futuros
 
