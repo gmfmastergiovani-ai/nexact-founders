@@ -1,5 +1,116 @@
 # NF-01B — Long-Term Stress
 
+## Atualização NF-01D — stress numérico FD35
+
+**ILLUSTRATIVE PLANNING ASSUMPTION**. Política líquida NF-01C preservada. 16 configurações ×3 cenários ×4 variações de preço ×4 variações de custo = **768 testes FD35**, incluindo baseline. g=0/10/25/50%; h=0/25/50/100%.
+
+P'=ROUND_HALF_UP(P(1+g),2); F'=ROUND_HALF_UP(P'×0,65,2); N'=F'(1−t−q)−f; C'=[I+S+eF'] × (1+h). Externos acompanham o novo preço por hipótese humana e depois recebem shock h; tributos/cobrança são deduzidos uma vez, não inflados novamente por h. Bundle usa custo aditivo; não presume economia compartilhada.
+
+### Produtos individuais — gates por combinação
+
+| Cenário | Preço +% | Custo +% | PRO2D | PRO3D | Architecture | Topography | Vectorizer |
+|---|---:|---:|---|---|---|---|---|
+| S1 | 0 | 0 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 0 | 25 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 0 | 50 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 0 | 100 | TARGET | TARGET | TARGET | TARGET | CONDITIONAL |
+| S1 | 10 | 0 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 10 | 25 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 10 | 50 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 10 | 100 | TARGET | TARGET | TARGET | TARGET | PASS |
+| S1 | 25 | 0 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 25 | 25 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 25 | 50 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 25 | 100 | TARGET | TARGET | TARGET | TARGET | PASS |
+| S1 | 50 | 0 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 50 | 25 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 50 | 50 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S1 | 50 | 100 | TARGET | TARGET | TARGET | TARGET | TARGET |
+| S2 | 0 | 0 | TARGET | TARGET | PASS | TARGET | FAIL |
+| S2 | 0 | 25 | TARGET | TARGET | CONDITIONAL | PASS | FAIL |
+| S2 | 0 | 50 | TARGET | TARGET | FAIL | CONDITIONAL | FAIL |
+| S2 | 0 | 100 | CONDITIONAL | PASS | FAIL | FAIL | FAIL |
+| S2 | 10 | 0 | TARGET | TARGET | TARGET | TARGET | FAIL |
+| S2 | 10 | 25 | TARGET | TARGET | PASS | PASS | FAIL |
+| S2 | 10 | 50 | TARGET | TARGET | CONDITIONAL | CONDITIONAL | FAIL |
+| S2 | 10 | 100 | PASS | PASS | FAIL | FAIL | FAIL |
+| S2 | 25 | 0 | TARGET | TARGET | TARGET | TARGET | FAIL |
+| S2 | 25 | 25 | TARGET | TARGET | PASS | PASS | FAIL |
+| S2 | 25 | 50 | TARGET | TARGET | CONDITIONAL | PASS | FAIL |
+| S2 | 25 | 100 | PASS | PASS | FAIL | FAIL | FAIL |
+| S2 | 50 | 0 | TARGET | TARGET | TARGET | TARGET | CONDITIONAL |
+| S2 | 50 | 25 | TARGET | TARGET | TARGET | TARGET | FAIL |
+| S2 | 50 | 50 | TARGET | TARGET | PASS | PASS | FAIL |
+| S2 | 50 | 100 | TARGET | TARGET | FAIL | CONDITIONAL | FAIL |
+| S3 | 0 | 0 | CONDITIONAL | CONDITIONAL | FAIL | FAIL | FAIL |
+| S3 | 0 | 25 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 0 | 50 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 0 | 100 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 10 | 0 | CONDITIONAL | CONDITIONAL | FAIL | FAIL | FAIL |
+| S3 | 10 | 25 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 10 | 50 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 10 | 100 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 25 | 0 | PASS | PASS | FAIL | FAIL | FAIL |
+| S3 | 25 | 25 | FAIL | CONDITIONAL | FAIL | FAIL | FAIL |
+| S3 | 25 | 50 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 25 | 100 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 50 | 0 | PASS | PASS | FAIL | FAIL | FAIL |
+| S3 | 50 | 25 | CONDITIONAL | CONDITIONAL | FAIL | FAIL | FAIL |
+| S3 | 50 | 50 | FAIL | FAIL | FAIL | FAIL | FAIL |
+| S3 | 50 | 100 | FAIL | FAIL | FAIL | FAIL | FAIL |
+
+### Bundles — distribuição dos 16 testes por cenário
+
+| Bundle | Cenário | TARGET | PASS | CONDITIONAL | FAIL | Pior margem |
+|---|---|---:|---:|---:|---:|---:|
+| B1 | S1 | 16 | 0 | 0 | 0 | 81,77% |
+| B1 | S2 | 10 | 3 | 2 | 1 | 37,60% |
+| B1 | S3 | 0 | 1 | 1 | 14 | -37,13% |
+| B2 | S1 | 16 | 0 | 0 | 0 | 83,07% |
+| B2 | S2 | 11 | 3 | 2 | 0 | 42,60% |
+| B2 | S3 | 0 | 1 | 3 | 12 | -28,44% |
+| B3 | S1 | 16 | 0 | 0 | 0 | 81,86% |
+| B3 | S2 | 10 | 3 | 2 | 1 | 38,64% |
+| B3 | S3 | 0 | 1 | 1 | 14 | -34,77% |
+| B4 | S1 | 16 | 0 | 0 | 0 | 83,07% |
+| B4 | S2 | 11 | 3 | 2 | 0 | 43,16% |
+| B4 | S3 | 0 | 1 | 3 | 12 | -27,01% |
+| B5 | S1 | 16 | 0 | 0 | 0 | 78,44% |
+| B5 | S2 | 7 | 4 | 3 | 2 | 28,30% |
+| B5 | S3 | 0 | 0 | 1 | 15 | -57,81% |
+| B6 | S1 | 16 | 0 | 0 | 0 | 80,65% |
+| B6 | S2 | 9 | 4 | 2 | 1 | 36,03% |
+| B6 | S3 | 0 | 0 | 2 | 14 | -43,35% |
+| B7 | S1 | 16 | 0 | 0 | 0 | 77,41% |
+| B7 | S2 | 6 | 4 | 3 | 3 | 24,91% |
+| B7 | S3 | 0 | 0 | 1 | 15 | -64,83% |
+| B8 | S1 | 16 | 0 | 0 | 0 | 79,30% |
+| B8 | S2 | 8 | 4 | 2 | 2 | 31,49% |
+| B8 | S3 | 0 | 0 | 1 | 15 | -52,44% |
+| B9 | S1 | 16 | 0 | 0 | 0 | 77,77% |
+| B9 | S2 | 7 | 3 | 3 | 3 | 26,62% |
+| B9 | S3 | 0 | 0 | 1 | 15 | -61,01% |
+| B10 | S1 | 16 | 0 | 0 | 0 | 79,50% |
+| B10 | S2 | 8 | 4 | 2 | 2 | 32,58% |
+| B10 | S3 | 0 | 0 | 1 | 15 | -49,88% |
+| B11 | S1 | 16 | 0 | 0 | 0 | 78,65% |
+| B11 | S2 | 7 | 4 | 3 | 2 | 29,62% |
+| B11 | S3 | 0 | 0 | 1 | 15 | -55,84% |
+
+### Price escalation versus nominal lock — demonstração, não reabertura
+
+PRO2D, S2, custo +50%:
+| Preço público | Founder percentual F | M percentual | F hipotético nominal lock | M nominal lock |
+|---|---:|---:|---:|---:|
+| +0% | 58,44 | 60,58% | 58,44 | 60,58% |
+| +10% | 64,28 | 63,39% | 58,44 | 60,58% |
+| +25% | 73,05 | 66,75% | 58,44 | 60,58% |
+| +50% | 87,65 | 70,85% | 58,44 | 60,58% |
+
+Aumento da tabela eleva Founder Price mantendo percentual, recuperando parte da margem. Lock nominal hipotético mantém receita congelada; comparação ilustra decisão já rejeitada no NF-00, sem reabri-la. Não é autorização de reajuste ou previsão de demanda. Proteção continua sujeita ao processo humano [Margin Erosion / LAST RESORT](NF-01C-margin-policy.md); os cenários não autorizam alterar percentual protegido.
+
+As análises anteriores abaixo são histórico/metodologia complementar.
+
 **STRESS SCENARIOS**, não previsões, reajustes aprovados ou price lock. HUMAN-PROVIDED: preço-base +10/+25/+50%; custo incremental +25/+50/+100%. DERIVED: fatores abaixo. Dados reais continuam UNKNOWN.
 
 ## Método e grade executada analiticamente

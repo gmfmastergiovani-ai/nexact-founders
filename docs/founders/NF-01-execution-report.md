@@ -1,3 +1,106 @@
+# NF-01D — Cost Scenarios & FD35 Validation Report
+
+## Status
+
+**FD35_SCENARIO_MODEL_READY_FOR_HUMAN_REVIEW** — 2026-09-11. Todas as hipóteses de custo são **ILLUSTRATIVE PLANNING ASSUMPTION**. Política de margem e preços-modelo preservados; sem dados reais substituídos.
+
+## Expected Scenario
+
+S1: tributos6%, cobrança3% sem fixo, infra2/3/1/1,50/1 por produto, externos0 e suporte2. FD35 TARGET nos cinco produtos e 11 bundles aditivos.
+
+## Conservative Scenario
+
+S2: tributos10%, cobrança5%+0,50, infra5/7/3/4/3, externos5%F e suporte5. FD35 TARGET em PRO2D/PRO3D/Topography, PASS em Architecture, FAIL em Vectorizer. Bundles aditivos TARGET.
+
+## Stress Scenario
+
+S3: tributos15%, cobrança7%+1, infra10/15/6/8/6, externos10%F e suporte10. FD35 CONDITIONAL em PRO2D/PRO3D; demais produtos e bundles aditivos FAIL. Compartilhamento hipotético melhora bundles a PASS/TARGET, sem comprovação factual.
+
+## FD35 Dashboard
+
+| Product | Expected | Conservative | Stress | Recomendação analítica |
+|---|---|---|---|---|
+| PRO2D | TARGET92,48% | TARGET73,72% | CONDITIONAL42,03% | FD35_STRONG_CANDIDATE |
+| PRO3D | TARGET92,95% | TARGET75,82% | CONDITIONAL45,15% | FD35_STRONG_CANDIDATE |
+| Architecture | TARGET87,29% | PASS56,86% | FAIL3,32% | FD35_STRONG_CANDIDATE |
+| Topography | TARGET88,14% | TARGET60,77% | FAIL12,59% | FD35_STRONG_CANDIDATE |
+| Vectorizer | TARGET74,52% | FAIL17,64% | FAIL−90,19% | FD35_FRAGILE |
+
+Todas: **REAL_COST_VALIDATION_REQUIRED**. Strong segue definição humana S1/S2, não significa passar S3.
+
+## Reverse Cost Test
+
+S4: tetos após deduções, folga absoluta/relativa até TARGET/PASS/CONDITIONAL, 9 cruzamentos Tax×Payment por produto com ajuste explícito para f0/0,50/1. Suporte máximo PASS, TaxMax e fronteira percentual/fixo calculados. Minutos: COST PER MINUTE REQUIRED. Limites negativos identificam inviabilidade do corte, não custos/taxas permitidos negativos.
+
+## PRO 2D
+
+Strong nos cenários S1/S2; S3 exige justificativa CONDITIONAL. Não oferece aprovação final.
+
+## PRO 3D
+
+Strong nos cenários S1/S2; S3 CONDITIONAL. **PRO 3D COMMERCIAL READINESS GATE — PENDING**.
+
+## Architecture
+
+Strong pela regra S1TARGET/S2PASS, mas S3FAIL: sensível à erosão de custo.
+
+## Topography
+
+Strong nos cenários S1/S2; S2 próximo da fronteira TARGET e S3FAIL.
+
+## Vectorizer
+
+Fragile. Suporte máximo PASS S2=1,5995, abaixo da hipótese5; S3 teto negativo. Retirar apenas taxa fixa S2 não resolve. Variação mensal versus bundle e contribuição marginal de inclusão analisadas; sem preço anual/standalone.
+
+## Bundles
+
+B1–B11 nos quatro FDs e três cenários: 132 linhas aditivas, mais shared sensitivity α0/0,5/1. Uma taxa fixa por transação, base não duplicada; compartilhamento explicitamente hipotético. Complementos A+V/T+V apenas algébricos condicionais, com B7/B9 para exemplos com base.
+
+## Universal vs Matrix
+
+**MATRIX RECOMMENDED para revisão**, sem homologação: Vectorizer diverge dos demais e S3 revela risco amplo. Não presumir FD20 seguro nem escolher FD30 automaticamente.
+
+## Long-Term Protection
+
+768 testes FD35 com preço+0/10/25/50% e custo+0/25/50/100%, cobrindo produtos/bundles e S1/S2/S3. Preço Founder acompanha tabela preservando percentual; comparação hipotética com nominal lock mostra perda de flexibilidade, sem reabrir NF-00. Processo LAST RESORT preservado.
+
+## Assentos, promoções e mercado
+
+Sensibilidade primary versus +1 adicional padrão e k paramétrico, sem desconto herdado. Best Eligible Price usa preço vencedor na margem sem stacking. Benchmarks NF-01A históricos constantes entre cenários de custo; mercado não muda com hipótese interna.
+
+## Real Data Still Required
+
+Tributação; cobrança; infraestrutura incremental/uso; externos; suporte por produto. Para bundles, comprovar compartilhamento e dependências; adicionais e prontidão permanecem pendências comerciais. Sem escolher regime ou gateway.
+
+## Files
+
+Criados:
+- [Cost Scenarios](NF-01D-cost-scenarios.md)
+- [FD35 Validation](NF-01D-fd35-validation.md)
+- [Reverse Cost Test](NF-01D-reverse-cost-test.md)
+- [Vectorizer Deep Dive](NF-01D-vectorizer-deep-dive.md)
+- [Decision Dashboard](NF-01D-decision-dashboard.md)
+
+Atualizados: [Margin Gate](NF-01-margin-gate.md), [Cost Ceiling Matrix](NF-01-cost-ceiling-matrix.md), [Long-Term Stress](NF-01-long-term-stress.md), [Open Data](NF-01-open-data-requirements.md), este relatório e [README](../../README.md).
+
+## Validation
+
+Matriz principal60 + bundles132 =192 linhas, com cálculo/classificação sem arredondamento intermediário; testes de stress e cálculos reversos verificados antes do commit. Referências Markdown, escopo documental e preservação NF-00/ADR/entry brief conferidos. Nenhum produto, temporário, automação ou lançamento incluído.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**; baseline **35766d10668a6ac34413e2dd967c250b28c62edb**. Commit documental solicitado: **docs(founders): model NF-01D cost scenarios and FD35 validation**. Hash final na resposta e no log, sem autorreferência. NF-00 e nf-00-homologated preservados. Nenhum push.
+
+## Next Human Decision
+
+Há base ilustrativa para revisar direção Matrix e priorizar validação FD35 por escopo, mas não para homologar percentual/oferta. Coletar custos reais mínimos, particularmente suporte/infra Vectorizer e compartilhamento dos bundles, e reaplicar a política vigente. **LEGAL GATE — PENDING FINAL VALIDATION**; não MARGIN GATE FINAL CLEARED.
+
+---
+
+# Histórico NF-01C e anteriores
+
+Os relatórios abaixo preservam seus estados históricos. NF-01D acrescenta resultados ilustrativos, sem resolver custos reais.
+
 # NF-01C — Human Commercial Parameters Execution Report
 
 ## Status

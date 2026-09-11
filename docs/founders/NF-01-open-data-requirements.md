@@ -1,5 +1,9 @@
 # NF-01 — Open Data Requirements
 
+## Atualização NF-01D
+
+Os valores S1/S2/S3 são **ILLUSTRATIVE PLANNING ASSUMPTION**, não resolução factual dos custos pendentes. Priorizar tributação/cobrança, infraestrutura/externos/uso e suporte de cada produto; comprovar compartilhamento nos bundles. Vectorizer exige atenção a suporte versus teto S2 e processamento/infra. SupportCostPerMinute continua REQUIRED. [Dashboard](NF-01D-decision-dashboard.md) orienta coleta, sem nova pergunta sobre margem já definida.
+
 ## Estado vigente NF-01C — parâmetros humanos recebidos
 
 Lista final de coleta: [10 itens Critical e Commercial/Operational, com WHY NEEDED / WHAT IT UNLOCKS / CURRENT STATUS](NF-01C-human-commercial-parameters.md). Essa lista consolida os DR históricos abaixo. Primeiro obter tributação, cobrança, infraestrutura incremental, externos e suporte para uma configuração; não pedir novamente decisões humanas já registradas.

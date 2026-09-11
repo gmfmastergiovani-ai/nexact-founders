@@ -1,5 +1,9 @@
 # NF-01B — Cost Ceiling Matrix
 
+## NF-01D — deduções e limites reversos
+
+[Reverse Cost Test](NF-01D-reverse-cost-test.md) acrescenta tetos após deduções ilustrativas S1/S2/S3, suporte, tributação e cobrança. Valores pré-deduções abaixo permanecem íntegros; não foram convertidos em custos reais.
+
 ## Leitura vigente NF-01C
 
 Valores NF-01B preservados. A [política humana NF-01C](NF-01C-human-commercial-policy.md) agora adota margem sobre NetRevenue: Gate60=TARGET, Gate50=mínimo PASS, Gate40=limite CONDITIONAL. [Reavaliação completa](NF-01C-discount-evaluation.md). As declarações abaixo de thresholds não aprovados são históricas; custos/deduções permanecem desconhecidos.

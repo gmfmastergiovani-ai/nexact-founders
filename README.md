@@ -1,5 +1,18 @@
 # NEXACT Founders
 
+## NF-01D — cenários de custo e FD35
+
+**FD35_SCENARIO_MODEL_READY_FOR_HUMAN_REVIEW**. Hipóteses ilustrativas S1/S2 favorecem FD35 em quatro produtos; Vectorizer é frágil e S3 revela erosão ampla. MATRIX RECOMMENDED para revisão, sem homologação. Custos reais continuam necessários.
+
+- [Decision Dashboard](docs/founders/NF-01D-decision-dashboard.md)
+- [Cost Scenarios](docs/founders/NF-01D-cost-scenarios.md)
+- [FD35 Validation](docs/founders/NF-01D-fd35-validation.md)
+- [Reverse Cost Test](docs/founders/NF-01D-reverse-cost-test.md)
+- [Vectorizer Deep Dive](docs/founders/NF-01D-vectorizer-deep-dive.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Nenhum preço publicado, produto alterado ou push. Blocos anteriores são históricos.
+
 ## NF-01C — políticas humanas definidas
 
 **COMMERCIAL_POLICY_DEFINED_COST_DATA_REQUIRED**. Margem sobre receita líquida: TARGET60/PASS50/CONDITIONAL40/FAIL abaixo de40. Best Eligible Price aprovado; direção do assento principal aprovada; adicionais pendentes. FD35 prioritário, sem homologação. Os blocos anteriores são históricos.

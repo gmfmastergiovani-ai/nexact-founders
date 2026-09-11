@@ -1,5 +1,9 @@
 # NEXACT Founder Margin Gate
 
+## NF-01D — aplicação ilustrativa
+
+[Dashboard FD35](NF-01D-decision-dashboard.md) e [192 resultados S1/S2/S3](NF-01D-cost-scenarios.md) aplicam a política NF-01C sem alterá-la. TARGET/PASS/CONDITIONAL/FAIL nesses documentos são gates simulados de ILLUSTRATIVE PLANNING ASSUMPTION. Custos reais continuam necessários; nenhum MARGIN GATE FINAL CLEARED. O estado factual INSUFFICIENT_DATA abaixo não conflita com classificação numérica de hipótese. LEGAL GATE — PENDING FINAL VALIDATION.
+
 ## Estado vigente NF-01C
 
 Conclusão documental: **APPROVED FOR NF-01 MODELING**. [Proteção, revisão e Founder Margin Erosion Alert](NF-01C-margin-policy.md) completam o gate; alerta é conceito documental, não automação. [Parâmetros finais](NF-01C-human-commercial-parameters.md) registram pendências reais.
