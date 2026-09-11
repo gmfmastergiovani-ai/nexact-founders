@@ -1,5 +1,16 @@
 # NF-01C — Best Eligible Price
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Cálculos/estados de preços e Vectorizer abaixo pertencem ao baseline anterior. Valores vigentes, cenários e direção atual estão nas referências acima; dados reais continuam pendentes.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 **HUMAN COMMERCIAL POLICY — APPROVED**, conforme seções 18–19 recebidas do NF-01C: melhor preço não cumulativo ao qual o Founder seja legitimamente elegível. **MINIMUM ELIGIBLE FINAL PRICE** entre Founder Price, promoção aplicável e outra condição expressamente autorizada, respeitando escopo e validade.
 
 Exemplo humano vigente: Standard Price=100; Founder Price=65; Public Promotion=60; elegível paga **60, não 39**. Não aplicar novamente Founder Discount à promoção. Recalcular contribuição pelo preço vencedor na política líquida vigente; promoção precisa análise antes da oferta, não recusa improvisada de benefício já prometido.

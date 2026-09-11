@@ -1,5 +1,16 @@
 # NF-01B — Market Gap
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Nenhum benchmark nominal de CAD/topografia alterado; P2/P3/B3/B4 não contêm V e suas diferenças históricas permanecem iguais. Bundles B5–B11 e Vectorizer usam [preços NF-01E](NF-01E-vectorizer-repricing.md); sem comparador funcional validado, Market Position=INSUFFICIENT DATA. Não equiparar Vectorizer a CAD completo. Não houve nova cotação.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 **DERIVED dos benchmarks históricos NF-01A, pesquisados em 2026-09-10**. Não é atualização de preços concorrentes em 2026-09-11. Fontes e modalidades estão em [Competitive Positioning](NF-01-competitive-positioning.md); escopo em [Feature / Price Matrix](NF-01-feature-price-matrix.md). Nenhuma nova cotação realizada.
 
 Comparadores de categoria/workflow, não equivalência funcional comprovada. Não há concorrente com paridade integral validada para afirmar substituição direta; Architecture/Vectorizer sem benchmark modular comparável ficam INSUFFICIENT_DATA. Topography exige base; PRO 3D permanece PENDING.

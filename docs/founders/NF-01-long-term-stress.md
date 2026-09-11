@@ -1,5 +1,51 @@
 # NF-01B — Long-Term Stress
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+### Stress atual NF-01E
+
+Modelo NF-01D inalterado: P'=HALF_UP(P(1+g),2), F'=HALF_UP(0,65P',2), N'=F'(1−t−q)−f, C'=(I+S+eF')(1+h). Recalculados768 testes FD35,384 afetados por V (V+B5–B11). Nenhuma alíquota, taxa, infra ou suporte reduzido. Todos ILLUSTRATIVE PLANNING ASSUMPTIONS.
+
+| Preço +% | Custo +% | F Vectorizer | S1 margem/gate | S2 margem/gate | S3 margem/gate |
+|---|---:|---:|---|---|---|
+| 0 | 0 | 22,69 | 85,4707% TARGET | 51,3773% PASS | -9,4070% FAIL |
+| 0 | 25 | 22,69 | 81,8383% TARGET | 39,2216% FAIL | -36,7588% FAIL |
+| 0 | 50 | 22,69 | 78,2060% TARGET | 27,0660% FAIL | -64,1105% FAIL |
+| 0 | 100 | 22,69 | 70,9414% TARGET | 2,7546% FAIL | -118,8140% FAIL |
+| 10 | 0 | 24,95 | 86,7868% TARGET | 55,3423% PASS | -0,1842% FAIL |
+| 10 | 25 | 24,95 | 83,4835% TARGET | 44,1778% CONDITIONAL | -25,2302% FAIL |
+| 10 | 50 | 24,95 | 80,1801% TARGET | 33,0134% FAIL | -50,2763% FAIL |
+| 10 | 100 | 24,95 | 73,5735% TARGET | 10,6845% FAIL | -100,3683% FAIL |
+| 25 | 0 | 28,36 | 88,3755% TARGET | 60,1034% TARGET | 10,8178% FAIL |
+| 25 | 25 | 28,36 | 85,4694% TARGET | 50,1292% PASS | -11,4778% FAIL |
+| 25 | 50 | 28,36 | 82,5633% TARGET | 40,1550% CONDITIONAL | -33,7733% FAIL |
+| 25 | 100 | 28,36 | 76,7510% TARGET | 20,2067% FAIL | -78,3645% FAIL |
+| 50 | 0 | 34,03 | 90,3124% TARGET | 65,8704% TARGET | 24,0391% FAIL |
+| 50 | 25 | 34,03 | 87,8905% TARGET | 57,3380% PASS | 5,0489% FAIL |
+| 50 | 50 | 34,03 | 85,4685% TARGET | 48,8056% CONDITIONAL | -13,9414% FAIL |
+| 50 | 100 | 34,03 | 80,6247% TARGET | 31,7409% FAIL | -51,9218% FAIL |
+
+Bundles afetados: distribuição TARGET/PASS/CONDITIONAL/FAIL entre16 testes por cenário, visão aditiva:
+| Bundle | S1 T/P/C/F | S2 T/P/C/F | S3 T/P/C/F |
+|---|---|---|---|
+| B5 | 16/0/0/0 | 8/5/2/1 | 0/0/2/14 |
+| B6 | 16/0/0/0 | 10/4/2/0 | 0/1/1/14 |
+| B7 | 16/0/0/0 | 7/4/3/2 | 0/0/1/15 |
+| B8 | 16/0/0/0 | 8/5/2/1 | 0/0/2/14 |
+| B9 | 16/0/0/0 | 8/4/2/2 | 0/0/1/15 |
+| B10 | 16/0/0/0 | 10/3/2/1 | 0/0/2/14 |
+| B11 | 16/0/0/0 | 8/4/2/2 | 0/0/1/15 |
+
+S2 Vectorizer com preço constante e C+25% já perde PASS. A tabela pode recuperar margem mantendo percentual, sem garantia de demanda; nominal price lock continua rejeitado. A revisão de erosão usa política NF-01C, sem alteração do benefício.
+
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 ## Atualização NF-01D — stress numérico FD35
 
 **ILLUSTRATIVE PLANNING ASSUMPTION**. Política líquida NF-01C preservada. 16 configurações ×3 cenários ×4 variações de preço ×4 variações de custo = **768 testes FD35**, incluindo baseline. g=0/10/25/50%; h=0/25/50/100%.

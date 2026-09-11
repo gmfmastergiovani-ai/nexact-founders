@@ -1,5 +1,17 @@
 # NEXACT Founders
 
+## NF-01E — Vectorizer repricing e revisão FD35
+
+**UNIVERSAL_FD35_READY_FOR_CONDITIONAL_HUMAN_REVIEW**. Vectorizer **34,90 CURRENT PRICING MODELING INPUT**, FD35=22,69. S1TARGET85,47%, S2PASS51,38% com folga0,25875, S3FAIL−9,41%. Custos ilustrativos preservados; REAL_COST_VALIDATION_REQUIRED. Sem oferta homologada.
+
+- [Repricing e preços candidatos](docs/founders/NF-01E-vectorizer-repricing.md)
+- [Universal vs Matrix](docs/founders/NF-01E-universal-vs-matrix.md)
+- [Decision Dashboard](docs/founders/NF-01E-decision-dashboard.md)
+- [Auditoria de ocorrências históricas](docs/founders/NF-01E-pricing-occurrence-audit.md)
+- [Execution Report vigente](docs/founders/NF-01-execution-report.md)
+
+Blocos anteriores abaixo são HISTORICAL — PRESERVE. Vectorizer19,90 e seus derivados são SUPERSEDED PRICING MODELING INPUT; nenhuma decisão histórica apagada. Sem preço publicado, produto alterado ou push.
+
 ## NF-01D — cenários de custo e FD35
 
 **FD35_SCENARIO_MODEL_READY_FOR_HUMAN_REVIEW**. Hipóteses ilustrativas S1/S2 favorecem FD35 em quatro produtos; Vectorizer é frágil e S3 revela erosão ampla. MATRIX RECOMMENDED para revisão, sem homologação. Custos reais continuam necessários.

@@ -1,3 +1,92 @@
+# NF-01E — Vectorizer Repricing & FD35 Review
+
+## Status
+
+**UNIVERSAL_FD35_READY_FOR_CONDITIONAL_HUMAN_REVIEW**. **REAL_COST_VALIDATION_REQUIRED** acompanha a direção. Data humana2026-09-11; HEAD real conferido e usado sem rollback.
+
+## Vectorizer
+
+**34,90 — CURRENT PRICING MODELING INPUT**, add-on mensal.19,90 é **SUPERSEDED PRICING MODELING INPUT**, mantido no histórico. Demais preços/hipóteses de custo preservados.
+
+## Founder Prices
+
+FD20=27,92; FD25=26,18; FD30=24,43; FD35=22,69. HALF_UP em centavos, não cópia sem cálculo.
+
+## Expected
+
+FD35: N20,64790; C3; Contribution17,64790; M85,4707% TARGET.
+
+## Conservative
+
+N18,78650; C9,13450; Contribution9,65200; M51,3773% PASS sem arredondar classificação. PASS ceiling9,39325; folga0,25875, apenas2,83267% de C. Suporte máximo5,25875 versus hipótese5.
+
+## Stress
+
+N16,69820; C18,26900; Contribution−1,57080; M−9,4070% FAIL. Não ocultar risco por S1/S2 favoráveis.
+
+## Delta vs R$19,90
+
+FounderPrice sobe12,94→22,69 (+9,75). M S1:74,52→85,47%; S2:17,64→51,38%; S3:−90,19→−9,41%. Melhora relevante, mas Stress ainda falha e low-ticket review permanece.
+
+## Bundles
+
+B5–B11 recalculados; B1–B4 inalterados. B11 bruto244,60; FD20/25/30/35=195,68/183,45/171,22/158,99. Uma aplicação do desconto no total bruto, sem somar bases2D/3D.96 linhas de custo afetadas e96 preservadas.
+
+## Universal FD35
+
+**UNIVERSAL_FD35_CANDIDATE**, escopos estudados: todos os cinco produtos passam S1/S2. Simplicidade comercial recebe peso após resultado econômico, não em substituição a ele. Não cobre automaticamente produtos futuros/assentos adicionais.
+
+## Matrix
+
+Não permanece preferida no recorte S1/S2; alternativa se custos reais/escopos divergirem. Vectorizer próximo do mínimo e falhas S3 exigem revisão condicional; nenhuma homologação automática.
+
+## Updated Pricing Architecture
+
+| Produto | Modeling input BRL/mês | FD35 candidato |
+|---|---:|---:|
+| Free | 0,00 | 0,00 |
+| PRO2D | 89,90 | 58,44 |
+| PRO3D | 119,90 | 77,94 |
+| Architecture | +39,90 | 25,94 |
+| Topography | +49,90 | 32,44 |
+| Vectorizer | +34,90 | 22,69 |
+
+## Updated Founder Candidate Pricing
+
+Coluna acima contém resultados exatos HALF_UP, não tabela comercial final. Nenhum preço anual/standalone novo. Economia Vectorizer12,21/mês é relevante em proporção; valor percebido real não medido.
+
+## Real Data Required
+
+Tributação, cobrança, infra/uso, externos e suporte por produto; comprovar compartilhamento dos bundles e dependências. Policy/assentos/Best Eligible Price intactos. PRO3D COMMERCIAL READINESS GATE — PENDING; LEGAL GATE — PENDING FINAL VALIDATION.
+
+## Files
+
+Criados:
+- [Vectorizer Repricing](NF-01E-vectorizer-repricing.md)
+- [Universal vs Matrix](NF-01E-universal-vs-matrix.md)
+- [Decision Dashboard](NF-01E-decision-dashboard.md)
+- [Pricing Occurrence Audit](NF-01E-pricing-occurrence-audit.md)
+
+Atualizados:30 documentos NF-01 de inputs/cenários/bundles/matrizes/custos/reversos/FD35/stress/mercado/políticas contextualizadas e dados pendentes, este relatório e README. Corpos anteriores preservados com marcação histórica e seções atuais; entry brief e NF-00 não alterados. Relação por arquivo e ocorrências no audit.
+
+## Validation
+
+Vectorizer e B5–B11 recalculados; B1–B4 e demais produtos inalterados.192 cenários atuais,768 stresses recalculados (384 afetados), tetos e diferenças verificados; alíquotas/taxas/infra/suporte e Margin Policy preservados. Auditoria397 ocorrências candidatas baseline, incluindo valores coincidentes; não houve substituição cega. Links locais e escopo Git conferidos antes do commit.
+
+## Git
+
+Branch **codex/nf-01-commercial-model**; baseline real **fa0a8e7869dbf816ed8e06fed07f89589e1f4eb0**. Nenhum commit posterior foi ignorado. Commit solicitado **docs(founders): reprice Vectorizer and reassess FD35**; hash real na resposta e log, sem autorreferência. Sem push; NF-00/tag preservados.
+
+## Next Human Decision
+
+Existe base ilustrativa para revisar condicionalmente Universal FD35, aceitando explicitamente a pequena folga Vectorizer e risco Stress. Antes de oferta/homologação final, validar custos reais e escopos. Não publicar, alterar produtos/assentos/proteção, escolher regime/gateway/anual/standalone ou lançar.
+
+---
+
+# HISTORICAL — PRESERVE — relatórios anteriores
+
+R$19,90/12,94 e derivados abaixo são SUPERSEDED PRICING MODELING INPUT / resultados históricos. Estado vigente acima; decisões de política não relacionadas ao repricing preservadas.
+
 # NF-01D — Cost Scenarios & FD35 Validation Report
 
 ## Status

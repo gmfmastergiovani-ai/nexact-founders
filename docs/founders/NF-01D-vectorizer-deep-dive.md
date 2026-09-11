@@ -1,5 +1,16 @@
 # NF-01D — Vectorizer Deep Dive
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Vectorizer34,90 FD35=22,69: S1TARGET85,4707%, S2PASS51,3773%, S3FAIL−9,4070%. [12 cálculos completos, delta e tetos atuais](NF-01E-vectorizer-repricing.md). Comparação mensal/bundle atual nos [cenários](NF-01D-cost-scenarios.md); dados de compartilhamento ainda não comprovados.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 **ILLUSTRATIVE PLANNING ASSUMPTION**. Input mensal addon19,90 preservado; FD35=12,94. S1 TARGET, S2 FAIL, S3 FAIL → **FD35_FRAGILE**, sempre **REAL_COST_VALIDATION_REQUIRED**.
 
 | Cenário | F | D | N | Infra | Externos | Suporte | Contribution | M | Gate |

@@ -1,5 +1,16 @@
 # NEXACT Founder Margin Gate
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Cálculos/estados de preços e Vectorizer abaixo pertencem ao baseline anterior. Valores vigentes, cenários e direção atual estão nas referências acima; dados reais continuam pendentes.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 ## NF-01D — aplicação ilustrativa
 
 [Dashboard FD35](NF-01D-decision-dashboard.md) e [192 resultados S1/S2/S3](NF-01D-cost-scenarios.md) aplicam a política NF-01C sem alterá-la. TARGET/PASS/CONDITIONAL/FAIL nesses documentos são gates simulados de ILLUSTRATIVE PLANNING ASSUMPTION. Custos reais continuam necessários; nenhum MARGIN GATE FINAL CLEARED. O estado factual INSUFFICIENT_DATA abaixo não conflita com classificação numérica de hipótese. LEGAL GATE — PENDING FINAL VALIDATION.

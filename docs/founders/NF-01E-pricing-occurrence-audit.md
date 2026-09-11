@@ -1,0 +1,53 @@
+# NF-01E — Pricing Occurrence Audit
+
+Baseline real usado: **fa0a8e7869dbf816ed8e06fed07f89589e1f4eb0**, branch codex/nf-01-commercial-model, HEAD conferido sem rollback. Histórico NF-01C preservado. Escopo: arquivos NF-01*.md existentes nesse baseline; NF-00/ADR/entry brief não editados.
+
+## Classificação e tratamento
+
+**CURRENT MODEL — UPDATE:** fonte humana de preço Vectorizer e todas as tabelas atuais afetadas: V FD20/25/30/35; B5–B11; cenários S1/S2/S3; tetos/reversos; FD35/dashboard; stress; posicionamento. Novas seções vigentes calculadas a partir de34,90; corpo antigo preservado sob **HISTORICAL — PRESERVE** para evitar apagar decisões/resultados anteriores.
+
+**HISTORICAL — PRESERVE:** todas as ocorrências localizadas abaixo no snapshot baseline, incluindo19,90/12,94 e outros valores candidatos derivados. Um valor igual em outro produto (ex.:139,80 de B3) não prova dependência de V; B1–B4 foram explicitamente mantidos. Fonte de ocorrências é baseline, linhas/colunas abaixo não são offsets após inserção de seções.
+
+Novas menções19,90/12,94 no NF-01E são comparadores rotulados superseded/histórico; não preço atual. O NF-01-entry-brief permanece documento histórico de entrada e não define input atual. Sem substituição cega.
+
+| Arquivo baseline | Ocorrências linha:coluna=valor | Classe / ação |
+|---|---|---|
+| NF-01-benefit-scope.md | 9:209=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-bundle-analysis.md | 9:40=139,80; 9:49=111,84; 9:58=104,85; 9:67=97,86; 9:75=90,87; 11:40=109,80; 11:49=87,84; 11:57=82,35; 11:65=76,86; 11:73=71,37; 12:40=139,80; 12:49=111,84; 12:58=104,85; 12:67=97,86; 12:75=90,87; 13:55=149,70; 13:64=119,76; 13:73=112,28; 13:82=104,79; 13:91=97,31; 14:55=179,70; 14:64=143,76; 14:73=134,78; 14:82=125,79; 14:91=116,81; 15:53=159,70; 15:62=127,76; 15:71=119,78; 15:80=111,79; 15:89=103,81; 16:54=189,70; 16:63=151,76; 16:72=142,28; 16:81=132,79; 16:90=123,31; 17:69=229,60; 17:78=183,68; 17:87=172,20; 17:96=160,72; 17:105=149,24; 23:238=229,60; 23:250=149,24; 25:25=71,37; 25:38=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-commercial-model.md | 7:148=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-competitive-positioning.md | 29:44=139,80; 40:75=139,80 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-cost-baseline.md | 64:114=12,94; 64:162=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-cost-ceiling-matrix.md | 43:27=15,92; 44:27=14,93; 45:27=13,93; 46:27=12,94; 55:37=111,84; 56:37=104,85; 57:37=97,86; 58:37=90,87; 63:37=87,84; 64:37=82,35; 65:37=76,86; 66:37=71,37; 67:37=111,84; 68:37=104,85; 69:37=97,86; 70:37=90,87; 71:52=119,76; 72:52=112,28; 73:52=104,79; 74:52=97,31; 75:52=143,76; 76:52=134,78; 77:52=125,79; 78:52=116,81; 79:50=127,76; 80:50=119,78; 81:50=111,79; 82:50=103,81; 83:51=151,76; 84:51=142,28; 85:51=132,79; 86:51=123,31; 87:66=183,68; 88:66=172,20; 89:66=160,72; 90:66=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-execution-report.md | 136:138=19,90; 136:161=12,94; 215:115=19,90; 239:1=12,94; 310:149=19,90; 314:208=12,94; 318:86=71,37; 318:134=229,60; 318:99=149,24; 332:3=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-fd35-stress-test.md | 17:20=12,94; 20:30=90,87; 22:30=71,37; 23:30=90,87; 24:45=97,31; 25:45=116,81; 26:43=103,81; 27:44=123,31; 28:59=149,24; 34:187=71,37; 38:429=19,90; 38:8=12,94 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-feature-price-matrix.md | 33:99=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-founder-discount-matrix.md | 58:42=19,90; 58:68=15,92; 59:42=19,90; 59:68=14,93; 60:42=19,90; 60:68=13,93; 61:42=19,90; 61:68=12,94; 70:62=139,80; 70:89=111,84; 71:62=139,80; 71:89=104,85; 72:62=139,80; 72:89=97,86; 73:62=139,80; 73:89=90,87; 78:62=109,80; 78:89=87,84; 79:62=109,80; 79:89=82,35; 80:62=109,80; 80:89=76,86; 81:62=109,80; 81:89=71,37; 82:62=139,80; 82:89=111,84; 83:62=139,80; 83:89=104,85; 84:62=139,80; 84:89=97,86; 85:62=139,80; 85:89=90,87; 86:77=149,70; 86:104=119,76; 87:77=149,70; 87:104=112,28; 88:77=149,70; 88:104=104,79; 89:77=149,70; 89:104=97,31; 90:77=179,70; 90:104=143,76; 91:77=179,70; 91:104=134,78; 92:77=179,70; 92:104=125,79; 93:77=179,70; 93:104=116,81; 94:75=159,70; 94:102=127,76; 95:75=159,70; 95:102=119,78; 96:75=159,70; 96:102=111,79; 97:75=159,70; 97:102=103,81; 98:76=189,70; 98:103=151,76; 99:76=189,70; 99:103=142,28; 100:76=189,70; 100:103=132,79; 101:76=189,70; 101:103=123,31; 102:91=229,60; 102:118=183,68; 103:91=229,60; 103:118=172,20; 104:91=229,60; 104:118=160,72; 105:91=229,60; 105:118=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-long-term-stress.md | 144:7=19,90; 144:15=12,94; 147:8=139,80; 147:17=90,87; 149:8=109,80; 149:17=71,37; 150:8=139,80; 150:17=90,87; 151:8=149,70; 151:17=97,31; 152:8=179,70; 152:17=116,81; 153:8=159,70; 153:17=103,81; 154:9=189,70; 154:18=123,31; 155:9=229,60; 155:18=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-margin-gate.md | 39:377=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-pricing-modeling-inputs.md | 14:17=19,90; 47:95=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-pricing-scenarios.md | 14:20=19,90; 14:28=15,92; 14:36=14,93; 14:44=13,93; 14:52=12,94; 40:16=19,90; 40:24=12,94 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01-sensitivity-analysis.md | 9:270=12,94; 9:299=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01B-market-gap.md | 31:50=139,80; 32:40=111,84; 33:40=104,85; 34:40=97,86; 35:40=90,87 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01C-controlled-cost-parameters.md | 43:19=12,94 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01C-discount-evaluation.md | 28:27=15,92; 29:27=14,93; 30:27=13,93; 31:27=12,94; 40:37=111,84; 41:37=104,85; 42:37=97,86; 43:37=90,87; 48:37=87,84; 49:37=82,35; 50:37=76,86; 51:37=71,37; 52:37=111,84; 53:37=104,85; 54:37=97,86; 55:37=90,87; 56:52=119,76; 57:52=112,28; 58:52=104,79; 59:52=97,31; 60:52=143,76; 61:52=134,78; 62:52=125,79; 63:52=116,81; 64:50=127,76; 65:50=119,78; 66:50=111,79; 67:50=103,81; 68:51=151,76; 69:51=142,28; 70:51=132,79; 71:51=123,31; 72:66=183,68; 73:66=172,20; 74:66=160,72; 75:66=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01C-human-commercial-parameters.md | 18:134=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01C-human-commercial-policy.md | 26:126=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01C-vectorizer-low-ticket-review.md | 3:84=19,90; 3:102=12,94; 9:25=19,90; 20:7=12,94; 22:41=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01D-cost-scenarios.md | 78:17=15,92; 79:17=15,92; 80:17=15,92; 81:17=14,93; 82:17=14,93; 83:17=14,93; 84:17=13,93; 85:17=13,93; 86:17=13,93; 87:17=12,94; 88:17=12,94; 89:17=12,94; 122:18=111,84; 123:18=111,84; 124:18=111,84; 125:18=104,85; 126:18=104,85; 127:18=104,85; 128:18=97,86; 129:18=97,86; 130:18=97,86; 131:18=90,87; 132:18=90,87; 133:18=90,87; 146:18=87,84; 147:18=87,84; 148:18=87,84; 149:18=82,35; 150:18=82,35; 151:18=82,35; 152:18=76,86; 153:18=76,86; 154:18=76,86; 155:18=71,37; 156:18=71,37; 157:18=71,37; 158:18=111,84; 159:18=111,84; 160:18=111,84; 161:18=104,85; 162:18=104,85; 163:18=104,85; 164:18=97,86; 165:18=97,86; 166:18=97,86; 167:18=90,87; 168:18=90,87; 169:18=90,87; 170:18=119,76; 171:18=119,76; 172:18=119,76; 173:18=112,28; 174:18=112,28; 175:18=112,28; 176:18=104,79; 177:18=104,79; 178:18=104,79; 179:18=97,31; 180:18=97,31; 181:18=97,31; 182:18=143,76; 183:18=143,76; 184:18=143,76; 185:18=134,78; 186:18=134,78; 187:18=134,78; 188:18=125,79; 189:18=125,79; 190:18=125,79; 191:18=116,81; 192:18=116,81; 193:18=116,81; 194:18=127,76; 195:18=127,76; 196:18=127,76; 197:18=119,78; 198:18=119,78; 199:18=119,78; 200:18=111,79; 201:18=111,79; 202:18=111,79; 203:18=103,81; 204:18=103,81; 205:18=103,81; 206:19=151,76; 207:19=151,76; 208:19=151,76; 209:19=142,28; 210:19=142,28; 211:19=142,28; 212:19=132,79; 213:19=132,79; 214:19=132,79; 215:19=123,31; 216:19=123,31; 217:19=123,31; 218:19=183,68; 219:19=183,68; 220:19=183,68; 221:19=172,20; 222:19=172,20; 223:19=172,20; 224:19=160,72; 225:19=160,72; 226:19=160,72; 227:19=149,24; 228:19=149,24; 229:19=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01D-decision-dashboard.md | 11:20=19,90; 11:28=12,94; 14:15=139,80; 14:24=90,87; 16:15=109,80; 16:24=71,37; 17:15=139,80; 17:24=90,87; 18:17=149,70; 18:26=97,31; 19:17=179,70; 19:26=116,81; 20:17=159,70; 20:26=103,81; 21:18=189,70; 21:27=123,31; 22:20=229,60; 22:29=149,24 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+| NF-01D-vectorizer-deep-dive.md | 3:57=19,90; 3:80=12,94; 7:8=12,94; 8:8=12,94; 9:8=12,94; 27:10=71,37; 28:10=90,87; 31:12=97,31; 32:12=103,81; 36:161=12,94; 47:275=19,90 | HISTORICAL — PRESERVE; CURRENT MODEL em seção NF-01E quando aplicável |
+
+Total de ocorrências candidatas inventariadas: **397**. Busca deliberadamente inclui valores coincidentes para revisão, sem presumir que todos sejam derivados de V. Também houve atualização de todas as linhas V/B5–B11, incluindo N/C/M e gates que não contêm os tokens pesquisados; corpos históricos completos preservam seus resultados antigos.
+
+## Destinos vigentes
+
+| Domínio | Referência atual |
+|---|---|
+| Preços e bundles | [Repricing](NF-01E-vectorizer-repricing.md), [Pricing Scenarios](NF-01-pricing-scenarios.md) |
+| Custos192 linhas e shared | [Cost Scenarios](NF-01D-cost-scenarios.md) |
+| Tetos64 linhas | [Cost Ceiling Matrix](NF-01-cost-ceiling-matrix.md) |
+| Reverse Vectorizer | [Repricing](NF-01E-vectorizer-repricing.md) |
+| Stress768 avaliações | [Long-Term Stress](NF-01-long-term-stress.md) |
+| Direção / Dashboard | [Universal × Matrix](NF-01E-universal-vs-matrix.md), [Dashboard](NF-01E-decision-dashboard.md) |
+
+Critérios de validação: B1–B4 e produtos sem V inalterados;8 configurações afetadas ×4FD ×3S=96 linhas recalculadas,96 não afetadas iguais;192 cenários no total. S1/S2/S3/infra/suporte idênticos ao baseline. Custos reais permanecem pendentes; nenhuma oferta ou produto alterado.

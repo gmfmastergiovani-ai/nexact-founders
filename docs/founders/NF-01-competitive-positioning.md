@@ -1,5 +1,16 @@
 # NF-01A — Competitive Positioning
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Vectorizer34,90 é add-on especializado; não há benchmark isolado suficiente para classificação competitiva conclusiva. Benchmarks históricos e comparações P2/P3/B3/B4 não mudam. Repricing é decisão humana de modelagem, não evidência de valor funcional equivalente.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 Status: **MARKET BENCHMARK INPUTS — pesquisa 2026-09-10**. Comparação indicativa, não oferta NEXACT ou equivalência funcional. Custos NEXACT UNKNOWN; sustentabilidade **INSUFFICIENT_DATA** em todas as linhas.
 
 ## Benchmarks recebidos e verificação externa

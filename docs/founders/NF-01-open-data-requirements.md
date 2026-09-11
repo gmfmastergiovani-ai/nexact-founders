@@ -1,5 +1,16 @@
 # NF-01 — Open Data Requirements
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Preço-modelo Vectorizer34,90 resolvido como input humano; custos reais não resolvidos. Priorizar tributação/cobrança, infraestrutura/externos por uso e suporte (Vectorizer S2 tem folga0,25875). Assentos, prontidão e política de margem não foram reabertos.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 ## Atualização NF-01D
 
 Os valores S1/S2/S3 são **ILLUSTRATIVE PLANNING ASSUMPTION**, não resolução factual dos custos pendentes. Priorizar tributação/cobrança, infraestrutura/externos/uso e suporte de cada produto; comprovar compartilhamento nos bundles. Vectorizer exige atenção a suporte versus teto S2 e processamento/infra. SupportCostPerMinute continua REQUIRED. [Dashboard](NF-01D-decision-dashboard.md) orienta coleta, sem nova pergunta sobre margem já definida.

@@ -1,5 +1,16 @@
 # NF-01C — Margin Policy, Protection & Review
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Cálculos/estados de preços e Vectorizer abaixo pertencem ao baseline anterior. Valores vigentes, cenários e direção atual estão nas referências acima; dados reais continuam pendentes.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 **APPROVED FOR NF-01 MODELING**. O [registro humano existente](NF-01C-human-commercial-policy.md) mantém fórmula, limites exatos e rastreabilidade das seções 1–25. Este documento completa as seções 28–30, sem reabrir decisões.
 
 ContributionMargin=(NetRevenue−IncrementalCosts)/NetRevenue, NetRevenue>0. TARGET≥60%; PASS≥50% e <60%; CONDITIONAL≥40% e <50%; FAIL<40%. Mínimo ordinário 50%; CONDITIONAL exige justificativa; FAIL só admite exceção por nova decisão humana expressa. Classificar antes de arredondar. Custos críticos ausentes continuam INSUFFICIENT_DATA.

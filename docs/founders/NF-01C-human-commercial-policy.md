@@ -1,5 +1,16 @@
 # NF-01C — Human Commercial Parameters & Margin Policy
 
+## Atualização vigente NF-01E — 2026-09-11
+
+**R$34,90 — CURRENT PRICING MODELING INPUT** para Vectorizer; somente esse preço mudou. **R$19,90 — SUPERSEDED PRICING MODELING INPUT**. Histórico preservado abaixo; decisões de margem, assentos, proteção e Best Eligible Price continuam vigentes conforme NF-01C. Sem oferta ou homologação FD35.
+[Referência atual de repricing](NF-01E-vectorizer-repricing.md) · [Dashboard](NF-01E-decision-dashboard.md) · [Universal × Matrix](NF-01E-universal-vs-matrix.md).
+
+Cálculos/estados de preços e Vectorizer abaixo pertencem ao baseline anterior. Valores vigentes, cenários e direção atual estão nas referências acima; dados reais continuam pendentes.
+
+## HISTORICAL — PRESERVE — baseline anterior ao NF-01E
+
+O conteúdo abaixo é preservado para rastreabilidade. Ocorrências de19,90,12,94 e resultados derivados antigos são históricos/superseded, não CURRENT MODEL. Políticas humanas não relacionadas ao preço não são revogadas por esta marcação.
+
 Data: 2026-09-11. **HUMAN COMMERCIAL POLICY INPUT — APPROVED FOR NF-01 MODELING**. Fontes: instrução humana NF-01C, seções 1–19, continuação 20–25 e continuação final 26–37. Decisões anteriores preservadas. Escopo documental completo; **COMMERCIAL_POLICY_DEFINED_COST_DATA_REQUIRED**. [Índice de parâmetros e pendências](NF-01C-human-commercial-parameters.md), [proteção e revisão de margem](NF-01C-margin-policy.md) e [assentos](NF-01C-seat-policy.md) complementam este registro sem substituir suas decisões.
 
 ## Registro de decisões e limites
