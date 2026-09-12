@@ -1,6 +1,9 @@
 # NF-03 — Open Architecture Decisions
 
-**2 PENDING HUMAN DECISION**. Não reabrem NF-00/01/02; tratam infraestrutura/autoridade operacional ausentes na inspeção. Row lock, SQL e idempotência são decisões técnicas resolvidas. [Evidência](NF-03-technology-decision-matrix.md).
+> NF-03H — decisão humana vigente: NF03-OD-01 e NF03-OD-02 HOMOLOGATED. Plataforma NEXACT é autoridade canônica futura, via Person Identity Contract e convergência controlada; infraestrutura compartilhada com durabilidade reforçada. READY_FOR_IMPLEMENTATION. Análises/alternativas abaixo preservam histórico NF-03; pendências de autoridade/perfil foram resolvidas, não os gates de produção. NF-04 autorizado na mesma execução. [Homologação](NF-03H-architecture-homologation.md).
+
+
+**2 HOMOLOGATED — 0 PENDING HUMAN DECISION**. Não reabrem NF-00/01/02; tratam infraestrutura/autoridade operacional ausentes na inspeção. Row lock, SQL e idempotência são decisões técnicas resolvidas. [Evidência](NF-03-technology-decision-matrix.md).
 
 ## NF03-OD-01 — Autoridade canônica de pessoa e convergência NEXACT ID
 
@@ -18,7 +21,7 @@
 
 **Impact:** HIGH — identity/security/governance. **Reversibility:** DIFFICULT após primeiros membros, MODERATE antes de dados reais. **Dependencies:** responsáveis Identity/Website, inventário de contas e issuer, processo mínimo de verificação PF, Legal Gate. Contrato técnico documentado não homologa mapping.
 
-**Human Decision: PENDING.**
+**Human Decision: HOMOLOGATED — NF-03H.**
 
 **Gate:** bloqueia adapter real e testes integrados de identidade/produção; contratos e harness sintético podem ser planejados, nunca Founders reais. Não aceitar “userId parece estável” como resolução.
 
@@ -38,12 +41,12 @@
 
 **Impact:** HIGH — deployment/data integrity/custo. **Reversibility:** MODERATE antes do piloto; DIFFICULT com dados reais. **Dependencies:** owner operacional, orçamento, ambientes, backup/PITR/réplica e evidência de recuperação, Security/Data Integrity Gates. Sem RPO/RTO novo arbitrário.
 
-**Human Decision: PENDING.**
+**Human Decision: HOMOLOGATED — NF-03H.**
 
-**Gate:** bloqueia provisionamento/deploy real e aprovação de recovery operacional. Não bloqueia especificar SQL/ports e planejar testes sintéticos; escolha HIGH não pode ser ignorada ao iniciar slice afetado.
+**Gate vigente:** perfil compartilhado aprovado no NF-03H. Provisionamento/deploy e recuperação real ainda exigem evidências operacionais; a decisão arquitetural não está mais pendente.
 
 ## Saída
 
-NF-03 ARCHITECTURE READINESS: **READY_AFTER_HUMAN_DECISIONS**.
-Status: **ARCHITECTURE_READY_FOR_HUMAN_DECISIONS**.
+NF-03 ARCHITECTURE READINESS: **READY_FOR_IMPLEMENTATION**.
+Status: **ARCHITECTURE_HOMOLOGATED_READY_FOR_IMPLEMENTATION**.
 Ordem: NF03-OD-01 → NF03-OD-02 (análise operacional pode ocorrer em paralelo). Sem novas perguntas triviais sobre ORM, clock ou lock. Após resposta, incorporar escolhas e autorizar marco NF-04 separadamente.

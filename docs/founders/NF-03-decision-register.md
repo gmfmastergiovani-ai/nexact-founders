@@ -1,5 +1,8 @@
 # NF-03 — Architecture Decision Register
 
+> NF-03H — decisão humana vigente: NF03-OD-01 e NF03-OD-02 HOMOLOGATED. Plataforma NEXACT é autoridade canônica futura, via Person Identity Contract e convergência controlada; infraestrutura compartilhada com durabilidade reforçada. READY_FOR_IMPLEMENTATION. Análises/alternativas abaixo preservam histórico NF-03; pendências de autoridade/perfil foram resolvidas, não os gates de produção. NF-04 autorizado na mesma execução. [Homologação](NF-03H-architecture-homologation.md).
+
+
 “APPROVED TECHNICAL DIRECTION” identifica escolha técnica derivada de requisitos/ADRs existentes dentro deste marco autorizado. Não equivale à homologação humana das ODs nem a production ready.
 
 | ID | Decision | Status | Evidence | Rationale | Reversibility | ADR |
@@ -14,7 +17,7 @@
 | NF03-AD-008 | Interest List em boundary CRM/marketing | APPROVED TECHNICAL DIRECTION | NF-00 Interest independente; E5 NMC | Sem prioridade/admissão em CRM | MODERATE | Boundary NF-03-001 |
 | NF03-AD-009 | Fornecedor email/fila/OTLP | DEFERRED | E1 planned, E2/E5 adapters | Ports permitem seleção antes do efeito real | MODERATE | NF-03-004 |
 | NF03-AD-010 | Ambiente/issuer reais atualmente disponíveis | UNKNOWN | Inspeção sem provisionamento/serviços reais | Não tratar código como operação | N/A | — |
-| NF03-OD-01 | Autoridade e convergência de pessoa | PENDING HUMAN DECISION | E1/E2/E3/E4 | Risco identidade/continuidade e governança | DIFFICULT | NF-03-005 |
-| NF03-OD-02 | Perfil operacional e recuperação | PENDING HUMAN DECISION | E1 cloud/backup planejados | Custo/isolation e preservação de história | DIFFICULT após membros | NF-03-001/004 |
+| NF03-OD-01 | Autoridade e convergência de pessoa | HOMOLOGATED — NF-03H | E1/E2/E3/E4 | Risco identidade/continuidade e governança | DIFFICULT | NF-03-005 |
+| NF03-OD-02 | Perfil operacional e recuperação | HOMOLOGATED — NF-03H | E1 cloud/backup planejados | Custo/isolation e preservação de história | DIFFICULT após membros | NF-03-001/004 |
 
 [Pacote humano](NF-03-open-decisions.md). Sem mudança em decisões homologadas NF-00/01/02.

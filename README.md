@@ -1,17 +1,16 @@
 # NEXACT Founders
 
-## NF-03 — arquitetura técnica candidata
+## NF-03H / NF-04 — MVP operacional interno
 
-**ARCHITECTURE_READY_FOR_HUMAN_DECISIONS** · **READY_AFTER_HUMAN_DECISIONS**. Direção técnica: capability modular na Plataforma NEXACT, PostgreSQL e admissão transacional; duas decisões HIGH de identidade e perfil operacional pendentes. Nenhuma implementação ou produção autorizada.
+**MVP_OPERATIONAL_READY_FOR_CONTROLLED_PILOT_GATE**. Arquitetura homologada; implementação local no monólito modular Plataforma E1. Safe Admission, API e interface administrativa mínima verificadas com identidades sintéticas. Piloto real/deploy ainda não autorizados.
 
-- [Consolidated Architecture — referência principal](docs/founders/NF-03-consolidated-architecture.md)
-- [Ecosystem Inspection & Technology Matrix](docs/founders/NF-03-technology-decision-matrix.md)
-- [Architecture Decision Register](docs/founders/NF-03-decision-register.md)
-- [Open Architecture Decisions — 2 PENDING](docs/founders/NF-03-open-decisions.md)
-- [Implementation Roadmap & Integrity Gate](docs/founders/NF-03-implementation-roadmap.md)
-- [NF-03 Execution Report](docs/founders/NF-03-execution-report.md)
+- [NF-03H — duas decisões homologadas](docs/founders/NF-03H-architecture-homologation.md)
+- [NF-04 — implementação e execução local](docs/founders/NF-04-mvp-implementation.md)
+- [NF-04 — resultados, limitações e gates](docs/founders/NF-04-mvp-report.md)
+- [Arquitetura consolidada](docs/founders/NF-03-consolidated-architecture.md)
+- [Decisões arquiteturais — 2 homologadas](docs/founders/NF-03-open-decisions.md)
 
-Próximo marco recomendado: NF-03H para homologação das decisões; depois NF-04A mediante autorização. NF-00/01/02 e gates Legal/comerciais preservados. Nenhum Founder real antes do Membership Integrity Gate.
+O código pertence ao repositório Plataforma NEXACT, branch `codex/founders-mvp`, worktree local `.worktrees/platform` (não versionado neste repositório documental). NF-00/01/02 preservados. Nenhuma oferta/FD35 ativa; nenhum Founder real admitido.
 
 ## NF-02 — domínio, admissão e integridade de numeração
 

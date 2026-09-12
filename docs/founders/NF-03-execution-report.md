@@ -1,11 +1,14 @@
 # NF-03 — Founder System Technical Architecture Report
 
+> NF-03H — decisão humana vigente: NF03-OD-01 e NF03-OD-02 HOMOLOGATED. Plataforma NEXACT é autoridade canônica futura, via Person Identity Contract e convergência controlada; infraestrutura compartilhada com durabilidade reforçada. READY_FOR_IMPLEMENTATION. Análises/alternativas abaixo preservam histórico NF-03; pendências de autoridade/perfil foram resolvidas, não os gates de produção. NF-04 autorizado na mesma execução. [Homologação](NF-03H-architecture-homologation.md).
+
+
 ## Status
 
-**ARCHITECTURE_READY_FOR_HUMAN_DECISIONS**.
-**NF-03 ARCHITECTURE READINESS: READY_AFTER_HUMAN_DECISIONS**.
+**ARCHITECTURE_HOMOLOGATED_READY_FOR_IMPLEMENTATION**.
+**NF-03 ARCHITECTURE READINESS: READY_FOR_IMPLEMENTATION**.
 
-Arquitetura candidata completa documentalmente, com duas decisões HIGH explícitas. Nenhuma implementação. Não confundir referência implementável com production ready.
+Arquitetura homologada no NF-03H, com implementação autorizada e registrada no NF-04. A análise técnica original abaixo permanece como histórico. Não confundir referência implementável com production ready.
 
 ## Baseline
 
@@ -95,7 +98,7 @@ Identity authority: pessoa; Founders: membership/número/capacidade; Commercial:
 
 Cinco ADRs significativas: boundary, persistence, transaction, audit/outbox, identity contract. Registro distingue APPROVED TECHNICAL DIRECTION, RECOMMENDED, PENDING HUMAN DECISION, DEFERRED e UNKNOWN; nenhuma recomendação confundida com homologação humana.
 
-## Human Decisions Required
+## Human Decisions — homologadas no NF-03H
 
 - **NF03-OD-01 HIGH**: autoridade canônica Identity/continuidade; recomenda Plataforma com convergência controlada.
 - **NF03-OD-02 HIGH**: perfil operacional/isolamento/custo/durabilidade; recomenda infraestrutura compartilhada com recuperação reforçada.
@@ -104,7 +107,7 @@ Cinco ADRs significativas: boundary, persistence, transaction, audit/outbox, ide
 
 ## Architecture Readiness
 
-**READY_AFTER_HUMAN_DECISIONS**. Planejamento de contratos/sintéticos possível; adapter/deploy reais afetados não podem ignorar pendências HIGH. Autorização de implementação continua separada.
+**READY_FOR_IMPLEMENTATION**. Planejamento de contratos/sintéticos possível; as duas decisões HIGH foram homologadas e a implementação NF-04 foi autorizada. Deploy/piloto real continuam sujeitos aos gates operacionais.
 
 ## Implementation Roadmap
 

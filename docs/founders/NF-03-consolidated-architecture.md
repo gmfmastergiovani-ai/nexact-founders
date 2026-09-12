@@ -1,9 +1,12 @@
 # NF-03 — Consolidated Architecture
 
-**ARCHITECTURE_READY_FOR_HUMAN_DECISIONS**.
-**NF-03 ARCHITECTURE READINESS: READY_AFTER_HUMAN_DECISIONS**.
+> NF-03H — decisão humana vigente: NF03-OD-01 e NF03-OD-02 HOMOLOGATED. Plataforma NEXACT é autoridade canônica futura, via Person Identity Contract e convergência controlada; infraestrutura compartilhada com durabilidade reforçada. READY_FOR_IMPLEMENTATION. Análises/alternativas abaixo preservam histórico NF-03; pendências de autoridade/perfil foram resolvidas, não os gates de produção. NF-04 autorizado na mesma execução. [Homologação](NF-03H-architecture-homologation.md).
 
-Arquitetura implementável candidata, documental, em 2026-09-11. Duas decisões HIGH de autoridade/operacional permanecem explícitas; não production ready. [Registro](NF-03-decision-register.md) · [Pacote humano](NF-03-open-decisions.md) · [Relatório](NF-03-execution-report.md).
+
+**ARCHITECTURE_HOMOLOGATED_READY_FOR_IMPLEMENTATION**.
+**NF-03 ARCHITECTURE READINESS: READY_FOR_IMPLEMENTATION**.
+
+Arquitetura implementável candidata, documental, em 2026-09-11. Duas decisões HIGH homologadas no NF-03H; gates de produção permanecem. [Registro](NF-03-decision-register.md) · [Pacote humano](NF-03-open-decisions.md) · [Relatório](NF-03-execution-report.md).
 
 ## Contexto e evidência
 
@@ -107,4 +110,4 @@ Nenhum Founder real antes do **Membership Integrity Gate**. Somar Security Revie
 **NF03-OD-01 HIGH**: autoridade canônica de pessoa/continuidade; recomenda Plataforma com convergência controlada, sem inventar mapping.
 **NF03-OD-02 HIGH**: perfil operacional/custo/isolamento e durabilidade histórica; recomenda compartilhado E1 com recuperação reforçada, laboratório sintético se inviável.
 
-Por isso **READY_AFTER_HUMAN_DECISIONS**. Planejamento de contratos/sintéticos possível; implementação real afetada bloqueada até resolução e autorização. Próximo: **NF-03H — Architecture Decisions Homologation**. Nenhuma implementação ou push.
+Por isso **READY_FOR_IMPLEMENTATION**. Planejamento de contratos/sintéticos possível; implementação real afetada bloqueada até resolução e autorização. Próximo: **NF-03H — Architecture Decisions Homologation**. Nenhuma implementação ou push.
