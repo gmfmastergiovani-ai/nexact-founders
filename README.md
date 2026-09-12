@@ -1,5 +1,13 @@
 # NEXACT Founders
 
+## NF-05 — preparação do piloto controlado
+
+**DEPLOY_READY_EXTERNAL_ACTION_REQUIRED**. Controles de deploy/role/recovery preparados e 33 testes locais PASS; ambiente compartilhado ainda não identificado/acessível. Nenhum deploy ou Founder real, flags reais não habilitadas.
+
+- [Readiness, checklist e passos de deploy](docs/founders/NF-05-controlled-pilot-readiness.md)
+- [Runbook Founder 001 — não executado](docs/founders/NF-05-founder-001-runbook.md)
+- [NF-05 Execution Report](docs/founders/NF-05-execution-report.md)
+
 ## NF-03H / NF-04 — MVP operacional interno
 
 **MVP_OPERATIONAL_READY_FOR_CONTROLLED_PILOT_GATE**. Arquitetura homologada; implementação local no monólito modular Plataforma E1. Safe Admission, API e interface administrativa mínima verificadas com identidades sintéticas. Piloto real/deploy ainda não autorizados.
