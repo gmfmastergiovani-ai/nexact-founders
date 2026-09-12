@@ -1,5 +1,18 @@
 # NEXACT Founders
 
+## NF-03 — arquitetura técnica candidata
+
+**ARCHITECTURE_READY_FOR_HUMAN_DECISIONS** · **READY_AFTER_HUMAN_DECISIONS**. Direção técnica: capability modular na Plataforma NEXACT, PostgreSQL e admissão transacional; duas decisões HIGH de identidade e perfil operacional pendentes. Nenhuma implementação ou produção autorizada.
+
+- [Consolidated Architecture — referência principal](docs/founders/NF-03-consolidated-architecture.md)
+- [Ecosystem Inspection & Technology Matrix](docs/founders/NF-03-technology-decision-matrix.md)
+- [Architecture Decision Register](docs/founders/NF-03-decision-register.md)
+- [Open Architecture Decisions — 2 PENDING](docs/founders/NF-03-open-decisions.md)
+- [Implementation Roadmap & Integrity Gate](docs/founders/NF-03-implementation-roadmap.md)
+- [NF-03 Execution Report](docs/founders/NF-03-execution-report.md)
+
+Próximo marco recomendado: NF-03H para homologação das decisões; depois NF-04A mediante autorização. NF-00/01/02 e gates Legal/comerciais preservados. Nenhum Founder real antes do Membership Integrity Gate.
+
 ## NF-02 — domínio, admissão e integridade de numeração
 
 **NF_02_HOMOLOGATED_READY_FOR_ARCHITECTURE**. NF-02H: **7/7 HOMOLOGATED — 0 PENDING**, NF-02 **MEMBERSHIP_SYSTEM_SPEC_COMPLETE**, Implementation Readiness **READY_FOR_ARCHITECTURE**. FIFO por ready_for_admission_at, HOLD 48h com extensão administrativa única até 72h totais. Admission Commit atômico, sem número no HOLD. NF-00/NF-01 preservados.
