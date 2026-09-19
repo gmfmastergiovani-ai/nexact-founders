@@ -1,5 +1,12 @@
 # NEXACT Founders
 
+## NF-06 — experiência, reconhecimento e benefícios
+
+**NF_06_HUMAN_ACTION_REQUIRED**. Dashboard, badge, certificado verificável, estados de benefícios e feedback privado foram implementados e validados localmente. As branches operacionais foram publicadas; migração, deploy e validação real do Founder 001 aguardam login interativo no Railway e Vercel. FD35 e Public Applications continuam OFF; billing permanece fora do escopo.
+
+- [Founder Experience](docs/founders/NF-06-founder-experience.md)
+- [NF-06 Execution Report](docs/founders/NF-06-execution-report.md)
+
 ## NF-05 — preparação do piloto controlado
 
 **DEPLOY_READY_EXTERNAL_ACTION_REQUIRED**. Controles de deploy/role/recovery preparados e 33 testes locais PASS; ambiente compartilhado ainda não identificado/acessível. Nenhum deploy ou Founder real, flags reais não habilitadas.
