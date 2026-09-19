@@ -2,55 +2,59 @@
 
 ## Status
 
-**NF_06_HUMAN_ACTION_REQUIRED**
+**NF_06_COMPLETE_READY_FOR_V1_RELEASE_GATE**
 
-Implementação e validação local concluídas; commits publicados nas branches operacionais corretas. A conclusão do marco depende de autenticação interativa no Railway e Vercel, aplicação segura da migração, deploy e validação obrigatória em produção com o Founder 001 real.
+Implementação, migração, deploy e validação real do Founder 001 concluídos. O NF-06 está pronto para o gate de release v1.0. O NF-07 não foi iniciado.
 
 ## Founder Dashboard
 
-Implementado no Website em `/founders/me`, usando a autenticação existente da Platform API. Exibe identidade, `XXX/100`, Founder Since, Founding 100, membership, reconhecimento, benefícios e feedback sem UUID técnico.
-
-**Production URL prevista após deploy:** `https://nexact.com.br/founders/me`.
+O dashboard autenticado está operacional em `https://www.nexact.com.br/founders/me`. Ele reutiliza a identidade da Platform API e exibe nome, `001/100`, Founder Since, Founding 100, membership, reconhecimento, benefícios e feedback sem expor UUIDs técnicos.
 
 ## Founder 001 Validation
 
-**PENDING PRODUCTION DEPLOY.** O fluxo real de Giovani Marques / `001/100` não foi executado contra a versão NF-06 em produção. A implementação foi validada integralmente com identidades sintéticas no PostgreSQL isolado; isso não substitui o requisito de produção.
+**PASS em produção.** Giovani Marques autenticou-se pela identidade NEXACT existente. O dashboard confirmou `001/100`, membership `ACTIVE`, Founder Since `2026-09-14T18:36:57.363Z` e geração Founding 100. A sessão foi encerrada após a validação.
+
+Nenhum Founder 002 foi criado, nenhuma posição adicional foi consumida e nenhum feedback real foi enviado.
 
 ## Founder Identity
 
-O Website usa identidade NEXACT e consulta a Platform API. Não há segundo auth. Membership, Founder Number, Founder Since e status permanecem fatos autoritativos do backend. ACTIVE, SUSPENDED e CLOSED têm experiências distintas e CLOSED não recebe benefícios ativos.
+O Website consulta a Platform API; não existe segundo auth. Membership, Founder Number, Founder Since e status permanecem fatos autoritativos do backend. As experiências de `ACTIVE`, `SUSPENDED` e `CLOSED` continuam distintas, e `CLOSED` não recebe benefícios ativos.
 
 ## Badge
 
-Badge SVG determinístico implementado. Número sempre deriva do backend. Emissão e reemissão são idempotentes, preservam um registro histórico e produzem audit apropriado. PNG ficou como melhoria pós-v1.
+**PASS em produção.** O badge SVG foi emitido e recuperado pelo contrato autenticado. A resposta retornou HTTP 200, `image/svg+xml` e `001/100` derivado do backend. O registro único de reconhecimento foi preservado e o evento `founders.recognition.badge.issued` foi confirmado no audit.
 
 ## Certificate
 
-Certificado web imprimível implementado com nome no contexto autenticado, Founding 100, número, Founder Since, data de emissão e identificador de verificação. O navegador permite imprimir ou salvar em PDF. Emissão/reemissão são idempotentes; gerador PDF dedicado ficou no backlog.
+**PASS em produção.** O certificado web foi emitido para o Founder 001, preservando o mesmo registro histórico de reconhecimento. A interface permite imprimir ou salvar em PDF. O evento `founders.recognition.certificate.issued` foi confirmado no audit.
 
 ## Certificate Verification
 
-Rota pública mínima implementada com UUID opaco. Resultado válido divulga somente validade, Founding 100, número e Founder Since. Nome, e-mail, UUIDs e metadados internos não são expostos. Token inválido retorna resultado genérico.
+**PASS em produção.** A rota pública validada foi:
+
+`https://www.nexact.com.br/founders/verify/c9e4888b-5306-4cdb-aab8-71907a300671`
+
+Ela exibe somente `001/100`, Founding 100 e Founder Since. Nome, e-mail e identificadores internos não são publicados. Um UUID inexistente produziu a resposta genérica “Certificado não encontrado”.
 
 ## Benefits
 
-Estados de reconhecimento, early access, feedback prioritário e benefício comercial implementados no contrato e na interface. Founder Membership continua gratuito. A eventual gratuidade do piloto até 31/12/2026 permanece `HUMAN_POLICY_INPUT_REQUIRED`.
+O dashboard apresenta reconhecimento, early access planejado, feedback prioritário e estado comercial. Founder Membership continua gratuito. A política de gratuidade do piloto até 31/12/2026 permanece `HUMAN_POLICY_INPUT_REQUIRED`, sem promessa nova ou ativação comercial.
 
 ## FD35
 
-**OFF.** A direção comercial condicional foi preservada, mas nenhum preço, desconto, entitlement de cobrança ou billing foi ativado.
+**OFF.** A produção confirmou `fd35_enabled: false` e `benefit_status: ELIGIBLE_PENDING_ACTIVATION`. Nenhum preço, desconto, billing ou entitlement comercial executável foi ativado.
 
 ## Feedback
 
-Canal privado implementado com categoria, contexto, título e descrição. Membership, geração e Founder Number são vinculados no servidor. Histórico privado, estado `RECEIVED`, idempotência e audit foram validados. Nenhum feedback real foi enviado.
+O canal privado está operacional, com categoria, contexto, título, descrição, histórico autenticado, idempotência e audit. A produção mostrou zero registros para o Founder 001; nenhum feedback real foi criado durante a validação.
 
 ## Admin
 
-O painel existente foi ampliado para consultar reconhecimento, emissões, estado dos benefícios, FD35 desligado e origem Founder do feedback, mantendo o RBAC existente.
+**PASS em produção.** O contrato administrativo retornou membership `ACTIVE`, ordinal 1, benefício pendente de ativação, FD35 desligado, uma emissão de badge, uma emissão de certificado e zero feedbacks Founder, mantendo RBAC e autoridade no backend.
 
 ## Security
 
-**PASS local.** Cookies `HttpOnly`/`SameSite`, proxy same-origin, autoridade no backend, verificação opaca sem PII, feedback privado, RBAC, idempotência e audit foram validados. Scans não encontraram secrets. O security gate de produção será confirmado após deploy.
+**PASS.** Foram confirmados cookies `HttpOnly`/`SameSite`, proxy same-origin, autoridade no backend, identificador opaco, verificação pública sem PII, feedback privado, RBAC, idempotência, audit e ausência de secrets versionados. A credencial administrativa usada na migração foi rotacionada, validada novamente e removida dos artefatos temporários; o job efêmero e suas chaves foram excluídos. Nenhum proxy TCP público foi criado.
 
 ## Tests
 
@@ -62,22 +66,22 @@ O painel existente foi ampliado para consultar reconhecimento, emissões, estado
 | Platform | migrações 0001–0006 | PASS |
 | Platform | architecture validator | PASS, 46/46/27 |
 | Platform | security scan | PASS, 141 arquivos |
-| Website | lint / typecheck / production build | PASS |
+| Website | lint / typecheck / production build | PASS, 150 rotas |
 | Website | testes | 89/89 PASS |
 | Website | security scan | PASS, 707 arquivos |
 | Website | audit crítico | PASS; zero vulnerabilidade crítica |
 | Website | assets / Prisma | PASS |
-| Website | desktop e mobile local | PASS |
+| Website | desktop e mobile | PASS; 390 px sem overflow horizontal |
 
-O `format:check` global do Website encontrou 651 arquivos históricos fora do padrão. Não houve reformat global fora do escopo.
+O `format:check` global do Website encontrou 651 arquivos históricos fora do padrão. Nenhuma reformat global foi feita fora do escopo; as alterações NF-06 passaram pelos gates funcionais, de build, segurança e produção.
 
 ## Production Validation
 
-**PENDING HUMAN ACTION.** Railway CLI está sem sessão (`Unauthorized`) e Vercel CLI requer login. A tentativa de automação de navegador também foi bloqueada pela política de request headers do ambiente. Nenhuma implantação NF-06 foi feita e, por regra do marco, a execução local não permite declarar conclusão.
+**PASS.** A migração `0006` foi aplicada no PostgreSQL privado do ambiente `pilot`. A role de runtime foi confirmada com `SELECT`, `INSERT` e `UPDATE`, sem `DELETE` nem DDL. A Platform API respondeu readiness HTTP 200 e o Website foi validado pelo domínio público em desktop e mobile.
 
 ## Founding 100
 
-Último estado real homologado antes do deploy NF-06:
+Estado real final após a emissão do badge e do certificado:
 
 | Métrica | Valor |
 | --- | ---: |
@@ -86,13 +90,13 @@ O `format:check` global do Website encontrou 651 arquivos históricos fora do pa
 | Available | 99 |
 | Numbers | 1 |
 | Memberships | 1 |
+| Active HOLDs | 0 |
+| Last ordinal | 1 |
 | Integrity | PASS |
-
-O NF-06 não executou admissão nem consumiu posição. A reconfirmação após o deploy é requisito aberto.
 
 ## Public Applications
 
-**OFF.** Nenhuma abertura de candidaturas foi implementada ou autorizada.
+**OFF.** Applications e admissions permanecem desligados. Nenhuma abertura pública foi implementada ou autorizada.
 
 ## Billing
 
@@ -101,7 +105,7 @@ O NF-06 não executou admissão nem consumiu posição. A reconfirmação após 
 ## Post-v1 Backlog
 
 - badge PNG e variantes;
-- certificado PDF dedicado/design premium;
+- certificado PDF dedicado e design premium;
 - perfil público opt-in e social sharing;
 - analytics e notificações avançadas;
 - wallet/pass, comunidade e gamificação;
@@ -109,47 +113,50 @@ O NF-06 não executou admissão nem consumiu posição. A reconfirmação após 
 
 ## Files
 
-Documentação criada:
+Documentação NF-06:
 
 - `docs/founders/NF-06-founder-experience.md`;
-- `docs/founders/NF-06-execution-report.md`.
+- `docs/founders/NF-06-execution-report.md`;
+- `README.md` atualizado.
 
-Platform alterada no commit `72c306a`: migração 0006, grants, schema version, Founder API/service, OpenAPI, smoke e testes.
+Platform no commit `72c306ab873c58c3d67001d5006f5dc95430fc08`: migração 0006, grants, schema version, Founder API/service, OpenAPI, smoke e testes.
 
-Website alterado nos commits `d565f31` e `56f235d`: dashboard, proxies de sessão/Founder, verificação pública, Admin, testes, estilo responsivo e atualização de segurança do Next.js.
+Website no commit `56f235d38ac1cd2b41ff5a0c914743faa2ac20d5`: dashboard, proxies de sessão/Founder, verificação pública, Admin, testes, estilo responsivo e atualização do Next.js para 16.3.5.
 
 ## Git
 
 | Repositório | Branch | Commit | Push | Working tree |
 | --- | --- | --- | --- | --- |
-| Platform API | `codex/nf-06-founder-experience` | `72c306ab873c58c3d67001d5006f5dc95430fc08` | enviado a `https://github.com/GMF91/nexact-platform.git` | clean |
-| Website | `codex/nf-06-founder-experience-web` | `56f235d38ac1cd2b41ff5a0c914743faa2ac20d5` | enviado ao remoto operacional `https://github.com/GMF91/nexact-platform.git` | clean |
-| Founders docs | `codex/nf-06-founder-experience` | commit documental local deste marco | sem remoto configurado | alterações documentais deste marco |
+| Platform API | `codex/nf-06-founder-experience` | `72c306ab873c58c3d67001d5006f5dc95430fc08` | enviado; produção também avançada para esse commit | clean |
+| Website | `codex/nf-06-founder-experience-web` | `56f235d38ac1cd2b41ff5a0c914743faa2ac20d5` | enviado ao remoto operacional | clean |
+| Founders docs | `codex/nf-06-founder-experience` | commit documental final deste relatório | sem remoto configurado | clean após commit |
 
-O remoto inválido `gmfmastergiovani-ai/nexact-platform` permaneceu sem uso. Nenhum push foi feito para ele.
+O remoto inválido `gmfmastergiovani-ai/nexact-platform` não foi usado.
 
 ## Deployments
 
-Nenhum deploy NF-06 foi executado. A Platform continua em `https://platform-api-pilot.up.railway.app` com a versão anterior; o Website continua em `https://nexact.com.br` com a versão anterior. O deploy seguro exige primeiro aplicar a migração 0006 e depois implantar Platform e Website.
+| Componente | Ambiente | Identificador | Resultado |
+| --- | --- | --- | --- |
+| Migração 0006 | Railway `pilot` | `4e099e6a-0fc6-4e89-a568-9fc8c9a73020` | SUCCESS |
+| Revalidação após rotação | Railway `pilot` | `6919e0a3-8706-43ee-a785-02b0ed254d8c` | SUCCESS |
+| Platform API | Railway `pilot` | `41b6c1cf-7609-4489-b8c5-4e841777be5e` | SUCCESS |
+| Website | Vercel production | `dpl_FDfUWCNP2D6tobdxYHhTxNfS1VE8` | READY |
+
+Produção:
+
+- `https://platform-api-pilot.up.railway.app`;
+- `https://www.nexact.com.br`.
 
 ## Cost
 
-Nenhum serviço pago, plano novo ou dependência de infraestrutura onerosa foi contratado. A solução usa a infraestrutura existente; PDF dedicado, PNG e analytics adicionais foram adiados.
+Nenhum serviço pago ou plano novo foi contratado. O NF-06 usa a infraestrutura já existente; PDF dedicado, PNG e analytics adicionais permanecem adiados.
 
 ## Remaining Before v1.0
 
-Somente os itens abaixo impedem o NF-07:
-
-1. autenticação interativa nos CLIs Railway e Vercel;
-2. migração de produção 0006 com credencial apropriada;
-3. deploy da Platform e do Website;
-4. validação E2E em produção com Giovani Marques / `001/100`;
-5. reconfirmação de FD35 OFF, Public Applications OFF e integridade `100 / 1 / 99 / 1 / 1 / PASS`.
+Nenhum item técnico ou operacional do NF-06 impede o NF-07. Legal Gate, ativação comercial/FD35 e demais gates de produto continuam aplicáveis aos seus próprios escopos e não foram alterados.
 
 ## Recommended Next Milestone
 
-Após concluir os cinco itens acima e atualizar este relatório para `NF_06_COMPLETE_READY_FOR_V1_RELEASE_GATE`:
-
-**NF-07 — Founders v1.0 Release & Development Closure**
+**NF-07 — Founders v1.0 Release & Development Closure** está pronto para ser iniciado mediante autorização humana.
 
 O NF-07 não foi iniciado.

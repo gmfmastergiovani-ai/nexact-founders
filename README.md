@@ -2,7 +2,7 @@
 
 ## NF-06 — experiência, reconhecimento e benefícios
 
-**NF_06_HUMAN_ACTION_REQUIRED**. Dashboard, badge, certificado verificável, estados de benefícios e feedback privado foram implementados e validados localmente. As branches operacionais foram publicadas; migração, deploy e validação real do Founder 001 aguardam login interativo no Railway e Vercel. FD35 e Public Applications continuam OFF; billing permanece fora do escopo.
+**NF_06_COMPLETE_READY_FOR_V1_RELEASE_GATE**. Dashboard autenticado, badge, certificado verificável, estados de benefícios e feedback privado foram implementados, implantados e validados em produção com Giovani Marques / `001/100`. A integridade final permanece `100 / 1 / 99 / 1 / 1 / PASS`. FD35 e Public Applications continuam OFF; billing permanece fora do escopo. O NF-07 está pronto para autorização e não foi iniciado.
 
 - [Founder Experience](docs/founders/NF-06-founder-experience.md)
 - [NF-06 Execution Report](docs/founders/NF-06-execution-report.md)

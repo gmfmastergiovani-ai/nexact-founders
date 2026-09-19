@@ -2,11 +2,11 @@
 
 ## Estado do marco
 
-**NF_06_HUMAN_ACTION_REQUIRED**
+**NF_06_COMPLETE_READY_FOR_V1_RELEASE_GATE**
 
-As capabilities do NF-06 foram implementadas, testadas e publicadas nas branches operacionais corretas. O marco ainda não está concluído porque a migração e os deploys de produção dependem de novas sessões interativas no Railway e no Vercel. Sem esses deploys não é possível executar a validação obrigatória com o Founder 001 real.
+As capabilities do NF-06 foram implementadas, testadas, implantadas e validadas em produção com o Founder 001 real. O dashboard autenticado, o badge, o certificado, a verificação pública sem PII, os benefícios com FD35 desligado e o canal privado de feedback estão operacionais.
 
-Este documento distingue deliberadamente implementação validada de operação em produção. Nenhuma evidência local é apresentada como validação de produção.
+Este documento distingue evidências locais das evidências obtidas em produção. O NF-06 está concluído e pronto para o gate de release v1.0; o NF-07 não foi iniciado.
 
 ## Escopo entregue
 
@@ -38,7 +38,7 @@ O Website não deriva fatos Founder do JWT. Ele autentica pela Plataforma e cons
 
 ## Founder Dashboard
 
-Rota de produção prevista após o deploy: `https://nexact.com.br/founders/me`.
+Rota de produção validada: `https://www.nexact.com.br/founders/me`.
 
 O fluxo utiliza `POST /v1/auth/login` da Plataforma por proxy same-origin do Website. Access e refresh tokens ficam em cookies `HttpOnly` e `SameSite`; credenciais não são persistidas pelo Website.
 
@@ -152,7 +152,7 @@ A migração `0006_founder_experience.sql`:
 - permite feedback sem produto catalogado quando o contexto for transversal;
 - inclui grants mínimos para o runtime.
 
-A Platform API exige schema version `0006`. A migração passou do zero em PostgreSQL local isolado. Em produção ela deve ser aplicada com credencial de migração antes do deploy do runtime; a role da aplicação permanece sem DDL.
+A Platform API exige schema version `0006`. A migração passou do zero em PostgreSQL local isolado e foi aplicada em produção por um job efêmero conectado ao PostgreSQL privado. A role da aplicação permanece sem DDL e sem permissão de `DELETE`; o job, as chaves temporárias e os arquivos transitórios foram removidos após a validação.
 
 ## Segurança e privacidade
 
@@ -199,30 +199,30 @@ O Legal Minimum do piloto permanece preservado. Este marco não altera consentim
 
 O `format:check` global encontrou 651 arquivos históricos fora do padrão. Nenhum desses arquivos foi reformatado porque isso seria uma refatoração ampla fora do NF-06. As alterações do marco foram verificadas pelas suites acima.
 
-## Produção e ação humana necessária
+## Produção e validação real
 
-Endpoints atualmente operacionais antes do NF-06:
+Endpoints operacionais e validados:
 
-- Website: `https://nexact.com.br`;
+- Website: `https://www.nexact.com.br`;
+- Founder Dashboard: `https://www.nexact.com.br/founders/me`;
 - Platform API: `https://platform-api-pilot.up.railway.app`.
 
-As sessões locais dos CLIs expiraram:
+A migração `0006` foi aplicada no ambiente `pilot` do Railway. A implantação Platform `41b6c1cf-7609-4489-b8c5-4e841777be5e`, baseada no commit `72c306ab873c58c3d67001d5006f5dc95430fc08`, terminou com `SUCCESS`; o readiness retornou HTTP 200 com schema vigente. O Website foi implantado no Vercel pelo deployment `dpl_FDfUWCNP2D6tobdxYHhTxNfS1VE8`, baseado no commit `56f235d38ac1cd2b41ff5a0c914743faa2ac20d5`, com status `READY` e alias de produção configurado.
 
-- Railway CLI: `Unauthorized`;
-- Vercel CLI: `loggedIn:false`, ação de login requerida.
+A validação autenticada com Giovani Marques confirmou:
 
-A automação por browser também ficou indisponível por falha do ambiente ao carregar a política de request headers. Não foram solicitados tokens nem credenciais em texto e nenhum bypass inseguro foi usado.
+- Founder Number `001/100`, membership `ACTIVE`, Founding 100 e Founder Since `2026-09-14T18:36:57.363Z`;
+- badge SVG emitido e recuperado com `001/100` derivado do backend;
+- certificado emitido e verificado publicamente por identificador opaco;
+- verificação pública válida sem nome, e-mail ou UUID interno de membership;
+- resposta genérica para identificador inexistente;
+- estados de benefícios apresentados, com FD35 explicitamente desligado;
+- feedback privado acessível, sem envio de feedback real;
+- contrato Admin com reconhecimento, benefícios e contagens corretas;
+- eventos de audit `founders.recognition.badge.issued` e `founders.recognition.certificate.issued`;
+- experiência mobile a 390 px sem overflow horizontal.
 
-Sequência mínima após autenticação interativa:
-
-1. autenticar o Railway CLI e confirmar projeto/ambiente/serviço existentes;
-2. executar a migração `0006` por job ou credencial administrativa temporária, sem conceder DDL à role de runtime;
-3. integrar/deployar o commit Platform `72c306ab873c58c3d67001d5006f5dc95430fc08` na branch de produção `codex/npl-deploy-03-free-pilot`;
-4. confirmar health/readiness com schema `0006`;
-5. autenticar o Vercel CLI e implantar o Website do commit `56f235d38ac1cd2b41ff5a0c914743faa2ac20d5` no projeto existente `nexact-platform-xhz7`;
-6. validar com Giovani Marques / `001/100`: login, dashboard, Founder Since, membership, badge, certificado, verificação e acesso ao feedback, sem enviar feedback real;
-7. validar Admin e confirmar novamente `100 / 1 / 99 / 1 / 1 / PASS`;
-8. manter Public Applications e FD35 desligados.
+Após as emissões, a integridade foi reconfirmada como `100 / 1 / 99 / 1 / 1 / PASS`: capacidade 100, uma posição histórica comprometida, 99 disponíveis, um número, um membership e zero HOLDs ativos. Public Applications e admissions permanecem desligados; nenhum Founder 002 foi criado.
 
 ## Backlog pós-v1
 
@@ -237,4 +237,4 @@ Sequência mínima após autenticação interativa:
 - comunidade e gamificação;
 - billing e ativação comercial, mediante gates próprios.
 
-Esses itens são melhorias. Nenhum deles substitui o gate atual de deploy e validação de produção.
+Esses itens são melhorias posteriores e não bloqueiam o início autorizado do NF-07.
