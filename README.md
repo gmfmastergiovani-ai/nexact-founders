@@ -1,5 +1,14 @@
 # NEXACT Founders
 
+## NF-07 — NEXACT Founders v1.0.0
+
+**NEXACT_FOUNDERS_V1_RELEASED_DEVELOPMENT_COMPLETE**. Release v1.0.0 registrada em 2026-09-19 com gate **PASS_WITH_POST_V1_IMPROVEMENTS**, Development Progress **100%** e nenhum `FAIL`. O escopo v1.0 está congelado; o modo vigente é **MAINTENANCE & CONTINUOUS IMPROVEMENT**. Public Applications e FD35 continuam OFF, Founder Membership permanece FREE e billing não foi implementado. Não existe NF-08 como continuação do desenvolvimento inicial.
+
+- [Release Audit](docs/founders/NF-07-v1-release-audit.md)
+- [v1.0 Scope Freeze e Release Manifest](docs/founders/NF-07-v1-scope-freeze.md)
+- [Operations Runbook](docs/founders/NF-07-v1-operations-runbook.md)
+- [NF-07 Execution Report](docs/founders/NF-07-execution-report.md)
+
 ## NF-06 — experiência, reconhecimento e benefícios
 
 **NF_06_COMPLETE_READY_FOR_V1_RELEASE_GATE**. Dashboard autenticado, badge, certificado verificável, estados de benefícios e feedback privado foram implementados, implantados e validados em produção com Giovani Marques / `001/100`. A integridade final permanece `100 / 1 / 99 / 1 / 1 / PASS`. FD35 e Public Applications continuam OFF; billing permanece fora do escopo. O NF-07 está pronto para autorização e não foi iniciado.
